@@ -1,0 +1,17 @@
+{
+  "source_id": "NUN-SRC-067",
+  "portal_name": "TBS Federal Contaminated Sites Inventory (FCSI) \u2014 All 808 Nunavut Sites (extracted from fcsi-rscf.zip sha256=41b3722ee65ba7c3ae356a775cb44b887076a18e9c22700372ecfb8c60bcae6a)",
+  "requested_url": "https://map-carte.tbs-sct.gc.ca/fcsi-rscf/oddo/fcsi-rscf.zip",
+  "final_url": "https://map-carte.tbs-sct.gc.ca/fcsi-rscf/oddo/fcsi-rscf.zip",
+  "http_status": 200,
+  "content_type": "application/json (Nunavut filter of official TBS XML)",
+  "bytes": 1100709,
+  "sha256": "45ccccb1a18439e089f19ea33a73eecace078233e7b8a222f7562c623a1c0a1c",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:25:42.904276+00:00",
+  "custodian": "GRA Open-Data Extractor (unauthenticated official TBS public download)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-067.json",
+  "parent_zip_sha256": "41b3722ee65ba7c3ae356a775cb44b887076a18e9c22700372ecfb8c60bcae6a",
+  "nunavut_site_count": 808
+}

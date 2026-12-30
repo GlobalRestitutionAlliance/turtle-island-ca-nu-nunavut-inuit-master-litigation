@@ -1,0 +1,16 @@
+{
+  "source_id": "NUN-SRC-044",
+  "portal_name": "Executed Nunavut Lands and Resources Devolution Agreement (All Signatures, 2024-01-18)",
+  "requested_url": "https://tunngavik.com/sites/default/files/featured_images/2024-01-18-Nunavut-Lands-and-Resources-Devolution-Agreement-All-Signatures.pdf",
+  "final_url": "https://tunngavik.com/sites/default/files/featured_images/2024-01-18-Nunavut-Lands-and-Resources-Devolution-Agreement-All-Signatures.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 3454465,
+  "sha256": "36377b667984fe1c558247588b12c8d4de6b0c607c002f0b63490d93abdbc34f",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:09:01.695541+00:00",
+  "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-044.pdf",
+  "linked_vectors": "INU-VEC-0011;0014;0015"
+}

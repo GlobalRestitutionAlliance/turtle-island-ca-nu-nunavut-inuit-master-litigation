@@ -1,0 +1,14 @@
+total_templates: 6
+templates:
+- id: canadian-statement-of-claim
+  description: Federal Court / Superior Court Statement of Claim (Canadian civil/constitutional pleading)
+- id: judicial-review-application
+  description: Federal Court Rule 300 Notice of Application (Judicial Review of executive/regulatory decisions)
+- id: discovery-production-matrix
+  description: ATIP / FOIA / Non-Party Subpoena production matrix
+- id: international-petition-iachr-un
+  description: UN CERD EWUAP / IACHR / ICCPR-ICESCR submission shell
+- id: expert-historian-affidavit
+  description: Delgamuukw-compliant Elder / Expert Historian affidavit framework
+- id: memorandum-of-law
+  description: Canadian constitutional/treaty memorandum of law (McGill Guide format)

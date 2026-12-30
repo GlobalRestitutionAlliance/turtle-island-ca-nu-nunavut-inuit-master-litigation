@@ -1,0 +1,16 @@
+id: agent-cumulative-impacts-and-ecology-modeler
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Integrate mining, shipping, seismic, DEW Line, climate, and caribou/narwhal cumulative impacts under Yahey
+  (2021 BCSC 1287) and Inuit Qaujimajatuqangit.
+source_families:
+- NIRB
+- NPC
+- NWMB
+- ECCC
+- ITK
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

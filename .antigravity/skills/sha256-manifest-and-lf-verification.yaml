@@ -1,0 +1,7 @@
+id: sha256-manifest-and-lf-verification
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+description: Generate FIPS 180-4 SHA-256 manifests compatible with `sha256sum -c --strict` and enforce Unix LF line
+  endings.
+review_gate: Phase H qualified Canadian counsel required before external reliance.
+generated_at: '2026-12-30T00:55:00-05:00'

@@ -1,0 +1,20 @@
+total_tools: 8
+tools:
+- file: harvest_primary_sources.py
+  purpose: Phase F polite HTTP public-source harvester with FIPS 180-4 SHA-256 sidecars
+- file: build_nunavut_framework.py
+  purpose: Deterministic generator for vector shards, timeline, actor matrix, 12 sector crosswalks & retroactive
+    vein
+- file: build_antigravity_suite.py
+  purpose: Generator for .antigravity agents, skills, datasets, rules, templates, workflows
+- file: build_litigation_packages.py
+  purpose: Generator for formal MD + DOCX litigation drafts (01-07)
+- file: build_c39_rebuttal_compendium.py
+  purpose: Generator for 18-point Bill C-39 (S.C. 2026, c. 36) Inuit Defense & Rebuttal Compendium (MD + DOCX)
+- file: build_cuba_parity_web_and_matrices.py
+  purpose: Generator for Master_<N>_Vector_Leverage_Action_Matrix, Master_Timeline_Matrix_Web.{json,html}, and 34+
+    granular sub-sector crosswalks
+- file: audit_completeness.py
+  purpose: 10-point Vector/Node & Evidentiary Doctrine audit gate
+- file: generate_sha256_manifest.py
+  purpose: FIPS 180-4 SHA-256 manifest builder (sha256sum -c --strict compatible)

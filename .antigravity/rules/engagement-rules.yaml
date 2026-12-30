@@ -1,0 +1,5 @@
+engagement_rules:
+  jurisdiction_scope: Canada (offending-nation dimension per Naming Contract v2); US/Denmark noted solely as cross-refs.
+  counsel_gate: All instruments in 01-07 are DRAFT_FOR_QUALIFIED_CANADIAN_COUNSEL_REVIEW and NOT filed or legal
+    advice.
+  anti_bot_policy: No CAPTCHA/turnstile/403 bypasses during archival capture; record blocked sources honestly.

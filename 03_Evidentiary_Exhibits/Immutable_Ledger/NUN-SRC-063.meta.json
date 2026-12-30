@@ -1,0 +1,16 @@
+{
+  "source_id": "NUN-SRC-063",
+  "portal_name": "House of Commons Journals No. 178 (Dec. 3, 2026) \u2014 Division No. 238/239 (3rd Reading 169-153, Lori Idlout YEA)",
+  "requested_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/journals",
+  "final_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/journals",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 291213,
+  "sha256": "2ed2ef1719060a7489d140c3052aaa66033449d2316b0246a5f672bd24117fca",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:14:37.420337+00:00",
+  "custodian": "GRA Automated Phase-F3 Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-063.html",
+  "linked_vectors": "INU-VEC-0007;0243"
+}

@@ -1,0 +1,23 @@
+{
+  "source_id": "NUN-SRC-002",
+  "portal_name": "Nunavut Tunngavik Incorporated (NTI)",
+  "requested_url": "https://www.tunngavik.com/",
+  "final_url": "https://tunngavik.com/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 40768,
+  "sha256": "236e11022a5710163be8848588211e5d0d8fb7c0ed70a4c32a893c42a18d31bf",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:19Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "40768",
+    "Date": "Wed, 30 Dec 2026 05:40:13 GMT",
+    "Last-Modified": "Tue, 29 Dec 2026 16:42:33 GMT",
+    "ETag": "W/\"1798562553\"",
+    "Server": "nginx"
+  },
+  "artifact_file": "NUN-SRC-002.html"
+}

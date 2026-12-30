@@ -1,0 +1,21 @@
+{
+  "source_id": "NUN-SRC-031",
+  "portal_name": "CIRNAC — Nunavut Devolution Agreement Portal",
+  "requested_url": "https://www.rcaanc-cirnac.gc.ca/eng/1352398433161/1537552500877",
+  "final_url": "https://www.rcaanc-cirnac.gc.ca/eng/1352398433161/1539625360223",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 19578,
+  "sha256": "41c390b93aac4b12512efcb4808ee8c0ed6b856bf18bfcde91b9b2844d5c5871",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:28Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "19578",
+    "Date": "Wed, 30 Dec 2026 05:40:23 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  },
+  "artifact_file": "NUN-SRC-031.html"
+}

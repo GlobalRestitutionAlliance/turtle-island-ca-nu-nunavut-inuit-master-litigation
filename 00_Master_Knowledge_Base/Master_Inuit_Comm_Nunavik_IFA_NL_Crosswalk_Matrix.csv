@@ -1,0 +1,26 @@
+vector_id,year_start,year_end,vector_name,category,significance,status,source_artifact_id,sha256_hash,linked_vectors
+INU-VEC-1651,1900,2026,Inuit Nunangat Community Profile: Kuujjuaq (Fort Chimo) (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1652,1900,2026,Inuit Nunangat Community Profile: Inukjuak (Port Harrison) (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1653,1900,2026,Inuit Nunangat Community Profile: Kangiqsujuaq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1654,1900,2026,Inuit Nunangat Community Profile: Puvirnituq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1655,1900,2026,Inuit Nunangat Community Profile: Salluit (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1656,1900,2026,Inuit Nunangat Community Profile: Ivujivik (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1657,1900,2026,Inuit Nunangat Community Profile: Akulivik (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1658,1900,2026,Inuit Nunangat Community Profile: Kuujjuarapik (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1659,1900,2026,Inuit Nunangat Community Profile: Umiujaq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1660,1900,2026,Inuit Nunangat Community Profile: Quaqtaq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1661,1900,2026,Inuit Nunangat Community Profile: Kangirsuk (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1662,1900,2026,Inuit Nunangat Community Profile: Aupaluk (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1663,1900,2026,Inuit Nunangat Community Profile: Tasiujaq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1664,1900,2026,Inuit Nunangat Community Profile: Kangiqsualujjuaq (Nunavik / QC),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1665,1900,2026,Inuit Nunangat Community Profile: Inuvik (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1666,1900,2026,Inuit Nunangat Community Profile: Aklavik (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1667,1900,2026,Inuit Nunangat Community Profile: Tuktoyaktuk (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1668,1900,2026,Inuit Nunangat Community Profile: Paulatuk (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1669,1900,2026,Inuit Nunangat Community Profile: Sachs Harbour (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1670,1900,2026,Inuit Nunangat Community Profile: Ulukhaktok (Holman) (Inuvialuit / NWT),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1671,1900,2026,Inuit Nunangat Community Profile: Nain (Nunatsiavut / NL),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1672,1900,2026,Inuit Nunangat Community Profile: Hopedale (Nunatsiavut / NL),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1673,1900,2026,Inuit Nunangat Community Profile: Makkovik (Nunatsiavut / NL),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1674,1900,2026,Inuit Nunangat Community Profile: Postville (Nunatsiavut / NL),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033
+INU-VEC-1675,1900,2026,Inuit Nunangat Community Profile: Rigolet (Nunatsiavut / NL),Inuit Community Node,HIGH,PENDING_PRIMARY_SOURCE,,,INU-VEC-0001;INU-VEC-0033

@@ -1,0 +1,21 @@
+{
+  "source_id": "NUN-SRC-005",
+  "portal_name": "Makivvik Corporation (Nunavik Inuit)",
+  "requested_url": "https://www.makivvik.ca/",
+  "final_url": "https://www.makivvik.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 204800,
+  "sha256": "1403e0dd74d5192a3c2d45051d736089768dd45af89fd3f0021c3c6a530d5547",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:22Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8",
+    "Content-Length": "204800",
+    "Date": "Wed, 30 Dec 2026 05:40:16 GMT",
+    "Server": "nginx"
+  },
+  "artifact_file": "NUN-SRC-005.html"
+}

@@ -1,0 +1,14 @@
+id: agent-esg-investor-and-oecd-ncp-tracker
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Monitor lawful public-disclosure, OECD NCP, institutional-investor, and export-credit accountability channels
+  for Arctic extractive operators and lenders.
+source_families:
+- EDC
+- ESTMA
+- OECD NCP
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

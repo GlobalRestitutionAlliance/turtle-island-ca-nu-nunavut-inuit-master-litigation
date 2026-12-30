@@ -1,0 +1,23 @@
+{
+  "source_id": "NUN-SRC-006",
+  "portal_name": "Nunavut Impact Review Board (NIRB)",
+  "requested_url": "https://www.nirb.ca/",
+  "final_url": "https://www.nirb.ca/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 282,
+  "sha256": "21e5c6e3014112e310f97e2868b8581710481d81b4b5ea105ebbd70e8ec93df3",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:22Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html",
+    "Content-Length": "282",
+    "Date": "Wed, 30 Dec 2026 05:40:16 GMT",
+    "Last-Modified": "Mon, 16 Nov 2026 17:36:06 GMT",
+    "ETag": "\"e2eaaef5f075dd1:0\"",
+    "Server": "Microsoft-IIS/10.0"
+  },
+  "artifact_file": "NUN-SRC-006.html"
+}

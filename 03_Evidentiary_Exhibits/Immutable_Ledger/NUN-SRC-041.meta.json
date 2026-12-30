@@ -1,0 +1,15 @@
+{
+  "source_id": "NUN-SRC-041",
+  "portal_name": "Bill C-39 (45-1) S.C. 2026, c. 36 \u2014 Royal Assent Text",
+  "requested_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/royal-assent",
+  "final_url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/royal-assent",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 1628774,
+  "sha256": "248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:57:10Z",
+  "custodian": "GRA Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-041.html"
+}

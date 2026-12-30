@@ -1,0 +1,5 @@
+escalation_protocols:
+  tier_3_user_direct: GitHub repo publicity changes, license changes, force-pushes, deletions require TRIPLE AUTHORIZATION
+    (3 separate direct user messages).
+  account_separation: GRA repos push ONLY with GlobalRestitutionAlliance credentials; zero tokens in remote URLs.
+  legal_escalation: Halt external filing or press assertion until qualified Canadian counsel signs LEGAL_ACCURACY_REVIEW_CHECKLIST.md.

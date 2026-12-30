@@ -1,0 +1,13 @@
+total_workflows: 5
+workflows:
+- id: full-continuum-sweep
+  description: Retroactive anchor vein (Bill C-39 -> earliest European colonization involving Inuit [1771/1719/1670/1606-1620/1576-1578/1530s/1501]
+    -> 1452/1000 CE) + horizontal branching
+- id: phase-f-evidence-harvest
+  description: Capture public statutes, parliamentary records, court dockets, ESTMA, FCSI & sidecars
+- id: phase-g-citation-gate
+  description: Verify citations against local hashed PDFs; flag unresolved citations explicitly
+- id: phase-h-counsel-review
+  description: Qualified Canadian counsel checklist sign-off before any external reliance
+- id: red-team-audit
+  description: Adversarial stress-test (Mikisew 2018, NLCA Art. 2.7.1, settlement releases, limitations, CCAA)

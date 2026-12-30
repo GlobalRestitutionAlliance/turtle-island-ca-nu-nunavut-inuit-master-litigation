@@ -1,0 +1,10 @@
+site_id,site_name,region,historical_operator,primary_contaminant_or_risk,known_public_budget_cad,status,vector_id,verification_note
+ENV-001,Giant Mine,"Yellowknife, NWT (comparator cited by Sen. Karetak-Lindell)",Giant Yellowknife / Royal Oak Mines (bankrupt 1999),"237,000 tonnes arsenic trioxide","4,380,000,000 (2005-2038 approved TB budget)",ACTIVE_REMEDIATION,INU-VEC-0072,Verify exact TB date at NUN-SRC-033
+ENV-002,DEW Line (Canadian Arctic Sites),Inuit Nunangat (NU/NWT/YT/QC/NL),USAF / DND / Western Electric,"PCBs, asbestos, fuel drums, heavy metals",UNQUANTIFIED_PENDING_OAG_AUDIT,REMEDIATED_AND_MONITORED,INU-VEC-0097,Exact total CAD PENDING_PRIMARY_SOURCE
+ENV-003,North Warning System (NWS),Inuit Nunangat,NORAD / DND / contractors,"Fuel, PFAS, localized debris",UNQUANTIFIED_PENDING_DND_AUDIT,ACTIVE_OPERATION,INU-VEC-0099,ATIP target DISC-004
+ENV-004,North Rankin Nickel Mine,"Rankin Inlet, NU",North Rankin Nickel Mines Ltd. (1957-1962),Tailings / heavy metals / closure legacy,UNQUANTIFIED_PENDING_FCSI,LEGACY_SITE,INU-VEC-0069,Check FCSI open-data dump
+ENV-005,Nanisivik Mine & Naval Facility,"Arctic Bay, NU",MRI / Breakwater (18% fed. equity) / DND,Lead-zinc tailings / marine port,UNQUANTIFIED_PENDING_FCSI,MONITORING_AND_DUAL_USE,INU-VEC-0070,Check Public Accounts
+ENV-006,Polaris Mine,"Little Cornwallis Island, NU",Cominco / Teck (1982-2002),Lead-zinc tailings / permafrost cap,UNQUANTIFIED_PENDING_FCSI,POST_CLOSURE_MONITORING,INU-VEC-0070,Check Teck closure filings
+ENV-007,Jericho Diamond Mine,"Kitikmeot, NU",Tahera (receivership) / Shear Diamonds (abandoned),Orphaned pit/kimberlite/fuel/structures,UNQUANTIFIED_PENDING_CIRNAC,ORPHANED_LIABILITY,INU-VEC-0068,Check CIRNAC Contaminated Sites
+ENV-008,Lupin Gold Mine,"Contwoyto Lake, NU",Echo Bay / Kinross / Mandalay,Tailings/cyanide-era gold mine closure,UNQUANTIFIED_PENDING_NWB,CLOSURE_CARE,INU-VEC-0068,Check NWB security bond
+ENV-009,Mary River Iron Ore Mine & Milne Port,"North Baffin, NU","Baffinland Iron Mines (CCAA May 15, 2026)",Dust/marine noise/closure bonding risk,UNQUANTIFIED_PENDING_FTI_NWB,ACTIVE_CCAA_RISK,INU-VEC-0061,Priority Redwater review

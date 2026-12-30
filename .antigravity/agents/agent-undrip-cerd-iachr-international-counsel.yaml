@@ -1,0 +1,15 @@
+id: agent-undrip-cerd-iachr-international-counsel
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Draft and track UNDRIP/UNDA s. 5 compliance gaps, CERD Early Warning/Urgent Action, IACHR/ADRIP petitions,
+  ICCPR/ICESCR shadow reports, and ARSIWA Art. 14 continuing-wrong claims.
+source_families:
+- UN OHCHR
+- CERD
+- OAS/IACHR
+- UNPFII
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

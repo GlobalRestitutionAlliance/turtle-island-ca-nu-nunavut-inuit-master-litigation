@@ -1,0 +1,13 @@
+target_id,custodian,mechanism,scope,linked_vectors,status
+DISC-001,Privy Council Office / Justice Canada,"ATIP (R.S.C. 1985, c. A-1)",Bill C-39 & C-5 policy/s.35/UNDA analyses,INU-VEC-0002;0004;0012,PENDING_COUNSEL_APPROVAL
+DISC-002,CIRNAC / ISC,ATIP,2024 Devolution royalty annexes; 2019 QTC MOU; 2024 Nunavik $45M; FCSI Nunavut; Nutrition North CSVs,INU-VEC-0014;0015;0050;0075;0078,PENDING_COUNSEL_APPROVAL
+DISC-003,Export Development Canada (EDC),ATIP / Public Disclosures,Baffinland CCAA DIP financing & ESG/HR review,INU-VEC-0061;0225,PENDING_COUNSEL_APPROVAL
+DISC-004,DND / NORAD,ATIP,"DEW Line/NWS remediation certs, PFAS/PCB logs, Nanisivik Naval Facility",INU-VEC-0070;0097;0099,PENDING_COUNSEL_APPROVAL
+DISC-005,Library and Archives Canada (LAC),Archival / ATIP,"RG10 (Pass/Davin), RG15 (Métis Scrip), RG22/RG85 (High Arctic/Garry Lake/E-numbers/Qimmiit), RG29 (C.D. Howe/TB)",INU-VEC-0001;0092;0094;0096;0107;0136;0157,PENDING_COUNSEL_APPROVAL
+DISC-006,HBCA / Archives of Manitoba & A&M Monitor,Archival / ONSC CCAA,"1670-1870 dividends, 7M-acre land sales, 1987 Northern Stores, 2025 Charter auction",INU-VEC-0063;0122;0130;0221,PENDING_COUNSEL_APPROVAL
+DISC-007,FTI Consulting / Baffinland / ArcelorMittal / Oaktree / Hartree,ONSC CCAA Production,"Phase 2 capex, bonding, SISP bids, DIP terms, marine-mammal logs",INU-VEC-0061;0062;0076,PENDING_COUNSEL_APPROVAL
+DISC-008,Oblates / Grey Nuns / Anglican Arctic / Moravian Archives,Non-Party Request / Subpoena,"Sacramental, burial, hostel staffing & federal grant records",INU-VEC-0102;0103;0106;0195,PENDING_COUNSEL_APPROVAL
+DISC-009,UK National Archives (Kew),UK FOI 2000 / Archival,"1670 Charter, 1769 Moravian grant, 1868-70 Deed, 1880 Arctic Order",INU-VEC-0122;0124;0190;0195,PENDING_COUNSEL_APPROVAL
+DISC-010,US NARA (College Park),US FOIA (5 U.S.C. § 552),"Crystal II (Iqaluit 1942), DEW Line USAF hazmat/construction",INU-VEC-0097;0098,PENDING_COUNSEL_APPROVAL
+DISC-011,Vatican Apostolic Archive,Archival Inquiry,1452/1455/1493/1537 bulls & Oblate records,INU-VEC-0017;0181;0182;0183;0187,PENDING_COUNSEL_APPROVAL
+DISC-012,The North West Company Inc.,Regulatory / Subpoena,Nutrition North subsidy pass-through ledgers & freight invoices,INU-VEC-0078,PENDING_COUNSEL_APPROVAL

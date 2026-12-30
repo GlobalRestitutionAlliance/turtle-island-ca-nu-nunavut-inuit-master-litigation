@@ -1,0 +1,13 @@
+id: agent-citation-gate
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Verify every statutory section, SCC neutral citation, docket ID, and quote against local hashed PDFs before
+  allowing status upgrade beyond PENDING_PRIMARY_SOURCE.
+source_families:
+- Immutable_Ledger
+- LEGAL_ACCURACY_REVIEW_CHECKLIST
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

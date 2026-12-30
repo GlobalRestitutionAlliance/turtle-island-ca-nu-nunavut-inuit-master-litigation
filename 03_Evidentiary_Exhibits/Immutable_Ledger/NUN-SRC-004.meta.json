@@ -1,0 +1,21 @@
+{
+  "source_id": "NUN-SRC-004",
+  "portal_name": "Qikiqtani Inuit Association (QIA) — QTC",
+  "requested_url": "https://www.qia.ca/",
+  "final_url": "https://www.qia.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 80696,
+  "sha256": "6912ec649e7b6cf6f33a5e69af91502eccc36f47d864387b4f2a216e9a28f143",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:20Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8",
+    "Content-Length": "80696",
+    "Date": "Wed, 30 Dec 2026 05:40:16 GMT",
+    "Server": "Flywheel/5.1.0"
+  },
+  "artifact_file": "NUN-SRC-004.html"
+}

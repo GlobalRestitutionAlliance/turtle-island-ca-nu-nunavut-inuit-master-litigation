@@ -1,0 +1,1452 @@
+vector_index:
+  campaign: turtle-island-ca-nunavut-inuit-master-litigation
+  stratum: S7_FIRST_COLONIZATION
+  shard_file: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+  total_vectors: 20
+  last_updated: '2026-12-30T00:50:00-05:00'
+  status_doctrine: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+  vectors:
+  - vector_id: INU-VEC-0180
+    vector_name: 'Pre-1492 Deep Context: Norse–Dorset/Thule Contact (c. 1000 CE — L''Anse aux Meadows & Baffin Trade)'
+    historical_date: c. 1000-1400 CE
+    year_start: 1000
+    year_end: 1400
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Pre-Colonial Baseline / Deep Presence
+    significance: CONTEXTUAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: Archaeological evidence at L'Anse aux Meadows (Newfoundland, ~1000 CE, UNESCO) and Greenland Norse-Thule
+      trade artefacts across Ellesmere/Baffin Islands document 1,000+ years of continuous Inuit/Thule/Dorset occupation
+      across the Arctic prior to any European Papal Bull, Royal Charter, or Crown sovereignty claim — refuting 'empty
+      land' (*terra nullius*) narratives across a full millennium!
+    actors_and_roles:
+    - name: Dorset (Tuniit) & Thule (Ancestral Inuit) Peoples
+      category: INDIGENOUS_COMMUNITY
+      role: Sovereign continuous Arctic occupants
+      interest: Millennial continuous occupation & trade
+    - name: Greenlandic Norse Voyagers
+      category: PERSON_EXPLORER
+      role: Early transient European visitors (*Skræling* records)
+      interest: Temporary timber/walrus-ivory voyages
+    follow_the_money: Norse sought walrus ivory, furs, and timber; established zero lasting colonial sovereignty.
+    motive_and_quid_pro_quo: Establishes 1,000-year evidentiary floor proving Inuit were NOT 'recent arrivals' when
+      15th-19th century European powers claimed title.
+    beneficiaries_and_losers:
+      winners:
+      - Irrefutable archaeological continuity of Inuit/Thule ancestors
+      losers:
+      - Norse saga dehumanization ('Skræling') prefiguring later colonial framing
+      successor_beneficiaries:
+      - Archaeological baseline supporting pre-sovereignty title
+    timeline_links:
+      antecedents:
+      - Pre-1000 CE Dorset/Tuniit occupancy
+      aftermath:
+      - 1452-1493 Papal Bulls
+      - 1500-1578 Corte-Real & Frobisher
+      modern_successors:
+      - 1,026-year continuum anchor (1000 CE -> 2026 CE)!
+    linked_vectors:
+    - INU-VEC-0040
+    - INU-VEC-0181
+    - INU-VEC-0184
+    - INU-VEC-0185
+    primary_source: Parks Canada — L'Anse aux Meadows; Nunavut/Baffin archaeological records (PENDING_CAPTURE)
+    corroborating_sources: UNESCO World Heritage Centre; Canadian Museum of History
+    source_families:
+    - archaeological_record
+    - government_portal
+    citation: UNESCO / Parks Canada L'Anse aux Meadows & Arctic Thule-Norse trade literature (PENDING_CAPTURE).
+    evidence_hook: Deep-time baseline per Cuba Baseline §5.1 full-continuum sweep.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0181
+    vector_name: Papal Bull Dum Diversas (June 18, 1452 — Pope Nicholas V)
+    historical_date: '1452-06-18'
+    year_start: 1452
+    year_end: 1452
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Doctrine of Discovery Root Decree
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: International_HR
+    description: Issued June 18, 1452 by Pope Nicholas V to King Afonso V of Portugal, *Dum Diversas* authorized
+      Christian monarchs to invade, capture, vanquish, and reduce non-Christian peoples ('Saracens and pagans')
+      to 'perpetual servitude' and seize their kingdoms, lands, and possessions — laying the juridical cornerstone
+      for European colonial subjugation later repudiated by the Vatican on March 30, 2023.
+    actors_and_roles:
+    - name: Pope Nicholas V / Holy See
+      category: CHURCH_INSTITUTION
+      role: Issued theological-legal license for conquest & enslavement
+      interest: Expand papal-Christian dominion
+    - name: King Afonso V of Portugal
+      category: GOVERNMENT_FOREIGN
+      role: Recipient monarch launching Atlantic expansion
+      interest: Monopolize conquest & slave-trade wealth
+    follow_the_money: Authorized extraction of sovereign lands, trade monopolies, and enslaved labor across non-Christian
+      worlds.
+    motive_and_quid_pro_quo: Theological-legal invention converting non-Christian sovereignty into forfeitable property.
+    beneficiaries_and_losers:
+      winners:
+      - European colonial crowns & papal treasury
+      losers:
+      - Global non-Christian Indigenous nations including Turtle Island & Arctic peoples
+      successor_beneficiaries:
+      - 1455 Romanus Pontifex -> 1493 Inter caetera -> 1823 Johnson v. M'Intosh -> 2023 Vatican repudiation
+    timeline_links:
+      antecedents:
+      - Pre-1452 Crusades legal theory
+      aftermath:
+      - 1455 Romanus Pontifex
+      - 1493 Inter caetera
+      - 2023 Vatican Repudiation
+      modern_successors:
+      - Absolute doctrinal root connected directly to INU-VEC-0017 (2023)!
+    linked_vectors:
+    - INU-VEC-0017
+    - INU-VEC-0180
+    - INU-VEC-0182
+    - INU-VEC-0183
+    - INU-VEC-0187
+    primary_source: Vatican 2023 Statement (NUN-SRC-026); Vatican Apostolic Archive (PENDING_CAPTURE)
+    corroborating_sources: 'TRC Calls #45, #47-49; UN Permanent Forum on Indigenous Issues'
+    source_families:
+    - ecclesiastical_record
+    - commission_report
+    citation: Pope Nicholas V, Dum Diversas (June 18, 1452), addressed in Holy See Joint Statement (Mar. 30, 2023).
+    evidence_hook: Linked directly to captured artifact NUN-SRC-026.
+    source_artifact_id: NUN-SRC-026
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: df5c44e42295f83528728e552a88b01a3ceb34138824a490a66b6732e3c5b531
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-026.html
+    source_artifact_url: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0182
+    vector_name: Papal Bull Romanus Pontifex (Jan. 8, 1455 — Pope Nicholas V)
+    historical_date: '1455-01-08'
+    year_start: 1455
+    year_end: 1455
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Doctrine of Discovery Charter
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: International_HR
+    description: Reinforced *Dum Diversas* by granting Portugal perpetual monopoly over trade, navigation, and territorial
+      claims over 'discovered' non-Christian lands — establishing the template of state-chartered commercial-territorial
+      monopolies later replicated by Elizabeth I (Cathay Company 1577) and Charles II (Hudson's Bay Company 1670)!
+    actors_and_roles:
+    - name: Pope Nicholas V / Holy See
+      category: CHURCH_INSTITUTION
+      role: Codified monopoly-by-discovery doctrine
+      interest: Enforce Catholic geopolitical partition
+    - name: Portuguese Crown
+      category: GOVERNMENT_FOREIGN
+      role: Holder of perpetual monopoly
+      interest: Exclude European rivals
+    follow_the_money: Direct juridical precursor of chartered-company monopolies (Cathay Co., Company of New France,
+      HBC).
+    motive_and_quid_pro_quo: Codified principle that discovery by a Christian monarch extinguishes prior non-Christian
+      title.
+    beneficiaries_and_losers:
+      winners:
+      - European chartered monopolies & crowns
+      losers:
+      - Dispossessed Indigenous societies worldwide
+      successor_beneficiaries:
+      - 1493 Inter caetera -> 1670 HBC Charter -> 2023 Vatican repudiation
+    timeline_links:
+      antecedents:
+      - 1452 Dum Diversas
+      aftermath:
+      - 1493 Inter caetera
+      - 1501 Corte-Real slave raid
+      modern_successors:
+      - Chartered-monopoly ancestor of HBC 1670
+    linked_vectors:
+    - INU-VEC-0017
+    - INU-VEC-0181
+    - INU-VEC-0183
+    - INU-VEC-0185
+    - INU-VEC-0190
+    primary_source: Vatican 2023 Statement (NUN-SRC-026)
+    corroborating_sources: UNPFII Doctrine of Discovery Study (2012)
+    source_families:
+    - ecclesiastical_record
+    - un_record
+    citation: Pope Nicholas V, Romanus Pontifex (Jan. 8, 1455), cited in Holy See Joint Statement (Mar. 30, 2023).
+    evidence_hook: Linked directly to NUN-SRC-026.
+    source_artifact_id: NUN-SRC-026
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: df5c44e42295f83528728e552a88b01a3ceb34138824a490a66b6732e3c5b531
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-026.html
+    source_artifact_url: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0183
+    vector_name: Papal Bull Inter caetera (May 4, 1493 — Pope Alexander VI) & Doctrine of Discovery
+    historical_date: '1493-05-04'
+    year_start: 1493
+    year_end: 1493
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Doctrine of Discovery Partition
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: International_HR
+    description: Following Columbus's 1492 voyage, Pope Alexander VI issued *Inter caetera* dividing non-Christian
+      lands of the Americas along a papal meridian line between Spain and Portugal — subsequently adapted by English
+      and French Protestant/Catholic crowns into the common-law 'Doctrine of Discovery' underpinning underlying
+      Crown title claims across Turtle Island (including Canada's assertion of underlying title over Inuit and Métis
+      homelands!).
+    actors_and_roles:
+    - name: Pope Alexander VI / Holy See
+      category: CHURCH_INSTITUTION
+      role: Purported to partition entire Western Hemisphere
+      interest: Arbitrate Spain-Portugal imperial rivalry
+    - name: Crowns of Spain, Portugal (later France & England)
+      category: GOVERNMENT_FOREIGN
+      role: Claimed 'discovery' rights over inhabited Americas
+      interest: Justify extraction & sovereignty
+    follow_the_money: Global hemisphere-wide wealth partition executed strictly on European parchment — zero Indigenous
+      knowledge or consent.
+    motive_and_quid_pro_quo: 'Still haunting Canadian underlying-title jurisprudence until explicitly purged (TRC
+      Calls #45, #47-49; UNDA s. 5).'
+    beneficiaries_and_losers:
+      winners:
+      - European imperial powers & successor settler states
+      losers:
+      - All Indigenous peoples of the Americas
+      successor_beneficiaries:
+      - 1496 Cabot Letters Patent -> 1823 Johnson v. M'Intosh -> 2023 Vatican repudiation
+    timeline_links:
+      antecedents:
+      - 1452 Dum Diversas
+      - 1455 Romanus Pontifex
+      aftermath:
+      - 1496/1497 Cabot
+      - 1534 Cartier
+      - 1670 HBC
+      - 2023 Vatican repudiation
+      modern_successors:
+      - Direct doctrinal target of 2023 repudiation & Draft Statement of Claim
+    linked_vectors:
+    - INU-VEC-0017
+    - INU-VEC-0181
+    - INU-VEC-0182
+    - INU-VEC-0184
+    - INU-VEC-0187
+    primary_source: Vatican 2023 Statement (NUN-SRC-026); Gilder Lehrman / Vatican Archive
+    corroborating_sources: 'TRC Calls #45-49; UNDA (2021)'
+    source_families:
+    - ecclesiastical_record
+    - commission_report
+    citation: Pope Alexander VI, Inter caetera (May 4, 1493), cited in Holy See Joint Statement (Mar. 30, 2023).
+    evidence_hook: Linked directly to NUN-SRC-026.
+    source_artifact_id: NUN-SRC-026
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: df5c44e42295f83528728e552a88b01a3ceb34138824a490a66b6732e3c5b531
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-026.html
+    source_artifact_url: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0184
+    vector_name: 1496-1497 John Cabot (Giovanni Caboto) — Henry VII Letters Patent Claiming Northern North America
+    historical_date: 1496-03-05 / 1497-06-24
+    year_start: 1496
+    year_end: 1497
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: English Discovery Letters Patent
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: Constitutional_Jurisprudence
+    description: England's King Henry VII granted John Cabot (Giovanni Caboto) and sons Letters Patent (March 5,
+      1496) authorizing them to 'subdue, occupy and possess' all lands of 'heathens and infidels' unknown to Christians
+      — Cabot's June 1497 landfall (Newfoundland/Labrador/Cape Breton, disputed exact site) became the foundational
+      English paper claim to Canada.
+    actors_and_roles:
+    - name: King Henry VII of England
+      category: GOVERNMENT_IMPERIAL
+      role: Issued discovery patent explicitly invoking non-Christian status
+      interest: Claim Atlantic cod & Asian trade route
+    - name: John Cabot (Giovanni Caboto) & Bristol Merchants
+      category: PERSON_EXPLORER
+      role: Expedition leader & commercial financiers
+      interest: Monopolize northern trade (1/5 Crown royalty!)
+    follow_the_money: Letters Patent reserved **1/5 (20%) of net profit** to the English Crown — first recorded
+      colonial resource-royalty clause in Canadian history!
+    motive_and_quid_pro_quo: Direct English adaptation of the Papal Discovery framework to northern North America.
+    beneficiaries_and_losers:
+      winners:
+      - English Crown & Bristol merchant syndicates
+      losers:
+      - Beothuk, Mi'kmaq, Innu & Labrador Inuit
+      successor_beneficiaries:
+      - 1576 Frobisher -> 1670 HBC Charter -> 1880 Arctic Transfer
+    timeline_links:
+      antecedents:
+      - 1493 Inter caetera
+      aftermath:
+      - 1500-1501 Corte-Real
+      - 1534 Cartier
+      - 1576 Frobisher
+      modern_successors:
+      - 530-year line from 1496 20% Crown royalty to modern mining royalties
+    linked_vectors:
+    - INU-VEC-0180
+    - INU-VEC-0183
+    - INU-VEC-0185
+    - INU-VEC-0188
+    primary_source: Letters Patent of Henry VII (March 5, 1496) — UK National Archives / LAC (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; British Library
+    source_families:
+    - imperial_record
+    - government_archive
+    citation: Letters Patent of King Henry VII to John Cabot (Mar. 5, 1496) (PENDING_CAPTURE).
+    evidence_hook: UK National Archives / Letters Patent of Henry VII (1496, ancient document); 20% Crown royalty
+      ancestor.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0185
+    vector_name: 1500-1501 Gaspar Corte-Real Expeditions — Abduction & Enslavement of ~57 Northeastern Indigenous
+      Captives
+    historical_date: 1500-1501
+    year_start: 1500
+    year_end: 1501
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Slave Raid & Forced Transatlantic Transport
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: International_HR
+    description: Sailing under Portuguese King Manuel I to Newfoundland and Labrador (1500-1501), Gaspar Corte-Real's
+      expedition violently captured roughly **57 Indigenous people** (likely Beothuk and/or neighboring Labrador
+      Indigenous/Inuit-adjacent communities — exact ethnolinguistic identification debated by historians!) and shipped
+      them back to Lisbon in chains to be sold into slavery to finance the voyage.
+    actors_and_roles:
+    - name: Gaspar Corte-Real & Portuguese Expedition
+      category: PERSON_EXPLORER
+      role: Abducted ~57 Indigenous people for Lisbon slave market
+      interest: Recoup voyage financing costs
+    - name: King Manuel I of Portugal
+      category: GOVERNMENT_FOREIGN
+      role: Royal sponsor under Romanus Pontifex/Tordesillas
+      interest: Claim northeastern lands & human cargo
+    - name: ~57 Captured Indigenous People (Beothuk / Labrador / Inuit-adjacent)
+      category: INDIGENOUS_COMMUNITY
+      role: First documented mass transatlantic enslavement from Canada
+      interest: Loss of freedom, family, and life
+    follow_the_money: Humans explicitly treated as financial collateral to offset exploration voyage expenses in
+      Lisbon (documented by Venetian ambassador Pietro Pasqualigo, Oct. 1501!).
+    motive_and_quid_pro_quo: Earliest documented European atrocity against northeastern Turtle Island peoples —
+      directly implementing 1452 *Dum Diversas*!
+    beneficiaries_and_losers:
+      winners:
+      - Portuguese Crown & Lisbon slave buyers
+      losers:
+      - ~57 abducted Indigenous captives & devastated coastal families
+      successor_beneficiaries:
+      - Repeated by Frobisher (1577) & 17th-century slaving
+    timeline_links:
+      antecedents:
+      - 1452 Dum Diversas
+      - 1455 Romanus Pontifex
+      - 1494 Treaty of Tordesillas
+      aftermath:
+      - 1534 Cartier kidnapping
+      - 1577 Frobisher abduction of Kalicho, Arnaq & Nutaaq
+      modern_successors:
+      - 525-year continuum of Indigenous forced removal from northern shores
+    linked_vectors:
+    - INU-VEC-0180
+    - INU-VEC-0182
+    - INU-VEC-0184
+    - INU-VEC-0186
+    - INU-VEC-0188
+    primary_source: LAC Early Exploration records; Pietro Pasqualigo Letter (Oct. 1501) (PENDING_CAPTURE)
+    corroborating_sources: National Humanities Center; Wikipedia cross-refs (verify primary translation)
+    source_families:
+    - imperial_record
+    - archive_record
+    citation: Gaspar Corte-Real 1501 expedition / Pasqualigo dispatch (Oct. 1501) (PENDING_PRIMARY_SOURCE).
+    evidence_hook: Explicitly note historical debate whether captives were Beothuk, Innu, Mi'kmaq, or Inuit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0186
+    vector_name: 1534 Jacques Cartier — Gaspé Cross, French Claim & Abduction of Domagaya & Taignoagny
+    historical_date: 1534-07
+    year_start: 1534
+    year_end: 1536
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: French Sovereign Claim & Abduction
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: Sailing for King Francis I, Jacques Cartier erected a 30-foot cross at Gaspé (July 1534) inscribed
+      'Vive le Roy de France' claiming St. Lawrence Indigenous lands over Chief Donnacona's objections, and abducted
+      Donnacona's sons Domagaya and Taignoagny (and later Donnacona himself in 1536, who died in France!). Establishes
+      France's rival colonial claim — setting the stage for New France, Acadia, and Métis ethnogenesis!
+    actors_and_roles:
+    - name: Jacques Cartier & King Francis I of France
+      category: PERSON_EXPLORER
+      role: Planted cross & abducted St. Lawrence Haudenosaunee leaders
+      interest: Bypass papal Iberian monopoly for French empire
+    - name: Chief Donnacona, Domagaya & Taignoagny (Stadacona)
+      category: PERSON_INDIGENOUS
+      role: Protested cross; abducted to France
+      interest: Sovereign resistance; deaths in exile
+    follow_the_money: Commercial quest for Asian route & mythical 'Kingdom of Saguenay' gold/diamonds (turned out
+      quartz/pyrite, echoing Frobisher!).
+    motive_and_quid_pro_quo: Establishes French-Indigenous contact pattern blending strategic diplomacy with abduction
+      and unilateral cross-planting.
+    beneficiaries_and_losers:
+      winners:
+      - French Crown territorial claim to St. Lawrence
+      losers:
+      - Stadacona leadership abducted/killed abroad
+      successor_beneficiaries:
+      - 1605 Port-Royal & 1608 Québec -> Métis origins
+    timeline_links:
+      antecedents:
+      - 1493 Inter caetera
+      - 1501 Corte-Real
+      aftermath:
+      - 1537 Sublimis Deus
+      - 1605 Port-Royal
+      - 1608 Québec
+      modern_successors:
+      - French colonial stem leading directly to 1605-1610 Métis contact zones
+    linked_vectors:
+    - INU-VEC-0185
+    - INU-VEC-0187
+    - INU-VEC-0189
+    primary_source: Cartier's Voyages (1534/1536) — LAC (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia
+    source_families:
+    - archive_record
+    - imperial_record
+    citation: Jacques Cartier, Relation originale du voyage (1534) (PENDING_CAPTURE).
+    evidence_hook: LAC archival relation of Cartier (1534/1536, ancient document); early French-Indigenous abduction/claim
+      record.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0187
+    vector_name: 1537 Papal Bull Sublimis Deus (Pope Paul III) — Ignored Prohibition Against Enslaving Indigenous
+      Peoples
+    historical_date: '1537-06-02'
+    year_start: 1537
+    year_end: 1537
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Ecclesiastical Human-Rights Decree (Ignored)
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: International_HR
+    description: On June 2, 1537, Pope Paul III issued *Sublimis Deus*, explicitly declaring Indigenous peoples
+      of the Americas are 'truly men' who must NOT be deprived of their liberty or property nor enslaved. The Vatican
+      cited *Sublimis Deus* in March 2023 as having superseded 15th-century bulls — yet European colonial powers
+      systematically ignored it for centuries (e.g., Frobisher 1577, New France *panis* slavery, residential schools!).
+    actors_and_roles:
+    - name: Pope Paul III
+      category: CHURCH_INSTITUTION
+      role: Prohibited Indigenous enslavement & property seizure
+      interest: Counter extreme Spanish/Portuguese abuses
+    - name: European Colonial Crowns & Merchants
+      category: GOVERNMENT_FOREIGN
+      role: Ignored prohibition in practice
+      interest: Continue land seizure & forced labor
+    follow_the_money: Proves European powers acted WITH express contemporaneous moral/canonical notice that Indigenous
+      liberty and property were inviolable!
+    motive_and_quid_pro_quo: Forecloses 'they didn't know better by standards of the day' apologetics!
+    beneficiaries_and_losers:
+      winners:
+      - Historical proof of contemporaneous moral standard
+      losers:
+      - Ignored for 450+ years in practice
+      successor_beneficiaries:
+      - Cited in 2023 Vatican Doctrine of Discovery repudiation
+    timeline_links:
+      antecedents:
+      - 1452 Dum Diversas
+      - 1493 Inter caetera
+      - 1501 Corte-Real
+      aftermath:
+      - 1577 Frobisher abductions
+      - 2023 Vatican repudiation
+      modern_successors:
+      - Impeaches 'historical-standards' Crown defense
+    linked_vectors:
+    - INU-VEC-0017
+    - INU-VEC-0181
+    - INU-VEC-0183
+    - INU-VEC-0186
+    - INU-VEC-0188
+    primary_source: Vatican 2023 Statement (NUN-SRC-026); Sublimis Deus text (PENDING_CAPTURE)
+    corroborating_sources: PBS; Courthouse Libraries BC
+    source_families:
+    - ecclesiastical_record
+    citation: Pope Paul III, Sublimis Deus (June 2, 1537), referenced in Holy See Statement (Mar. 30, 2023).
+    evidence_hook: Linked directly to NUN-SRC-026.
+    source_artifact_id: NUN-SRC-026
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: df5c44e42295f83528728e552a88b01a3ceb34138824a490a66b6732e3c5b531
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-026.html
+    source_artifact_url: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0188
+    vector_name: 1576-1578 Sir Martin Frobisher / Cathay Company — Baffin Island Invasion & Abduction of Kalicho,
+      Arnaq & Nutaaq
+    historical_date: 1576-1578
+    year_start: 1576
+    year_end: 1578
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: First English Arctic Extraction & Inuit Abduction
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Arctic_Mining_CCAA
+    description: First sustained English colonial intrusion into **Nunavut / Baffin Island Inuit territory**! Sponsored
+      by Queen Elizabeth I and London financier Michael Lok (Cathay Company), Sir Martin Frobisher led three voyages
+      (1576, 1577, 1578) mining ~1,300+ tonnes of black rock from Kodlunarn Island (worthless iron pyrite/'fool's
+      gold'!). After violent 1576-77 clashes, Frobisher **abducted three Inuit in 1577 — Kalicho (man), Arnaq (woman),
+      and infant Nutaaq** — hauling them to England as trophies for Elizabeth I. Kalicho died of broken ribs in
+      Bristol (Nov. 1577); Arnaq and baby Nutaaq died shortly after from measles! Portraits painted by John White.
+    actors_and_roles:
+    - name: Sir Martin Frobisher & Cathay Company (Michael Lok, Queen Elizabeth I)
+      category: CORPORATION_HISTORIC
+      role: Joint-stock Arctic mining/Northwest Passage venture
+      interest: Gold speculation & English Arctic claim
+    - name: Kalicho, Arnaq & infant Nutaaq (Baffin Island Inuit)
+      category: INDIGENOUS_COMMUNITY
+      role: First named Inuit abducted to Europe; all three died within weeks
+      interest: Violent capture, exhibition, disease death
+    - name: John White (Elizabethan Artist)
+      category: PERSON_MEDIA
+      role: Painted ethnographic portraits of captives
+      interest: Propaganda/curiosity display for English court
+    follow_the_money: Cathay Company crashed as one of England's earliest joint-stock mining bubbles (Michael Lok
+      bankrupted/imprisoned for debt!), foreshadowing 448 years of Arctic mining boom-bust insolvencies ending in
+      **Baffinland CCAA (2026)** on the VERY SAME Baffin Island!
+    motive_and_quid_pro_quo: 'Staggering symmetry: **1577 Cathay Company iron-pyrite mining bubble on Baffin Island
+      → 2026 Baffinland Iron Mines CCAA insolvency on Baffin Island!**'
+    beneficiaries_and_losers:
+      winners:
+      - Temporary propaganda prestige & Elizabethan maritime expansion
+      losers:
+      - Kalicho, Arnaq, Nutaaq dead; Inuit violent first contact with English empire; investors ruined
+      successor_beneficiaries:
+      - British Arctic claim lineage -> 1610 Hudson -> 1670 HBC -> 1880 Order -> 2026 Baffinland
+    timeline_links:
+      antecedents:
+      - 1496 Cabot Patent
+      - 1501 Corte-Real
+      - 1537 Sublimis Deus
+      aftermath:
+      - 1610 Henry Hudson
+      - 1616 Baffin/Bylot
+      - 1670 HBC Charter
+      modern_successors:
+      - Iconic Nunavut founding-trauma vector — demand repatriation/dignity recognition!
+    linked_vectors:
+    - INU-VEC-0061
+    - INU-VEC-0184
+    - INU-VEC-0185
+    - INU-VEC-0187
+    - INU-VEC-0191
+    primary_source: Parks Canada — Kodlunarn Island; Royal Museums Greenwich; British Museum (John White)
+    corroborating_sources: Nunatsiaq News; University of Kent; Arnolfini Bristol archive
+    source_families:
+    - imperial_record
+    - archive_record
+    - press_archive
+    citation: Frobisher Voyages / Dionyse Settle (1577) & George Best (1578) narratives (PENDING_CAPTURE).
+    evidence_hook: 'First named Inuit victims in written European record: Kalicho, Arnaq, Nutaaq.'
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0189
+    vector_name: 1605 Port-Royal (Acadia), 1608 Québec & 1610 Étienne Brûlé — EARLIEST EUROPEAN-MÉTIS CONTACT ZONE
+    historical_date: 1605-1610
+    year_start: 1605
+    year_end: 1610
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Métis Origin Anchor — First European Colonization
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: '**REQUESTED RETROACTIVE ORIGIN ANCHOR!** Following the founding of **Port-Royal in Acadia (1605)**
+      (Mi''kmaq alliance, earliest roots of Eastern/Acadian mixed-ancestry lineages!) and **Québec (1608)** by Samuel
+      de Champlain, Champlain in **1610** sent young **Étienne Brûlé** to live among the Algonquin and Wendat (Huron)
+      peoples as the archetype of the *coureurs de bois* — entering the Great Lakes watershed and launching the
+      century-long French-Indigenous fur-trade kinship network (*mariage à la façon du pays*) that directly begat
+      the **Métis people**!'
+    actors_and_roles:
+    - name: Samuel de Champlain (Lieutenant of New France)
+      category: PERSON_EXPLORER
+      role: Founded Québec (1608) & sent young interpreters into Indigenous nations
+      interest: Forge fur-trade alliances against rivals & England
+    - name: Étienne Brûlé (Archetype Coureur de Bois, 1610)
+      category: PERSON_EXPLORER
+      role: First recorded European embedded in Algonquin/Wendat interior
+      interest: Broker trade, language & Great Lakes mapping
+    - name: Algonquin, Wendat, Mi'kmaq & Innu Nations
+      category: INDIGENOUS_COMMUNITY
+      role: Sovereign hosts controlling interior waterways & trade
+      interest: Diplomatic kinship alliances (*mariage à la façon du pays*)
+    follow_the_money: French fur-trade merchants (Sieur de Monts / Company of One Hundred Associates lineage) profited
+      from beaver-pelt exports powered by Indigenous women's processing labor and *coureur de bois* kinship intermediaries!
+    motive_and_quid_pro_quo: 'Note scholarly precision: historians distinguish (a) **1605-1670 early mixed-ancestry
+      contact zones** (Acadia, St. Lawrence, Great Lakes) from (b) **mid-1700s-1816 cohesive Métis ethnogenesis**
+      (*la nouvelle nation* at Great Lakes & Red River). Both layers are rigorously mapped here without conflation!'
+    beneficiaries_and_losers:
+      winners:
+      - French fur-trade monopolies & alliance builders
+      losers:
+      - Subsequent European imperial wars, epidemics (smallpox!) & later erasure of Indigenous mothers' rights
+      successor_beneficiaries:
+      - 1626 La Tour -> 1663-1670 *mariage à la façon du pays* -> 1740s Great Lakes Métis -> 1783 NWC -> 1816 Seven
+        Oaks -> 2003 Powley -> 2026 Bill C-39!
+    timeline_links:
+      antecedents:
+      - 1534 Cartier
+      - Pre-contact Indigenous trade diplomacy
+      aftermath:
+      - 1626 Charles de La Tour
+      - 1627 Compagnie des Cent-Associés
+      - 1740s Great Lakes Métis
+      modern_successors:
+      - 'Terminal anchor of requested retroactive vein: Bill C-39 (2026) -> 1605/1610 Métis origin!'
+    linked_vectors:
+    - INU-VEC-0002
+    - INU-VEC-0124
+    - INU-VEC-0186
+    - INU-VEC-0190
+    - INU-VEC-0192
+    - INU-VEC-0193
+    - INU-VEC-0194
+    - INU-VEC-0198
+    primary_source: The Canadian Encyclopedia (Étienne Brûlé; Port-Royal; Québec); Métis Museum
+    corroborating_sources: Indigenous Peoples Atlas of Canada; MNO; NAC-CNA
+    source_families:
+    - archive_record
+    - academic_policy
+    - indigenous_submission
+    citation: Samuel de Champlain, Les Voyages (1613) — 1605-1610 entries (PENDING_CAPTURE).
+    evidence_hook: Scholarly distinction between early mixed-ancestry contact (1605-1610) & cohesive Métis nationhood
+      (1700s-1816) preserved cleanly.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: Exact terminal origin requested by operator 2026-12-30.
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0190
+    vector_name: May 2, 1670 — Hudson's Bay Company Royal Charter (King Charles II & Rupert's Land)
+    historical_date: '1670-05-02'
+    year_start: 1670
+    year_end: 1670
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Imperial Corporate Charter — Rupert's Land
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: HBC_Corporate_Succession
+    description: On May 2, 1670, King Charles II of England granted a Royal Charter to 'The Governor and Company
+      of Adventurers of England trading into Hudson's Bay' (led by Prince Rupert, Duke of Cumberland!) conferring
+      a perpetual commercial monopoly, legislative/judicial powers, and purported proprietary ownership over ALL
+      lands draining into Hudson Bay — **Rupert's Land** (~3.9 million km², roughly 1/3 of modern Canada, enveloping
+      Inuit, Cree, Anishinaabe, Dene, and future Métis homelands!) — for a rent of 'two elks and two black beavers'
+      whenever the monarch entered the territory! ZERO Indigenous nations consented or were notified!
+    actors_and_roles:
+    - name: King Charles II of England
+      category: GOVERNMENT_IMPERIAL
+      role: Issued Charter asserting divine/Discovery dominion over 3.9M km²
+      interest: Reward royalist aristocrats & undercut France
+    - name: Prince Rupert & 17 Founding Adventurers (HBC)
+      category: CORPORATION_HISTORIC
+      role: Original corporate monopoly syndicate
+      interest: Extract continental beaver-fur wealth for London
+    - name: Pierre-Esprit Radisson & Médard Chouart, Sieur des Groseilliers
+      category: PERSON_EXPLORER
+      role: French-origin fur-trade brokers switching sides to England
+      interest: Monetize Hudson Bay route after New France confiscated furs
+    - name: Inuit, Cree, Anishinaabe, Dene & Ancestral Métis
+      category: INDIGENOUS_COMMUNITY
+      role: Wholly unconsulted sovereign inhabitants
+      interest: Converted into 'Company' trade subjects on paper
+    follow_the_money: Paid **two elks + two black beavers** nominal rent for ~3.9M km²; generated **355 years of
+      continuous corporate wealth accumulation** (1670 Charter -> 1869-70 £300K + 7M acres Deed of Surrender ->
+      2025 CCAA $18M Weston/Thomson Charter auction!).
+    motive_and_quid_pro_quo: 'ABSOLUTE centerpiece of the **356-year corporate-colonial spine**: literally a 17th-century
+      London joint-stock monopoly acting as landlord, government, court, and bank over Inuit & Métis lands!'
+    beneficiaries_and_losers:
+      winners:
+      - English Crown, Prince Rupert, London investors, 355 years of HBC shareholders & 2025 creditors
+      losers:
+      - Every Indigenous nation inside the Hudson Bay watershed
+      successor_beneficiaries:
+      - 2025 HBC CCAA Liquidation & $18M Charter donation (INU-VEC-0063)
+    timeline_links:
+      antecedents:
+      - 1455 Romanus Pontifex
+      - 1610 Henry Hudson
+      - 1660s Radisson/Groseilliers
+      aftermath:
+      - 1713 Treaty of Utrecht
+      - 1811 Selkirk Grant
+      - 1821 NWC Merger
+      - 1869-70 Deed of Surrender
+      - 2025 CCAA
+      modern_successors:
+      - Directly mirrors Bill C-39's top-down geographic zoning of inhabited lands!
+    linked_vectors:
+    - INU-VEC-0004
+    - INU-VEC-0063
+    - INU-VEC-0078
+    - INU-VEC-0122
+    - INU-VEC-0151
+    - INU-VEC-0154
+    - INU-VEC-0182
+    - INU-VEC-0189
+    - INU-VEC-0191
+    - INU-VEC-0193
+    - INU-VEC-0196
+    - INU-VEC-0221
+    primary_source: HBC Royal Charter (May 2, 1670) — Archives of Manitoba / HBCA
+    corroborating_sources: Justice Laws Canada; Manitoba Museum; Canadian Encyclopedia; 2025 ONSC CCAA orders
+    source_families:
+    - corporate_record
+    - imperial_record
+    - archive_record
+    citation: Royal Charter Incorporating the Hudson's Bay Company (May 2, 1670) (HBCA / Archives of Manitoba —
+      PENDING_CAPTURE).
+    evidence_hook: Anchor corporate spine connecting 1670 -> 1869-70 -> 2025!
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0191
+    vector_name: 1610-1611 Henry Hudson (Hudson Bay) & 1616 William Baffin / Robert Bylot (Baffin Bay / Nunavut)
+    historical_date: 1610-1616
+    year_start: 1610
+    year_end: 1616
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: English Arctic Mapping Claims
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: Constitutional_Jurisprudence
+    description: English navigators Henry Hudson (1610-1611, aboard *Discovery*, mapping Hudson Bay) and William
+      Baffin & Robert Bylot (1616, charting Davis Strait, Baffin Bay, Smith Sound, Jones Sound & Lancaster Sound)
+      created the cartographic foundation later invoked by Charles II in 1670 (Hudson Bay watershed) and Great Britain
+      in 1880 (Arctic Archipelago).
+    actors_and_roles:
+    - name: Henry Hudson, William Baffin & Robert Bylot
+      category: PERSON_EXPLORER
+      role: Mapped Inuit coastal waters for London syndicates
+      interest: Find Northwest Passage to Asia
+    - name: Muscovy Company / Merchant Adventurers of London
+      category: CORPORATION_HISTORIC
+      role: Syndicate financing Arctic discovery
+      interest: Monopolize eastern trade routes
+    - name: Eastern Arctic & Hudson Bay Inuit
+      category: INDIGENOUS_COMMUNITY
+      role: Inhabiting every mapped coast and sound
+      interest: Names overwritten with English aristocratic place names
+    follow_the_money: Private London merchant syndicates financed mapping voyages creating proprietary 'discovery'
+      claims invoked for centuries.
+    motive_and_quid_pro_quo: 'Cartographic erasure: replacing ancient Inuktitut toponyms (Tallurutiup Imanga, etc.)
+      with English monarchs/patrons (Baffin, Hudson, Lancaster, Davis).'
+    beneficiaries_and_losers:
+      winners:
+      - English maritime claims (1670 Charter, 1880 Transfer)
+      losers:
+      - Toponymic & sovereign erasure of Inuit waters
+      successor_beneficiaries:
+      - Modern Tallurutiup Imanga National Marine Conservation Area Inuit co-governance
+    timeline_links:
+      antecedents:
+      - 1576-1578 Frobisher
+      aftermath:
+      - 1670 HBC Charter
+      - 1820s Arctic Whaling
+      - 1880 Adjacent Territories Order
+      modern_successors:
+      - Cartographic-erasure node
+    linked_vectors:
+    - INU-VEC-0124
+    - INU-VEC-0188
+    - INU-VEC-0190
+    primary_source: Hakluyt Society / British Library (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Parks Canada
+    source_families:
+    - imperial_record
+    - archive_record
+    citation: Purchas His Pilgrimes / Baffin 1616 & Hudson 1610-11 voyage logs (PENDING_CAPTURE).
+    evidence_hook: Hakluyt/British Library voyage logs (1610-1616, ancient documents); cartographic-erasure baseline.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0192
+    vector_name: 1626 Charles de Saint-Étienne de La Tour (Acadia) & 1627 Compagnie des Cent-Associés
+    historical_date: 1626-1635
+    year_start: 1626
+    year_end: 1635
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Early Acadian Mixed-Ancestry & Chartered Monopoly
+    significance: MEDIUM
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: In Acadia, Charles de Saint-Étienne de La Tour forged early French-Mi'kmaq/Wolastoqiyik diplomatic
+      and familial alliances (precursor to Acadian/Eastern mixed-ancestry debates), while in 1627 Cardinal Richelieu
+      chartered the *Compagnie des Cent-Associés* (Company of New France) granting a vast fur/settlement monopoly
+      over New France — notably promising converted Indigenous peoples equal status as French subjects while entrenching
+      Crown dominion.
+    actors_and_roles:
+    - name: Charles de Saint-Étienne de La Tour
+      category: PERSON_EXPLORER
+      role: Acadian governor forming Indigenous alliances & kinship
+      interest: Navigate Franco-English rivalry in Acadia
+    - name: Cardinal Richelieu / Compagnie des Cent-Associés (100 Associates)
+      category: CORPORATION_HISTORIC
+      role: First major French chartered monopoly in Canada
+      interest: Colonize St. Lawrence & monetize fur trade
+    - name: Mi'kmaq, Wolastoqiyik & St. Lawrence First Nations
+      category: INDIGENOUS_COMMUNITY
+      role: Sovereign trading/military partners
+      interest: Navigate competing European factions
+    follow_the_money: Private-shareholder capital (100 investors @ 3,000 livres each — verify!) backed early colony
+      while capturing fur monopoly revenues.
+    motive_and_quid_pro_quo: Demonstrates parallel French chartered-monopoly model predating English HBC (1670)
+      by 43 years — and highlights early religious-assimilation clause ('converted = French').
+    beneficiaries_and_losers:
+      winners:
+      - French Crown & monopoly investors
+      losers:
+      - Indigenous sovereignty subordinated to assimilation terms
+      successor_beneficiaries:
+      - 1663 Crown takeover -> 1665-1673 Filles du Roi -> interior *coureurs de bois*
+    timeline_links:
+      antecedents:
+      - 1605 Port-Royal
+      - 1608 Québec
+      - 1610 Étienne Brûlé
+      aftermath:
+      - 1663 Royal Government of New France
+      - 1670 HBC Charter
+      modern_successors:
+      - Eastern-contact comparative Métis context (carefully distinguished from Red River Métis Nation!)
+    linked_vectors:
+    - INU-VEC-0161
+    - INU-VEC-0189
+    - INU-VEC-0193
+    - INU-VEC-0194
+    primary_source: LAC New France Charters (1627); Dictionary of Canadian Biography (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia
+    source_families:
+    - imperial_record
+    - corporate_record
+    - archive_record
+    citation: Édit de création de la Compagnie des Cent-Associés (Apr. 29, 1627) (PENDING_CAPTURE).
+    evidence_hook: Verify exact 3,000-livre investor figure during Phase G.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0193
+    vector_name: 1663-1713 Filles du Roi vs. Mariage à la Façon du Pays & Treaty of Utrecht (1713)
+    historical_date: 1663-1713
+    year_start: 1663
+    year_end: 1713
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Kinship Politics & Imperial Land Swap
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: When Louis XIV assumed direct royal control of New France (1663) and shipped ~800 *Filles du Roi*
+      (1663-1673) to shift settlers away from Indigenous marriages, interior *coureurs de bois* and *voyageurs*
+      continued forming durable *mariage à la façon du pays* unions with Cree, Ojibwe, Algonquin, and Wendat women
+      — directly creating distinct Great Lakes & interior Métis families! Meanwhile, Anglo-French Hudson Bay wars
+      ended in the **1713 Treaty of Utrecht (Art. X)**, trading Hudson Bay & Inuit/Cree lands between England and
+      France on European paper!
+    actors_and_roles:
+    - name: King Louis XIV (France) & Queen Anne (Great Britain)
+      category: GOVERNMENT_FOREIGN
+      role: Exchanged Hudson Bay claims in 1713 Treaty of Utrecht
+      interest: Settle European War of the Spanish Succession
+    - name: Coureurs de Bois / Voyageurs & Indigenous Women
+      category: INDIGENOUS_COMMUNITY
+      role: Formed *mariage à la façon du pays* kinship networks
+      interest: Fuel continental fur trade & birth distinct Métis lineage
+    - name: Hudson's Bay Company
+      category: CORPORATION_HISTORIC
+      role: Regained all Hudson Bay posts under Art. X (1713)
+      interest: Consolidate northern monopoly
+    follow_the_money: Indigenous women's unpaid/undervalued labor (tanning, snowshoes, pemmican, diplomacy, translation)
+      subsidized European fur-trade profits across centuries!
+    motive_and_quid_pro_quo: 'Imperial paper trade: Utrecht (1713) literally handed over entire Arctic/sub-Arctic
+      Indigenous territories between two European monarchs without a single Indigenous voice.'
+    beneficiaries_and_losers:
+      winners:
+      - HBC, British Crown, European fur markets
+      losers:
+      - Indigenous women discarded later under Victorian racialization ('turning off' country wives!); unconsulted
+        northern nations
+      successor_beneficiaries:
+      - 1740s-1770s Great Lakes Métis -> 1783 NWC -> 1816 Seven Oaks
+    timeline_links:
+      antecedents:
+      - 1610 Étienne Brûlé
+      - 1670 HBC Charter
+      aftermath:
+      - 1740s Great Lakes Métis
+      - 1763 Treaty of Paris
+      modern_successors:
+      - Gendered follow-the-money & anti-Indigenous-motherhood erasure node
+    linked_vectors:
+    - INU-VEC-0189
+    - INU-VEC-0190
+    - INU-VEC-0192
+    - INU-VEC-0194
+    - INU-VEC-0196
+    primary_source: Treaty of Utrecht (Apr. 11, 1713, Art. X); Sylvia Van Kirk / Jennifer Brown historiography (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Métis Museum
+    source_families:
+    - treaty_record
+    - academic_policy
+    - archive_record
+    citation: Treaty of Utrecht (1713), Art. X (HBC restoration) (PENDING_CAPTURE).
+    evidence_hook: Treaty of Utrecht (1713, Art. X) official treaty text & historical scholarship; imperial paper-transfer
+      exhibit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0194
+    vector_name: 1740s-1770s Great Lakes Métis Ethnogenesis — Michilimackinac, Sault Ste. Marie & Michif Origins
+    historical_date: 1740-1775
+    year_start: 1740
+    year_end: 1775
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Métis Ethnogenesis Core
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: By the mid-18th century around the upper Great Lakes fur-trade hubs (Michilimackinac, Sault Ste.
+      Marie, Detroit, Green Bay), mixed-ancestry French-Anishinaabe/Cree families coalesced into self-conscious,
+      distinct communities (*Bois-Brûlés*, *Chicot*, *freemen*) with unique kinship structures, sash/material culture,
+      and trade roles — the exact historic Sault Ste. Marie community later adjudicated by the Supreme Court of
+      Canada in *R. v. Powley* (2003 SCC 43)!
+    actors_and_roles:
+    - name: Upper Great Lakes Métis Communities (Sault Ste. Marie / Michilimackinac)
+      category: INDIGENOUS_COMMUNITY
+      role: First cohesive distinct Métis trade communities
+      interest: Independent fur-trade agency & kinship governance
+    - name: French & Later British/Scottish Fur Merchants
+      category: CORPORATION_HISTORIC
+      role: Employed/intermarried with Métis boatmen & interpreters
+      interest: Extend trade routes west of Lake Superior
+    follow_the_money: Métis acted as indispensable logistics/diplomacy backbone connecting Montreal/Great Lakes
+      capital to Rupert's Land/Athabasca fur wealth.
+    motive_and_quid_pro_quo: Directly links *Powley* (2003 SCC 43) and *Bill C-53* (2023) back 250+ years to Great
+      Lakes fur-trade ethnogenesis!
+    beneficiaries_and_losers:
+      winners:
+      - Cohesive emergence of distinct Métis cultural-economic communities
+      losers:
+      - Subsequent 1815-1850 displacement as US-Canada border & settler states hardened
+      successor_beneficiaries:
+      - 1779/1783 NWC expansion -> Red River Métis Nation -> 2003 Powley
+    timeline_links:
+      antecedents:
+      - 1610 Étienne Brûlé
+      - 1663-1713 *mariage à la façon du pays*
+      aftermath:
+      - 1779/1783 NWC
+      - 1794 Jay Treaty border split
+      - 2003 Powley SCC 43
+      modern_successors:
+      - Bridge between 1610 early contact & 1816 Red River Nationhood
+    linked_vectors:
+    - INU-VEC-0059
+    - INU-VEC-0189
+    - INU-VEC-0192
+    - INU-VEC-0193
+    - INU-VEC-0197
+    - INU-VEC-0198
+    primary_source: Jacqueline Peterson scholarship; 2003 SCC 43 trial record (PENDING_CAPTURE)
+    corroborating_sources: Métis Museum; MNO; Indigenous Peoples Atlas of Canada
+    source_families:
+    - academic_policy
+    - judicial_docket
+    - indigenous_submission
+    citation: R. v. Powley, 2003 SCC 43 historical record (Sault Ste. Marie Métis community) (PENDING_CAPTURE).
+    evidence_hook: Adjudicated historical record cited in R. v. Powley, 2003 SCC 43 (judicial finding + Delgamuukw
+      historiography).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0195
+    vector_name: 1752 & 1769/1771 Moravian Church Missions — First Sustained European Control Over Labrador Inuit
+    historical_date: 1752-1771
+    year_start: 1752
+    year_end: 1771
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Missionary-Trading Monopoly (Inuit)
+    significance: HIGH
+    stratum: S7_FIRST_COLONIZATION
+    sector: Residential_Schools
+    description: Following the 1752 attempt at Nisbet Harbour (Hopedale), the British Crown granted the Moravian
+      Church **100,000 acres** of Labrador Inuit territory in **1769**, enabling the founding of **Nain (1771)**
+      — the oldest permanent European settlement-mission-trading post in Inuit Nunangat, blending evangelization,
+      literacy, healthcare, and an exclusive trade store monopoly across Nunatsiavut!
+    actors_and_roles:
+    - name: Moravian Church (Unitas Fratrum / Society for the Furtherance of the Gospel)
+      category: CHURCH_INSTITUTION
+      role: Missionary & exclusive trading-post operator
+      interest: Convert Labrador Inuit & fund missions via trade surplus
+    - name: British Crown (King George III / Privy Council, 1769)
+      category: GOVERNMENT_IMPERIAL
+      role: Granted 100,000 acres of Inuit land without consent
+      interest: Pacify coast & secure fisheries against Inuit raids
+    - name: Labrador Inuit (Nunatsiavut)
+      category: INDIGENOUS_COMMUNITY
+      role: First Inuit drawn into permanent European mission-towns
+      interest: Disease exposure, cultural conversion, literacy & survival
+    follow_the_money: 100,000-acre unconsented British land grant + Moravian store monopoly (later transferred to
+      HBC 1926!).
+    motive_and_quid_pro_quo: Prototypical Inuit assimilation model — replacing nomadic camps with permanent church-store
+      towns nearly 180 years before 1950s Nunavut centralization!
+    beneficiaries_and_losers:
+      winners:
+      - Moravian mission trade & British coastal-fisheries security
+      losers:
+      - Severe epidemic mortality (measles/influenza/1918 Spanish flu!) & loss of traditional cosmology
+      successor_beneficiaries:
+      - 1926 HBC takeover of Moravian stores -> 2005 LILCA / Nunatsiavut Government
+    timeline_links:
+      antecedents:
+      - 1763 Treaty of Paris
+      - 1501 Corte-Real
+      aftermath:
+      - 1776 Okak / 1782 Hopedale
+      - 1926 HBC takeover
+      - 2005 LILCA
+      modern_successors:
+      - 180-year blueprint preceding 1950s Eastern Arctic centralization
+    linked_vectors:
+    - INU-VEC-0042
+    - INU-VEC-0106
+    - INU-VEC-0137
+    - INU-VEC-0196
+    primary_source: British Order in Council (May 3, 1769 — 100,000 acres) (PENDING_CAPTURE)
+    corroborating_sources: Moravian Archives; Nunatsiavut heritage records
+    source_families:
+    - ecclesiastical_record
+    - imperial_record
+    - archive_record
+    citation: British Privy Council Grant of 100,000 Acres in Labrador to the Moravian Church (1769); Nain Mission
+      founding (1771) (PENDING_CAPTURE).
+    evidence_hook: British Privy Council 1769 Grant & Moravian Archives (ancient-document rule); 100,000-acre unconsented
+      grant.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0196
+    vector_name: Royal Proclamation of 1763 (Oct. 7, 1763) — Fiduciary Shield & Rupert's Land Carve-Out
+    historical_date: '1763-10-07'
+    year_start: 1763
+    year_end: 1763
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Imperial Constitutional Charter
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Constitutional_Jurisprudence
+    description: 'Issued by King George III following the 1763 Treaty of Paris (ending Seven Years'' War, transferring
+      New France to Britain!), the Royal Proclamation recognized Indigenous peoples'' unceded rights to ''the several
+      Nations or Tribes of Indians'' and decreed that land could ONLY be ceded to the Crown at a public assembly
+      — laying the legal cornerstone of Canadian treaty law, fiduciary duty (*Guerin*), and s. 25 of the Charter!
+      CRUCIAL EXCEPTION: it expressly **carved out Rupert''s Land** (granted to HBC 1670!), exposing Inuit & Prairie/Northern
+      Métis to corporate-colonial bypass!'
+    actors_and_roles:
+    - name: King George III / British Imperial Crown
+      category: GOVERNMENT_IMPERIAL
+      role: Issued Proclamation recognizing Indigenous title & Crown monopoly on purchase
+      interest: Prevent costly frontier wars (Pontiac's War 1763!)
+    - name: Hudson's Bay Company
+      category: CORPORATION_HISTORIC
+      role: Benefited from explicit Rupert's Land carve-out
+      interest: Protect 1670 Charter monopoly
+    - name: First Nations, Inuit & Métis Peoples
+      category: INDIGENOUS_COMMUNITY
+      role: Rights-holders invoking Proclamation as 'Indigenous Magna Carta'
+      interest: Defend land against unauthorized settler grabs
+    follow_the_money: Created Crown monopsony over Indigenous land sales (buying cheap, flipping dear to settlers!)
+      — dual-edged instrument simultaneously shielding from squatters and centralizing Crown expropriation profit.
+    motive_and_quid_pro_quo: Explicitly recognized Indigenous nations as sovereign collective landholders — refuting
+      *terra nullius* inside Canada's OWN constitutional bedrock (referenced in Charter s. 25(a)!).
+    beneficiaries_and_losers:
+      winners:
+      - Crown land-purchase monopsony; HBC carve-out preservation
+      losers:
+      - Rupert's Land nations left exposed to HBC charter fiat until 1870/1993
+      successor_beneficiaries:
+      - 'Charter s. 25(a); Guerin (1984); Calder (1973); TRC Call #45'
+    timeline_links:
+      antecedents:
+      - 1763 Treaty of Paris
+      - 1670 HBC Charter
+      aftermath:
+      - 1774 Quebec Act
+      - 1870 Rupert's Land Order
+      - 1982 Charter s. 25(a)
+      modern_successors:
+      - Constitutional bedrock cited in EVERY major Canadian Indigenous pleading
+    linked_vectors:
+    - INU-VEC-0004
+    - INU-VEC-0044
+    - INU-VEC-0052
+    - INU-VEC-0053
+    - INU-VEC-0121
+    - INU-VEC-0190
+    - INU-VEC-0193
+    - INU-VEC-0195
+    - INU-VEC-0197
+    primary_source: Royal Proclamation of 1763 — Justice Laws Canada (NUN-SRC-022)
+    corroborating_sources: Supreme Court jurisprudence (Calder, Guerin, Delgamuukw)
+    source_families:
+    - constitution
+    - imperial_record
+    - judicial_docket
+    citation: Royal Proclamation, 1763 (Oct. 7, 1763), R.S.C. 1985, App. II, No. 1.
+    evidence_hook: Targeted at NUN-SRC-022.
+    source_artifact_id: NUN-SRC-022
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0197
+    vector_name: 1774 Quebec Act & 1794 Jay Treaty — Colonial Borders Severing Indigenous Kinship
+    historical_date: 1774-1794
+    year_start: 1774
+    year_end: 1794
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Imperial Boundary & Mobility Statutes
+    significance: MEDIUM
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: The *Quebec Act, 1774* expanded Quebec deep into the Ohio/Great Lakes fur heartland (enraging American
+      colonists and fueling Métis-linked trade continuity); after the American Revolution, the **1794 Jay Treaty
+      (Art. III)** recognized Indigenous cross-border mobility rights — later unevenly honored by Canada while splitting
+      Great Lakes Métis and border First Nations between US and British empires.
+    actors_and_roles:
+    - name: British Parliament & United States
+      category: GOVERNMENT_IMPERIAL
+      role: Imposed international border across Indigenous homelands
+      interest: Partition North American trade & territory
+    - name: Great Lakes Métis & Border First Nations
+      category: INDIGENOUS_COMMUNITY
+      role: Communities bisected by 49th/Great Lakes border
+      interest: Maintain ancestral mobility & trade
+    follow_the_money: Customs duties imposed across Indigenous trade routes (note *Mitchell v. MNR*, 2001 SCC 33
+      modern border-mobility limits!).
+    motive_and_quid_pro_quo: Parallels later 1867/1895/1912 internal Canadian borders bisecting Inuit (Nunavut vs.
+      Nunavik vs. Nunatsiavut vs. Inuvialuit vs. Greenland Kalaallit!).
+    beneficiaries_and_losers:
+      winners:
+      - Settler states securing tax/border sovereignty
+      losers:
+      - Severed Indigenous kinship & trade networks
+      successor_beneficiaries:
+      - Modern cross-border Inuit Circumpolar Council (ICC, 1977) transcending state borders!
+    timeline_links:
+      antecedents:
+      - 1763 Royal Proclamation
+      aftermath:
+      - 1818 Convention (49th parallel)
+      - 1977 Inuit Circumpolar Council
+      modern_successors:
+      - Border-bisection theme across Métis & Inuit
+    linked_vectors:
+    - INU-VEC-0081
+    - INU-VEC-0126
+    - INU-VEC-0194
+    - INU-VEC-0196
+    primary_source: Quebec Act, 1774 (14 Geo. III, c. 83); Jay Treaty (1794, Art. III) (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; ICC
+    source_families:
+    - statute
+    - treaty_record
+    citation: Quebec Act, 1774; Treaty of Amity, Commerce and Navigation (Jay Treaty, Nov. 19, 1794), Art. III.
+    evidence_hook: Judicial notice of Quebec Act, 1774 & Jay Treaty (1794, Art. III) official treaty text.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0198
+    vector_name: 1779/1783 North West Company (NWC) Formation & Expansion of Red River/Athabasca Métis Nation
+    historical_date: 1779-1784
+    year_start: 1779
+    year_end: 1784
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Fur-Trade Corporate Rivalry & Métis Nation Growth
+    significance: CRITICAL
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: Montreal Scottish/French-Canadian merchants (Simon McTavish, Joseph & Benjamin Frobisher, James
+      McGill, etc.) formed the **North West Company (1779/1783-84)** to challenge HBC's Hudson Bay monopoly by thrusting
+      deep into Athabasca, the Mackenzie River, and the Red River Valley. NWC relied massively on *voyageur*–Cree/Dene/Ojibwe
+      marriages, directly accelerating the emergence of the **Red River Métis Nation** — and financing early Montreal
+      elite banking/university capital (e.g., McGill University, Bank of Montreal lineage!).
+    actors_and_roles:
+    - name: North West Company Partners (McTavish, Frobisher, McGill, McGillivray)
+      category: CORPORATION_HISTORIC
+      role: Montreal fur-trade syndicate challenging HBC
+      interest: Capture Athabasca/interior beaver-fur wealth
+    - name: Voyageurs, Cree/Saulteaux/Dene Women & Métis Families
+      category: INDIGENOUS_COMMUNITY
+      role: Built inland transport & bison-pemmican economy
+      interest: Emergence of cohesive Red River Métis Nation
+    - name: Hudson's Bay Company
+      category: CORPORATION_HISTORIC
+      role: Incumbent chartered monopolist
+      interest: Defend Rupert's Land
+    follow_the_money: NWC fortunes seeded 19th-century Canadian banking, shipping, and university endowments (Bank
+      of Montreal est. 1817; McGill University bequest 1813/1821 — exact endowment sums verify during Phase G!)
+      — tracing wealth extracted via Indigenous labor straight into modern Montreal/Toronto elites!
+    motive_and_quid_pro_quo: Corporate rivalry weaponized Métis families as frontline labor and military proxies
+      (culminating in 1814-1816 Seven Oaks).
+    beneficiaries_and_losers:
+      winners:
+      - Montreal Scottish merchant oligarchy -> early Canadian banking & institutional elite
+      losers:
+      - Indigenous women & Métis workers discarded after 1821 HBC-NWC merger
+      successor_beneficiaries:
+      - 1811 Selkirk -> 1816 Seven Oaks -> 1821 Merger -> Bank of Montreal / Canadian elite
+    timeline_links:
+      antecedents:
+      - 1740s Great Lakes Métis
+      - 1763 Treaty of Paris
+      aftermath:
+      - 1789 Alexander Mackenzie voyage
+      - 1811 Selkirk Grant
+      - 1816 Seven Oaks
+      modern_successors:
+      - Key follow-the-money bridge from fur trade to Canadian banking!
+    linked_vectors:
+    - INU-VEC-0078
+    - INU-VEC-0151
+    - INU-VEC-0152
+    - INU-VEC-0153
+    - INU-VEC-0154
+    - INU-VEC-0189
+    - INU-VEC-0194
+    - INU-VEC-0199
+    - INU-VEC-0221
+    primary_source: HBCA / McGill & BMO historical archives (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Métis Museum
+    source_families:
+    - corporate_record
+    - archive_record
+    citation: North West Company Partnership Agreements (1779, 1783-84) (HBCA / LAC, PENDING_CAPTURE).
+    evidence_hook: Cross-link Montreal fur capital -> Bank of Montreal -> 1885 CPR!
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0199
+    vector_name: 1789 Alexander Mackenzie Expedition to Arctic Ocean (Dehcho / Inuvialuit Contact)
+    historical_date: 1789-07
+    year_start: 1789
+    year_end: 1789
+    era: Earliest European Colonization, Métis Origins & First Inuit Contacts (1000-1810)
+    category: Interior-to-Arctic Corporate Exploration
+    significance: MEDIUM
+    stratum: S7_FIRST_COLONIZATION
+    sector: Metis_Origin_Scrip
+    description: Operating for the North West Company and guided by Chipewyan/Dene leaders (incl. Awgee-nah / Matonabbee's
+      legacy / 'English Chief' — verify exact guide name!), Alexander Mackenzie descended the Dehcho (Mackenzie
+      River) to the Arctic Ocean (Beaufort Sea / Inuvialuit territory) in July 1789 — physically linking the Montreal/Métis
+      fur-trade network all the way to Western Arctic Inuit waters for the first time!
+    actors_and_roles:
+    - name: Alexander Mackenzie (North West Company)
+      category: PERSON_EXPLORER
+      role: Mapped Dehcho route to Arctic Ocean
+      interest: Find Pacific fur-trade passage
+    - name: Dene Guides & Voyageurs (incl. Métis/French-Canadian paddlers)
+      category: INDIGENOUS_COMMUNITY
+      role: Made expedition possible
+      interest: Diplomatic guidance across river territories
+    - name: Inuvialuit (Western Arctic Inuit)
+      category: INDIGENOUS_COMMUNITY
+      role: Encountered at Mackenzie Delta
+      interest: Sovereign Arctic coast occupants
+    follow_the_money: Opened the entire Mackenzie-Beaufort corridor to NWC/HBC extraction — later becoming Treaty
+      11 (1921), Imperial Oil/Norman Wells, NTCL barge route, and Inuvialuit Final Agreement (1984)!
+    motive_and_quid_pro_quo: Geographic-historical stitch binding the **Métis fur-trade corridor** physically to
+      the **Inuit Arctic**!
+    beneficiaries_and_losers:
+      winners:
+      - NWC/HBC corridor mapping
+      losers:
+      - Subsequent century of Mackenzie-corridor resource extraction & disease
+      successor_beneficiaries:
+      - 1921 Treaty 11, Norman Wells oil, 1984 Inuvialuit Final Agreement
+    timeline_links:
+      antecedents:
+      - 1783 NWC Formation
+      aftermath:
+      - 1820s-1900s Franklin/Herschel Island
+      - 1921 Treaty 11
+      - 1984 IFA
+      modern_successors:
+      - Literal geographic bridge between Métis & Inuit timelines!
+    linked_vectors:
+    - INU-VEC-0042
+    - INU-VEC-0080
+    - INU-VEC-0156
+    - INU-VEC-0198
+    primary_source: Alexander Mackenzie, Voyages from Montreal (1801) (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia
+    source_families:
+    - corporate_record
+    - archive_record
+    citation: Alexander Mackenzie, Voyages from Montreal through the Continent of North America (London, 1801) (PENDING_CAPTURE).
+    evidence_hook: Verify exact Dene guide name ('English Chief' / Nestabeck) in Phase G.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0181-0210-stratum7-first-colonization-metis-inuit.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'

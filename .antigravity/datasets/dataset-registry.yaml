@@ -1,0 +1,24 @@
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+total_datasets: 6
+datasets:
+- id: canadian-parliamentary-statutes
+  description: Parliament of Canada LEGISinfo, Hansard, Senate APPA, Justice Laws Canada, Canada Gazette
+  status: ACTIVE_SCAFFOLD
+- id: imperial-ecclesiastical-archives
+  description: UK National Archives (1670/1769/1880), Vatican Apostolic Archive (1452/1455/1493/1537/2023), Moravian/Oblate/Anglican
+  status: ACTIVE_SCAFFOLD
+- id: canadian-federal-archives-lac
+  description: Library and Archives Canada RG10 (Indian Affairs), RG15 (Scrip), RG22/RG85 (Northern Affairs), RG29
+    (Health/C.D. Howe)
+  status: ACTIVE_SCAFFOLD
+- id: corporate-insolvency-estma
+  description: NRCan ESTMA filings, SEDAR+, ONSC Commercial List (HBC 2025, Baffinland 2026), FTI/A&M monitors,
+    Nutrition North
+  status: ACTIVE_SCAFFOLD
+- id: indigenous-inquiries-oral-history
+  description: NCTR, QTC (Achieving Saimaqatigiingniq), RCAP (1994/1996), TRC (2015), MMIWG (2019), Makivvik, ITK,
+    NTI
+  status: ACTIVE_SCAFFOLD
+- id: environmental-military-remediation
+  description: TBS FCSI, Giant Mine, DND DEW Line/NWS, US NARA USAF records, NIRB/NPC/NWB public registries
+  status: ACTIVE_SCAFFOLD

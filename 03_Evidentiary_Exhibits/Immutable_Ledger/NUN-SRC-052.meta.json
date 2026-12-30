@@ -1,0 +1,16 @@
+{
+  "source_id": "NUN-SRC-052",
+  "portal_name": "Makivvik Press Release \u2014 $45M Nunavik Qimmiit Apology & Funding (2024-11-23)",
+  "requested_url": "https://www.makivvik.ca/minister-of-crown-indigenous-relations-delivers-apology-to-nunavik-inuit-for-canadas-role-in-the-killing-of-qimmiit-sled-dogs/",
+  "final_url": "https://www.makivvik.ca/minister-of-crown-indigenous-relations-delivers-apology-to-nunavik-inuit-for-canadas-role-in-the-killing-of-qimmiit-sled-dogs/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 170563,
+  "sha256": "5c72d1be7c3bb1e41264030d18566420534b03db47aee304a32c4593ccbb18ee",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:09:01.695541+00:00",
+  "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-052.html",
+  "linked_vectors": "INU-VEC-0092;0093"
+}

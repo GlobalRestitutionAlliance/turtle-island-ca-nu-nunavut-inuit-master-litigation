@@ -1,23 +1,31 @@
-# Master Chain of Custody Log: Inuit (Nunavut & Arctic) — Canada
+# Master Chain of Custody Log: Inuit (Nunavut & Inuit Nunangat) — Canada
 
 > **Custodian:** Global Restitution Alliance Maintainer Council
-> **Planned remote:** `GlobalRestitutionAlliance/turtle-island-ca-nunavut-inuit-master-litigation` (not yet created — pending TRIPLE AUTHORIZATION)
+> **Remote:** `GlobalRestitutionAlliance/turtle-island-ca-nu-nunavut-inuit-master-litigation` *(push with GRA credential only)*
 > **Hash Standard:** SHA-256 (NIST FIPS 180-4)
 > **Line Endings:** Strict Unix LF (`\n`)
 
 ## 1. Cryptographic Authentication Protocol
 
-All pleadings, evidentiary matrices, dashboards, agents, and procedural skill specifications within
-this repository are cryptographically authenticated. Modifications must pass automated hash audit
-validation against `VERIFICATION_KEYS/sha256_manifest.txt`.
+All pleadings, evidentiary matrices, dashboards, vector shards, agents, skills, tools, and captured public artifacts are hashed in `VERIFICATION_KEYS/sha256_manifest.txt` (`sha256sum -c --strict` compatible). Captures in `03_Evidentiary_Exhibits/Immutable_Ledger/` carry `.meta.json` sidecars and default strictly to `PUBLIC_CAPTURE_UNAUTHENTICATED`.
 
-## 2. Inception Ledger
+## 2. Custody Ledger
 
 | Timestamp (UTC) | Action | Target Instrument / Scope | Authorized Actor | Audit Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **2026-12-28 06:10** | Initial Repo Architecture | Project Root & Universal Scaffolding (Phases A-C) | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
-| **2026-12-28 06:10** | Anchor Registration | README historical anchors registered as `PENDING_PRIMARY_SOURCE` | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
-| **2026-12-28 06:10** | SHA-256 Manifest Finalization | Repository-wide hash compilation | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
-
-*(No AUTHENTICATED status is asserted for any instrument in this repository until human custodial
-authentication and counsel review are completed.)*
+| **2026-12-28 06:10** | Initial Repo Architecture | Project Root & Universal Scaffolding (Phases A–C, commit `911a436`) | Maintainer Council | `SCAFFOLD_PENDING_REVIEW` |
+| **2026-12-28 21:22** | Phase D Skeleton | Initial agent/skill registry + `INU-VEC-0001` skeleton (commit `92691ef`) | Maintainer Council | `ACTIVE_SCAFFOLD` |
+| **2026-12-30 05:38** | Pre-Expansion Backup | 48 existing files copied intact to `99_Archives_and_Manifests/pre_bolster_backup/2026-12-30_pre_full_cuba_replication/` | Automated Backup | `PRESERVED` |
+| **2026-12-30 05:40** | Phase F Public Harvest | 40 official URLs attempted; **14 genuine captures** saved w/ SHA-256 + `.meta.json` (`NUN-SRC-001..005, 007..010, 026, 031, 033, 036, 037`); 1 stub (`NUN-SRC-006`) quarantined to `superseded_captures/`; 25 HTTP/SSL failures logged honestly | Automated Phase-F Harvester | `PUBLIC_CAPTURE_UNAUTHENTICATED` |
+| **2026-12-30 05:50** | Full Vector, Matrix & Crosswalk Build | **150 vectors** (8 shards), **397 actor nodes**, **462 bidirectional edges**, **12 sector crosswalks**, Retroactive Vein (`Bill C-39` → `1605/1610` → `1000 CE`), Gaps Log | `build_nunavut_framework.py` | `PENDING_PRIMARY_SOURCE` / `PUBLIC_CAPTURE_UNAUTHENTICATED` |
+| **2026-12-30 05:55** | `.antigravity/` Suite & Litigation Drafts | 25 agents, 30 skills, 6 datasets, 3 rules, 6 templates, 6 tools, 5 workflows; **24 MD+DOCX pairs (48 files)** + 2 CSVs + 1 Cypher | `build_antigravity_suite.py` / `build_litigation_packages.py` | `DRAFT_PENDING_PHASE_H_REVIEW` |
+| **2026-12-30 06:00** | 10-Point Completeness Audit | Patched 30 blank `evidence_hook` fields; quarantined `NUN-SRC-006` stub; re-audit result: **10/10 PASS** | `audit_completeness.py` | `AUDIT_PASS_10_OF_10` |
+| **2026-12-30 06:05** | Inuit Anchor Re-Anchoring & Expansion | Operator corrected retroactive origin anchor to **Inuit**; added `INU-VEC-0200`–`0204` (155 vectors, 413 actors, 482 bidirectional edges); quarantined 3 superseded files to `superseded_inuit_reanchor_20261230/`; audit **10/10 PASS** | `build_nunavut_framework.py` / `audit_completeness.py` | `AUDIT_PASS_10_OF_10` |
+| **2026-12-30 06:10** | Royal Assent Full-Text Capture (`NUN-SRC-041`/`042`) & 18-Point Compendium | Captured `S.C. 2026, c. 36` (1,628,774 B) & `S.C. 2025, c. 2` (221,856 B) — 16 OK / 26 FAIL / 42 attempted; patched `01_Draft_JR` for FCA `s. 28(1)(a)` (`ss. 114–115`); generated 25th MD+DOCX pair (`06_Bill_C39...Compendium`) | `register_royal_assent.py` / `build_c39_rebuttal_compendium.py` | `PUBLIC_CAPTURE_UNAUTHENTICATED` / `DRAFT_PENDING_PHASE_H_REVIEW` |
+| **2026-12-30 06:15** | Part 5 Deep Expansion & Interlocks (`INU-VEC-0231`–`0250`) | Added 20 vectors (**175 vectors, 8 shards, 510 actors, 581 bidirectional edges, 51 hash-linked vectors**), 18-repo bibliography, `INT-01`–`INT-12` interlock matrix, enriched `bill-c39-double-anchor-analysis.yaml` & `tool-registry.yaml` (7 tools); audit **10/10 PASS** | `build_nunavut_framework.py` / `build_antigravity_suite.py` / `audit_completeness.py` | `AUDIT_PASS_10_OF_10` |
+| **2026-12-30 06:22** | Phase F2 Primary Settlement, Treaty & SCC Capture (`NUN-SRC-043`–`060`) | **16 new official artifacts** (**32 total OK / 29 FAIL / 61 logged; 54 hash-linked vectors**): NLCA (`043`), Devolution (`044`), IRSSA (`046`), Kivalliq Hall (`047`), *McLean* (`048`–`050`, Order `2019 FC 1074`), Nunavik Qimmiit Apology (`051`–`052`), NTI 2015 \$255.5M (`056`, `059`), *Riddle* `2018 FC 641` (`057`), *Brown* `2018 ONSC 3429` (`058`), *Mikisew Cree* `2018 SCC 40` Case in Brief (`060`), UCalgary ABlawg `2016 FCA 311` (`045`, honestly relabeled!). Visual page-1 checks verified scanned PDFs; audit **10/10 PASS** | `harvest_phase_f2_settlements.py` / `build_nunavut_framework.py` | `PUBLIC_CAPTURE_UNAUTHENTICATED` / `AUDIT_PASS_10_OF_10` |
+| **2026-12-30 06:29** | Phase F3 *IAA* Div. 1, CIF & Parliamentary Record Audit (`NUN-SRC-062`–`066`) | **5 official records** (**37 OK / 29 FAIL / 66 logged**): Journals `174`/`176`/`178` + Senate Debates `115`/`116`; **26th MD+DOCX pair** (`07_Bill_C39...Addendum`, 92/92 *IAA* Div. 1 sections + 19 Divisions CIF + `s. 116(1)(c)`/`s. 115(1)`/`s. 108`); corrected `Lori Idlout` & `Motion No. 137` (`Div. 221`) in `INU-VEC-0243` & `bill-c39-double-anchor-analysis.yaml` | `build_c39_addendum.py` / `build_nunavut_framework.py` | `PUBLIC_CAPTURE_UNAUTHENTICATED` / `DRAFT_PENDING_PHASE_H_REVIEW` |
+| **2026-12-30 06:35** | Phase F4 Full Unbundling & Cuba-Parity Build (`NUN-SRC-067`–`068`) | **2,393 total vectors** (+2,218 discrete vectors), **668 actors**, **5,581 edges**, **2,207 hash-linked**, **47 crosswalks**, `Master_2393_Vector_Leverage_Action_Matrix.{csv,md}`, `Master_Timeline_Matrix_Web.{json,html}` (`3.45 MB`), **8 tools**; **39 OK / 29 FAIL / 68 logged**; audit **10/10 PASS** | `build_part6_unbundled.py` / `append_fcsi_and_nlca_parts.py` / `build_nunavut_framework.py` / `build_cuba_parity_web_and_matrices.py` | `PUBLIC_CAPTURE_UNAUTHENTICATED` / `AUDIT_PASS_10_OF_10` |
+| **2026-12-30 07:15** | Phase F5 Schedule K OCR, Roll-Call Actors, TODO & 7 Offender Scaffolds | OCR `NUN-SRC-049.pdf` (70 pp.) archived; **44 Schedule K day schools** visually verified + **322 MPs + 83 Senators** + **38 HBC + 25 RCMP + 20 IPGs** (`corpus_part7_actors_and_posts.json`) → **2,523 vectors, 1,236 actors, 5,910 edges, 2,254 hash-linked, 51 crosswalks**; `TODO_PENDING_SOURCES/` (`17` items); **7 local offending-nation repos** (`gb/fr/dk/es/pt/va/us`, 0 remotes) | `ocr_mclean_sched_k.py` / `finalize_part7_and_ocr_archive.py` / `build_7_inuit_offender_repos.py` | `AUDIT_PENDING_FINAL_MANIFEST` |
+| **2026-12-30 07:16** | Final SHA-256 Manifest & Secret Scan | All repository files hashed into `VERIFICATION_KEYS/sha256_manifest.txt` (`sha256sum -c --strict` + regex secret scan) | `generate_sha256_manifest.py` | `MANIFEST_FINALIZED` |
+| **2026-12-30 07:30** | Phase F6 Part 8, Full OCR & 7-Nation Phase D–E | CA upgraded to **2,569 vectors, 1,597 actors, 6,032 edges, 2,255 hash-linked, 54 crosswalks, 27 MD+DOCX pairs**; local CPU OCR completed on `NUN-SRC-048/049/056/058` + `OCR_RELEASE_CLAUSE_DIGEST.md`; 7 offending-nation repos (`gb/fr/dk/es/pt/va/us`) expanded to Phases D–E (`0` remotes, NOT pushed) | `expand_nunavut_ca_part8.py` / `expand_all_7_offender_repos.py` / `finish_all_local.py` | `LOCAL_ONLY_NO_REMOTE` |

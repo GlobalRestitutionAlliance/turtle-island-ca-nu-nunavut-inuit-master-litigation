@@ -1,0 +1,15 @@
+id: agent-damages-and-reparations-economist
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Design unquantified damages methodologies (equitable compensation, unjust enrichment, reclamation trusts,
+  intergenerational loss) — zero fabricated totals.
+source_families:
+- Public Accounts
+- ESTMA
+- HBCA
+- StatsCan
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

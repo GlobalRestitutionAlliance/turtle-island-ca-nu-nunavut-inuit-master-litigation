@@ -1,0 +1,22 @@
+{
+  "source_id": "NUN-SRC-036",
+  "portal_name": "National Centre for Truth and Reconciliation (NCTR)",
+  "requested_url": "https://nctr.ca/",
+  "final_url": "https://nctr.ca/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 245578,
+  "sha256": "87fa02ec254a59512afd85043f7ad54037e0ff4a756af813bc4ec42aa013c43c",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:33Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=UTF-8",
+    "Date": "Wed, 30 Dec 2026 05:40:27 GMT",
+    "Last-Modified": "Wed, 30 Dec 2026 04:43:21 GMT",
+    "ETag": "\"f7a883eca61be6466e362862df64e7ee\"",
+    "Server": "Apache"
+  },
+  "artifact_file": "NUN-SRC-036.html"
+}

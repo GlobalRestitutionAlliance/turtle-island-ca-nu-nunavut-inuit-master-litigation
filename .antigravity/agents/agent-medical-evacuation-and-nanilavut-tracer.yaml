@@ -1,0 +1,14 @@
+id: agent-medical-evacuation-and-nanilavut-tracer
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Trace CGS C.D. Howe Eastern Arctic Patrol logs, E-/W-number mappings, southern TB sanatoria (Camsell, Mountain,
+  Parc Savard, Ninette, Moose Factory), and Nanilavut grave records.
+source_families:
+- LAC RG29
+- ITK Nanilavut
+- QTC
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

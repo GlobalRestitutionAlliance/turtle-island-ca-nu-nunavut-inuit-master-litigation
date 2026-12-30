@@ -1,0 +1,20 @@
+{
+  "source_id": "NUN-SRC-008",
+  "portal_name": "Parliament of Canada LEGISinfo — Bill C-5 (45-1, One Canadian Economy Act)",
+  "requested_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-5",
+  "final_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 79208,
+  "sha256": "6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:23Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Wed, 30 Dec 2026 05:40:17 GMT",
+    "Server": "Kestrel"
+  },
+  "artifact_file": "NUN-SRC-008.html"
+}

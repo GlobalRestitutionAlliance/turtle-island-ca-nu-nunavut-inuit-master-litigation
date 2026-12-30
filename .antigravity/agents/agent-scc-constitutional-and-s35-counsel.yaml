@@ -1,0 +1,14 @@
+id: agent-scc-constitutional-and-s35-counsel
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Synthesize s. 35, s. 91(24), Honour of the Crown, Sparrow, Delgamuukw, Powley, Haida, Mikisew Cree (2005/2018),
+  MMF, Tsilhqot'in, Daniels, Clyde River, Yahey, Restoule, Dickson, and Bill C-92 (2024 SCC 5).
+source_families:
+- SCC Lexum
+- CanLII
+- Justice Laws Canada
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

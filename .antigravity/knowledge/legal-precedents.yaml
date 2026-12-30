@@ -1,0 +1,116 @@
+legal_precedents:
+  generated: '2026-12-30'
+  note: Exact neutral/reporter citations flagged where slip-opinion check is still PENDING_PRIMARY_SOURCE.
+  canadian_cases:
+  - case: Reference re Eskimos
+    citation: '[1939] S.C.R. 104'
+    vector: INU-VEC-0132
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Calder v. Attorney-General of British Columbia
+    citation: '[1973] S.C.R. 313'
+    vector: INU-VEC-0052
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Hamlet of Baker Lake v. Minister of Indian Affairs
+    citation: '[1980] 1 F.C. 518 (T.D.)'
+    vector: INU-VEC-0079
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Guerin v. The Queen
+    citation: '[1984] 2 S.C.R. 335'
+    vector: INU-VEC-0053
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: R. v. Sparrow
+    citation: '[1990] 1 S.C.R. 1075'
+    vector: INU-VEC-0054
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Delgamuukw v. British Columbia
+    citation: '[1997] 3 S.C.R. 1010'
+    vector: INU-VEC-0057
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: R. v. Powley
+    citation: 2003 SCC 43, [2003] 2 S.C.R. 207
+    vector: INU-VEC-0059
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Haida Nation v. B.C. (Minister of Forests)
+    citation: 2004 SCC 73, [2004] 3 S.C.R. 511
+    vector: INU-VEC-0055
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Taku River Tlingit First Nation v. B.C.
+    citation: 2004 SCC 74
+    vector: INU-VEC-0055
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Mikisew Cree First Nation v. Canada
+    citation: 2005 SCC 69
+    vector: INU-VEC-0056
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Manitoba Metis Federation Inc. v. Canada (AG)
+    citation: 2013 SCC 14, [2013] 1 S.C.R. 623
+    vector: INU-VEC-0058
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Tsilhqot'in Nation v. British Columbia
+    citation: 2014 SCC 44
+    vector: INU-VEC-0057
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Daniels v. Canada (INAC)
+    citation: 2016 SCC 12, [2016] 1 S.C.R. 99
+    vector: INU-VEC-0060
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Clyde River (Hamlet) v. Petroleum Geo-Services Inc.
+    citation: 2017 SCC 40
+    vector: INU-VEC-0039
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Mikisew Cree First Nation v. Canada (GG in Council)
+    citation: '2018 SCC (exact # PENDING_PRIMARY_SOURCE)'
+    vector: INU-VEC-0056
+    status: PENDING_PRIMARY_SOURCE
+  - case: Orphan Well Association v. Grant Thornton Ltd. (Redwater)
+    citation: 2019 SCC 5
+    vector: INU-VEC-0076
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Yahey v. British Columbia
+    citation: 2021 BCSC 1287
+    vector: INU-VEC-0077
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Reference re Impact Assessment Act
+    citation: 2023 SCC 23
+    vector: INU-VEC-0013
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Ref. re Bill C-92 (Children, Youth and Families)
+    citation: 2024 SCC 5
+    vector: INU-VEC-0022
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Dickson v. Vuntut Gwitchin First Nation
+    citation: 2024 SCC 10
+    vector: INU-VEC-0018
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  - case: Ontario (AG) v. Restoule
+    citation: 2024 SCC 27
+    vector: INU-VEC-0019
+    status: CITATION_CONFIRMED_PENDING_LOCAL_PDF
+  international_instruments:
+  - instrument: UNDRIP
+    citation: G.A. Res. 61/295 (Sept. 13, 2007)
+    vector: INU-VEC-0043
+  - instrument: ICCPR
+    citation: 999 U.N.T.S. 171 (acceded 1976-05-19)
+    vector: INU-VEC-0211
+  - instrument: ICESCR
+    citation: 993 U.N.T.S. 3 (acceded 1976-05-19)
+    vector: INU-VEC-0211
+  - instrument: ICERD & Gen. Rec. XXIII
+    citation: 660 U.N.T.S. 195 (ratified 1970-10-14)
+    vector: INU-VEC-0212
+  - instrument: ARSIWA (Arts. 14, 31-38)
+    citation: G.A. Res. 56/83 (2001)
+    vector: INU-VEC-0214
+  - instrument: UNGA Res. 1803 (Natural Resources)
+    citation: G.A. Res. 1803 (XVII) (1962)
+    vector: INU-VEC-0214
+  - instrument: Genocide Convention
+    citation: 78 U.N.T.S. 277 (1948; Canada 1952)
+    vector: INU-VEC-0215
+  - instrument: American Declaration / ADRIP
+    citation: OAS 1948 / 2016 (no ACHR ratification)
+    vector: INU-VEC-0213
+  - instrument: ILO Convention No. 169
+    citation: 1989 (NOT ratified by Canada)
+    vector: INU-VEC-0213

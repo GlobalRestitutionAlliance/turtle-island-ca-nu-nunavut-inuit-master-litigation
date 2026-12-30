@@ -1,0 +1,20 @@
+{
+  "source_id": "NUN-SRC-037",
+  "portal_name": "Standing Senate Committee on Indigenous Peoples (APPA)",
+  "requested_url": "https://sencanada.ca/en/committees/APPA/",
+  "final_url": "https://sencanada.ca/en/committees/APPA/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 76063,
+  "sha256": "717c42dfc82f650594f61abbcd832024107ac312638592bc3a402b0766eb038a",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:34Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Wed, 30 Dec 2026 05:40:28 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  },
+  "artifact_file": "NUN-SRC-037.html"
+}

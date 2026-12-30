@@ -1,0 +1,14 @@
+id: agent-doctrine-of-discovery-and-imperial-law-scholar
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Analyze 1452 Dum Diversas, 1455 Romanus Pontifex, 1493 Inter caetera, 1537 Sublimis Deus, 1496 Cabot, 1577
+  Frobisher, 1670 Charter, 1763 Proclamation, 1880 Arctic Order, and 2023 Vatican repudiation.
+source_families:
+- Vatican Archive
+- UK TNA
+- Justice Laws Canada
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

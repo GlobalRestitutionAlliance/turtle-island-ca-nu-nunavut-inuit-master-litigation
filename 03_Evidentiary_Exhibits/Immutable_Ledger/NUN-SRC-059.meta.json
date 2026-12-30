@@ -1,0 +1,16 @@
+{
+  "source_id": "NUN-SRC-059",
+  "portal_name": "NTI 2015 Settlement Agreement Alternate Copy (2015-Settlement-Agreement.pdf)",
+  "requested_url": "https://tunngavik.com/sites/default/files/featured_images/2015-Settlement-Agreement.pdf",
+  "final_url": "https://tunngavik.com/sites/default/files/featured_images/2015-Settlement-Agreement.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 48949,
+  "sha256": "8b80feb20ff510e1e67cafe16b442933a3904398fd8e3463e1ea7766eef7cfd4",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:09:36.834501+00:00",
+  "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-059.pdf",
+  "linked_vectors": "INU-VEC-0033;0051"
+}

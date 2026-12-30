@@ -1,0 +1,17 @@
+{
+  "source_id": "NUN-SRC-068",
+  "portal_name": "TBS FCSI \u2014 549 Federal Contaminated Sites in Inuvialuit (>=67.5N), Nunavik (>=55N) & Labrador (>=54N)",
+  "requested_url": "https://map-carte.tbs-sct.gc.ca/fcsi-rscf/oddo/fcsi-rscf.zip",
+  "final_url": "https://map-carte.tbs-sct.gc.ca/fcsi-rscf/oddo/fcsi-rscf.zip",
+  "http_status": 200,
+  "content_type": "application/json (Inuit Nunangat geo-filter of TBS XML)",
+  "bytes": 724405,
+  "sha256": "1cf879a8c0146ffc8465c646a8b44705330ebd03b4e6990dac0a143df0907048",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T06:27:27.166754+00:00",
+  "custodian": "GRA Open-Data Extractor (official TBS public download)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "artifact_file": "NUN-SRC-068.json",
+  "parent_zip_sha256": "41b3722ee65ba7c3ae356a775cb44b887076a18e9c22700372ecfb8c60bcae6a",
+  "site_count": 549
+}

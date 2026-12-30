@@ -1,0 +1,16 @@
+vector_id,year_start,year_end,vector_name,category,significance,status,source_artifact_id,sha256_hash,linked_vectors
+INU-VEC-2670,1970,2026,Arctic Logistics / Aviation / Sealift Node: Nunavut Eastern Arctic Shipping (NEAS),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2671,1970,2026,Arctic Logistics / Aviation / Sealift Node: Nunavut Sealink and Supply Inc. (NSSI),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2672,1970,2026,Arctic Logistics / Aviation / Sealift Node: Groupe Desgagnés (Desgagnés Transarctik),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2673,1970,2026,Arctic Logistics / Aviation / Sealift Node: Fednav Limited,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2674,1970,2026,Arctic Logistics / Aviation / Sealift Node: Canadian North (merged w/ First Air 2019; Exchange Income Corp. 2025 lead),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2675,1970,2026,Arctic Logistics / Aviation / Sealift Node: Calm Air International,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2676,1970,2026,Arctic Logistics / Aviation / Sealift Node: Air Inuit,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2677,1970,2026,Arctic Logistics / Aviation / Sealift Node: Summit Air & Kenn Borek Air,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2678,1970,2026,Arctic Logistics / Aviation / Sealift Node: Nolinor Aviation,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2679,1970,2026,Arctic Logistics / Aviation / Sealift Node: Kudlik Construction Ltd.,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2680,1970,2026,Arctic Logistics / Aviation / Sealift Node: NCC Investment Group Inc. (NCCIG),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2681,1970,2026,Arctic Logistics / Aviation / Sealift Node: Arctic Co-operatives Limited (ACL),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2682,1970,2026,Arctic Logistics / Aviation / Sealift Node: Atco Frontec / Nasittuq Corp.,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2683,1970,2026,Arctic Logistics / Aviation / Sealift Node: Tower Arctic Ltd. / Qikiqtaaluk Properties,Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250
+INU-VEC-2684,1970,2026,Arctic Logistics / Aviation / Sealift Node: Woodward Group (Coastal Shipping / Woodward's Oil),Arctic Supply-Chain / Logistics Firm,MEDIUM,PENDING_PRIMARY_SOURCE,,,INU-VEC-0078;INU-VEC-0250

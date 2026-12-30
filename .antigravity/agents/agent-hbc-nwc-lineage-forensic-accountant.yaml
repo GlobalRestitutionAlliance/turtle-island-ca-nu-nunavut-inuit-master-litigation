@@ -1,0 +1,15 @@
+id: agent-hbc-nwc-lineage-forensic-accountant
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Trace 356-year HBC-NWC-North West Company Inc. corporate/land/retail lineage (1670 Charter -> 1869-70 Deed
+  -> 1987 Northern Stores -> 2025 CCAA $18M Charter auction -> Nutrition North subsidies).
+source_families:
+- HBCA
+- ONSC CCAA
+- NRCan/Nutrition North
+- SEDAR+
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

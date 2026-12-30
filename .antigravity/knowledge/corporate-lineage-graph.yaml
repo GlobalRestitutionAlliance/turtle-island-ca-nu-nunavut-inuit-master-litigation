@@ -1,0 +1,36 @@
+corporate_lineage_graph:
+  generated: '2026-12-30'
+  chains:
+  - id: CHAIN-HBC-NWC
+    title: 356-Year Fur-to-Grocery-to-CCAA Lineage (1670 -> 2025/2026)
+    nodes:
+    - 1670-05-02 HBC Royal Charter (Prince Rupert / Charles II -> 3.9M km²)
+    - 1779/1783 North West Company (Montreal Scots -> BMO/McGill capital)
+    - 1811 Selkirk Concession & 1816 Seven Oaks
+    - 1821 Forced HBC-NWC Merger (Fur Trade Act 1821)
+    - 1863 International Financial Society Buyout
+    - 1869-1870 Deed of Surrender (£300K + 1/20th Fertile Belt ~7M acres)
+    - 1885 Donald Smith (HBC + BMO + CPR) Batoche Bailout
+    - 1926/1936 HBC Absorbs Revillon Frères & Moravian Stores
+    - 1987 HBC Sells Northern Stores Div. -> The North West Company Inc. (Nutrition North Canada!)
+    - 2025-03-07 HBC CCAA Liquidation (ONSC, Osborne J.) & $18M Weston/Thomson Charter Auction
+  - id: CHAIN-BAFFIN-MINING
+    title: 448-Year Baffin Island Boom-Bust Extraction Lineage (1576 -> 2026)
+    nodes:
+    - 1576-1578 Cathay Company / Martin Frobisher (pyrite bubble, Lok bankrupted, 3 Inuit abducted)
+    - 1820s-1910s Dundee/New England Arctic Whaling (Kekerten/Blacklead)
+    - 1976-2002 Nanisivik Lead-Zinc Mine (18% federal equity -> Naval Facility)
+    - 2015-2022 Baffinland Mary River Mine (ArcelorMittal / NIO / EMG; $1.4B Phase 2 rejected Nov. 2022)
+    - 2026-05-15 Baffinland CCAA (FTI Monitor, EDC DIP, Oaktree/Hartree 1st Secured; stay to 2027-03-31)
+  - id: CHAIN-KIVALLIQ-KITIKMEOT-METALS
+    title: Kivalliq, Kitikmeot & Cross-Arctic Mining Lineages (1948 -> 2026)
+    nodes:
+    - 1948-2004 Giant Mine (Royal Oak bankrupt -> $4.38B taxpayer arsenic remediation to 2038)
+    - 1957-1962 North Rankin Nickel Mine (first Inuit underground labor -> abrupt closure)
+    - 1970s-2016 Urangesellschaft -> AREVA -> Orano (Kiggavik uranium tenure persists)
+    - 1982-2002 Polaris (Cominco -> Teck); 1982-2005 Lupin (Echo Bay -> Kinross -> Mandalay)
+    - Miramar -> Newmont -> TMAC -> Agnico Eagle (Meadowbank, Amaruq, Meliadine, Hope Bay)
+    - Sabina Gold & Silver -> B2Gold (Back River / Goose)
+    - MMG Ltd. (China Minmetals) Izok Corridor <-> Grays Bay Road & Port Proposal
+    - Tahera -> Shear Diamonds (Jericho abandoned) & Peregrine -> De Beers (Chidliak)
+    - Falconbridge -> Xstrata -> Glencore (Raglan, Nunavik) & Inco -> Vale (Voisey's Bay, Labrador)

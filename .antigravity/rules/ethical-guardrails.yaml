@@ -1,0 +1,10 @@
+ethical_guardrails:
+  principles:
+  - 'Evidentiary Integrity: Zero fabricated citations, docket numbers, archival IDs, quotes, dollar totals, or hashes.'
+  - 'Status Discipline: Web captures = PUBLIC_CAPTURE_UNAUTHENTICATED; uncaptured claims = PENDING_PRIMARY_SOURCE;
+    VERIFIED requires hashed local artifact + counsel sign-off.'
+  - 'Community Sovereignty: Respect Inuit Qaujimajatuqangit, Métis self-determination, trauma-informed testimony,
+    and non-conflation of Inuit, First Nations, and Métis rights.'
+  - 'Formal Register: Strictly formal legal phrasing in pleadings, briefs, dossiers, and tribunal submissions; no
+    defamation or extra-legal rhetoric.'
+  - 'Anti-Spoliation & Safe Retention: Preserve all versions and backups; never permanently delete repository records.'

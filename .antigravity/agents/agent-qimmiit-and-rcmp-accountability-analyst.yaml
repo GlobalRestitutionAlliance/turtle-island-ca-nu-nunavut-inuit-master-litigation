@@ -1,0 +1,15 @@
+id: agent-qimmiit-and-rcmp-accountability-analyst
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Reconcile QTC testimony (Achieving Saimaqatigiingniq), 2006 RCMP self-review, 2019 Qikiqtani apology, and
+  2024 Nunavik $45M settlement.
+source_families:
+- QTC
+- Makivvik
+- LAC RCMP
+- CIRNAC
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

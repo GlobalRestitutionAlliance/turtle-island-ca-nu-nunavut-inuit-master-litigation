@@ -1,0 +1,20 @@
+{
+  "source_id": "NUN-SRC-007",
+  "portal_name": "Parliament of Canada LEGISinfo — Bill C-39 (45-1, Building Canada Strong Act)",
+  "requested_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+  "final_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 96752,
+  "sha256": "3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:22Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Wed, 30 Dec 2026 05:40:17 GMT",
+    "Server": "Kestrel"
+  },
+  "artifact_file": "NUN-SRC-007.html"
+}

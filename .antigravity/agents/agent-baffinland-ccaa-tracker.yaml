@@ -1,0 +1,15 @@
+id: agent-baffinland-ccaa-tracker
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Track In re Baffinland / Nunavut Iron Ore CCAA (May 15, 2026; stay to Mar. 31, 2027), FTI Monitor reports,
+  SISP bids, EDC DIP priority, Oaktree/Hartree claims, and Redwater reclamation superpriority.
+source_families:
+- FTI Consulting
+- ONSC Commercial List
+- QIA
+- NIRB
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

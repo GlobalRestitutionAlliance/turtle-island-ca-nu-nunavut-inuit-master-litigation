@@ -1,0 +1,21 @@
+{
+  "source_id": "NUN-SRC-033",
+  "portal_name": "CIRNAC — Giant Mine Remediation Project",
+  "requested_url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100027364/1617811314823",
+  "final_url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100027364/1617815941649",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 17911,
+  "sha256": "58023a09dbd404c363757984a7f9b0ef9eeca220b4030190f156b0a369227ee2",
+  "hash_algorithm": "SHA-256 (FIPS 180-4)",
+  "captured_at": "2026-12-30T05:40:29Z",
+  "custodian": "Global Restitution Alliance Automated Phase-F Harvester (unauthenticated public capture)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "17911",
+    "Date": "Wed, 30 Dec 2026 05:40:24 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  },
+  "artifact_file": "NUN-SRC-033.html"
+}
