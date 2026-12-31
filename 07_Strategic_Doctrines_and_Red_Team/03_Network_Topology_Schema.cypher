@@ -1,4 +1,4 @@
-// Network Topology Graph Schema — turtle-island-ca-nunavut-inuit-master-litigation
+// Network Topology Graph Schema — turtle-island-ca-nu-nunavut-inuit-master-litigation
 // Neo4j / Cypher schema mirroring Cuba Baseline Topology_Mapping/
 CREATE CONSTRAINT vector_id_unique IF NOT EXISTS FOR (v:EvidenceVector) REQUIRE v.vector_id IS UNIQUE;
 CREATE CONSTRAINT actor_name_unique IF NOT EXISTS FOR (a:Actor) REQUIRE a.entity IS UNIQUE;
