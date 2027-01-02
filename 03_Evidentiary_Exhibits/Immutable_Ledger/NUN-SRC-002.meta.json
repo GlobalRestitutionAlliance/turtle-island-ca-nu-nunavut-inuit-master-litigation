@@ -19,5 +19,11 @@
     "ETag": "W/\"1798562553\"",
     "Server": "nginx"
   },
-  "artifact_file": "NUN-SRC-002.html"
+  "artifact_file": "NUN-SRC-002.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "236e11022a5710163be8848588211e5d0d8fb7c0ed70a4c32a893c42a18d31bf",
+  "cas_rel": "objects/23/6e/236e11022a5710163be8848588211e5d0d8fb7c0ed70a4c32a893c42a18d31bf.html",
+  "cas_bytes": 40768,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

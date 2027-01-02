@@ -1,0 +1,1619 @@
+vector_index:
+  campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+  stratum: S8_DOCTRINE_FINANCE
+  shard_file: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+  total_vectors: 23
+  last_updated: '2026-12-30T00:50:00-05:00'
+  status_doctrine: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+  vectors:
+  - vector_id: INU-VEC-0211
+    vector_name: ICCPR (Arts. 1 & 27) & ICESCR (Arts. 1, 11, 12, 15) — Binding Covenants Ratified by Canada (1976)
+    historical_date: '1976-05-19'
+    year_start: 1966
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Binding International Human-Rights Treaties
+    significance: CRITICAL
+    stratum: S8_DOCTRINE_FINANCE
+    sector: International_HR
+    description: Canada acceded to both the International Covenant on Civil and Political Rights (ICCPR, incl. Optional
+      Protocol allowing individual complaints!) and the International Covenant on Economic, Social and Cultural
+      Rights (ICESCR) on May 19, 1976. Common Article 1 guarantees self-determination and free disposition of natural
+      wealth; ICCPR Art. 27 protects Indigenous culture/harvesting (e.g., *Ominayak / Lubicon Lake Band v. Canada*!);
+      ICESCR Arts. 11-12 cover acute Inuit housing, food-security, and health deficits!
+    actors_and_roles:
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: Bound treaty state subject to UN Human Rights Committee & CESCR review
+      interest: Periodic reporting & compliance
+    - name: UN Human Rights Committee & CESCR
+      category: INTERNATIONAL_BODY
+      role: Treaty-monitoring bodies issuing Concluding Observations & Views
+      interest: Hold Canada to binding international norms
+    - name: Inuit Nunangat & Métis Claimants
+      category: INDIGENOUS_COMMUNITY
+      role: Rights-holders with Optional Protocol standing (ICCPR)
+      interest: Enforce Arts. 1, 11, 12, 15, 27
+    follow_the_money: Optional Protocol creates zero-fee international accountability forum — powerful diplomatic/reputational
+      pressure alongside Canadian courts.
+    motive_and_quid_pro_quo: Note Canada's repeated non-implementation of adverse UN views (e.g., Lubicon/Sharon
+      McIvor), making parallel domestic + ESG + UN tracks essential!
+    beneficiaries_and_losers:
+      winners:
+      - Binding external benchmark exposing domestic rights gaps
+      losers:
+      - Non-self-executing status in Canadian courts absent implementing legislation
+      successor_beneficiaries:
+      - 04_International_Tribunals/04_ICCPR_ICESCR_Shadow_Report
+    timeline_links:
+      antecedents:
+      - 1966 UN Covenants
+      - 1976 Canada accession
+      aftermath:
+      - Lubicon Lake Band v. Canada (1990) HRC
+      - Ongoing periodic reviews
+      modern_successors:
+      - Core international treaty basis alongside UNDRIP & ICERD
+    linked_vectors:
+    - INU-VEC-0043
+    - INU-VEC-0100
+    - INU-VEC-0212
+    - INU-VEC-0213
+    - INU-VEC-0214
+    - INU-VEC-0232
+    primary_source: OHCHR — ICCPR & ICESCR texts (NUN-SRC-027, NUN-SRC-028)
+    corroborating_sources: UN Human Rights Committee Concluding Observations on Canada (PENDING_CAPTURE)
+    source_families:
+    - un_record
+    - treaty_record
+    citation: ICCPR, 999 U.N.T.S. 171 (acceded May 19, 1976); ICESCR, 993 U.N.T.S. 3 (acceded May 19, 1976).
+    evidence_hook: Targeted at NUN-SRC-027 and NUN-SRC-028.
+    source_artifact_id: NUN-SRC-027
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0212
+    vector_name: ICERD & CERD General Recommendation XXIII — Early Warning / Urgent Action Pathway (Bill C-39)
+    historical_date: 1970-10-14 to 2026
+    year_start: 1965
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: UN Anti-Racism Treaty & Urgent Procedure
+    significance: CRITICAL
+    stratum: S8_DOCTRINE_FINANCE
+    sector: International_HR
+    description: Canada ratified the International Convention on the Elimination of All Forms of Racial Discrimination
+      (ICERD) in 1970. CERD's **General Recommendation XXIII (1997)** specifically requires states to obtain Indigenous
+      **informed consent** for decisions directly affecting rights/lands — and CERD's **Early Warning and Urgent
+      Action Procedure** has repeatedly intervened against Canadian megaproject/fast-track laws! Ideal immediate
+      international filing against **Bill C-39 (Dec. 2026)**!
+    actors_and_roles:
+    - name: UN Committee on the Elimination of Racial Discrimination (CERD)
+      category: INTERNATIONAL_BODY
+      role: Executes Early Warning & Urgent Action procedure
+      interest: Prevent irreversible racialized dispossession
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: State party obligated to uphold Art. 5 & Gen. Rec. XXIII
+      interest: Face urgent-action inquiry
+    - name: Inuit, First Nations & Métis Organizations
+      category: INDIGENOUS_ORG
+      role: Co-submitters of EWUAP requests
+      interest: Spotlight Bill C-39 fast-track & Arctic extraction
+    follow_the_money: Rapid international spotlight mechanism (no domestic-exhaustion barrier for EWUAP!) imposing
+      acute reputational/ESG pressure on Ottawa & foreign mining lenders.
+    motive_and_quid_pro_quo: Directly targets Bill C-39's 1-year compression and Regions of National Interest bypasses
+      as discriminatory curtailment of Indigenous consultation!
+    beneficiaries_and_losers:
+      winners:
+      - Rapid UN forum for Bill C-39 without waiting years for SCC leave
+      losers:
+      - Non-binding committee decisions requiring diplomatic/litigation pairing
+      successor_beneficiaries:
+      - 04_International_Tribunals/01_Draft_UN_CERD_Early_Warning_Submission
+    timeline_links:
+      antecedents:
+      - 1965 ICERD
+      - 1997 Gen. Rec. XXIII
+      aftermath:
+      - Recent CERD EWUAP letters on Canada (e.g., TMX/Coastal GasLink — verify dates!)
+      modern_successors:
+      - Fastest international lever post-Dec. 16, 2026 Royal Assent
+    linked_vectors:
+    - INU-VEC-0002
+    - INU-VEC-0010
+    - INU-VEC-0043
+    - INU-VEC-0211
+    - INU-VEC-0213
+    - INU-VEC-0214
+    primary_source: OHCHR — ICERD (NUN-SRC-029); CERD Gen. Rec. XXIII
+    corroborating_sources: UN CERD Canada dossier (PENDING_CAPTURE)
+    source_families:
+    - un_record
+    - treaty_record
+    citation: ICERD, 660 U.N.T.S. 195 (ratified Oct. 14, 1970); CERD Gen. Rec. XXIII (Aug. 18, 1997).
+    evidence_hook: Targeted at NUN-SRC-029.
+    source_artifact_id: NUN-SRC-029
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0213
+    vector_name: ILO Convention No. 169 (Non-Ratification) & Inter-American System (IACHR / ADRIP)
+    historical_date: 1989-2026
+    year_start: 1989
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Regional Human Rights & Labour Standards
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: International_HR
+    description: 'Canada has REFUSED to ratify **ILO Convention No. 169** (Indigenous and Tribal Peoples Convention,
+      1989 — binding treaty version of consultation/land rights!). Regionally, Canada is an OAS member subject to
+      the **American Declaration of the Rights and Duties of Man** and **Inter-American Commission on Human Rights
+      (IACHR)** (note: Canada has NOT ratified the American Convention / Inter-American Court jurisdiction!) — plus
+      the 2016 **American Declaration on the Rights of Indigenous Peoples (ADRIP)**.'
+    actors_and_roles:
+    - name: IACHR (Organization of American States)
+      category: INTERNATIONAL_BODY
+      role: Accepts petitions under American Declaration (no ACHR ratification required!)
+      interest: Adjudicate admissibility & precautionary measures
+    - name: International Labour Organization (ILO)
+      category: INTERNATIONAL_BODY
+      role: Custodian of C169 (unratified by Canada)
+      interest: Global benchmark for Indigenous consent
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: Refused ILO C169 & ACHR ratification
+      interest: Shield sovereignty from binding regional court judgments
+    follow_the_money: IACHR precautionary measures offer urgent relief channel for imminent irreversible harm (e.g.,
+      Bill C-39 early-works permits on caribou calving grounds!).
+    motive_and_quid_pro_quo: Honest forum-mapping notes Canada's non-ratification of ILO 169 and ACHR — avoiding
+      fatal jurisdictional errors in drafting!
+    beneficiaries_and_losers:
+      winners:
+      - IACHR petition & precautionary-measures jurisdiction confirmed via OAS Charter
+      losers:
+      - No Inter-American Court binding judgment path against Canada
+      successor_beneficiaries:
+      - 04_International_Tribunals/02_Draft_IACHR_Petition_Outline
+    timeline_links:
+      antecedents:
+      - 1948 American Declaration
+      - 1989 ILO C169
+      - 2016 ADRIP
+      aftermath:
+      - Past Inuit Circumpolar Council (ICC) 2005 IACHR climate petition precedent
+      modern_successors:
+      - Note ICC 2005 Arctic climate-change petition directly invoked IACHR for Inuit!
+    linked_vectors:
+    - INU-VEC-0043
+    - INU-VEC-0081
+    - INU-VEC-0100
+    - INU-VEC-0211
+    - INU-VEC-0212
+    - INU-VEC-0214
+    primary_source: OAS / IACHR Rules of Procedure; ILO NORMLEX (PENDING_CAPTURE)
+    corroborating_sources: ICC 2005 Climate Petition archive
+    source_families:
+    - international_law
+    - treaty_record
+    citation: American Declaration of the Rights and Duties of Man (1948); ADRIP (2016); ILO C169 (1989, not ratified
+      by Canada).
+    evidence_hook: Explicitly records non-ratification of ILO C169 & ACHR per honest-gap rule.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0214
+    vector_name: ARSIWA Articles 14 & 31-38 (Continuing Wrongful Acts & Full Reparation) + UNGA Res. 1803
+    historical_date: 1962-2001
+    year_start: 1962
+    year_end: 2001
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Customary International Law — State Responsibility
+    significance: CRITICAL
+    stratum: S8_DOCTRINE_FINANCE
+    sector: International_HR
+    description: 'ILC Articles on Responsibility of States for Internationally Wrongful Acts (ARSIWA, 2001, GA Res.
+      56/83) codify **Article 14(2)** (breach of continuing character extends over entire period the act continues
+      and remains non-conforming — defeating temporal cutoff defenses!) and **Articles 31, 34-37** (full reparation:
+      restitution, compensation, satisfaction). Paired with **UNGA Res. 1803 (1962)** (Permanent Sovereignty Over
+      Natural Resources — directly anchoring resource-extraction restitution claims, paralleling Cuba vector 0030!).'
+    actors_and_roles:
+    - name: UN International Law Commission / General Assembly
+      category: INTERNATIONAL_BODY
+      role: Codified customary state-responsibility rules
+      interest: Universal reparations & continuing-wrong framework
+    - name: Inuit & Métis Peoples
+      category: INDIGENOUS_COMMUNITY
+      role: Analogous/direct claimants against continuous colonial structures
+      interest: Defeat temporal-bar defenses via continuing wrong
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: State bearing continuing obligations under UNDA/treaties/remediation
+      interest: Manage ongoing international exposure
+    follow_the_money: 'Provides international-law damages architecture: restitution -> compensation -> satisfaction
+      (apologies, truth commissions, guarantees of non-repetition!).'
+    motive_and_quid_pro_quo: Directly links the **Cuba Baseline** legal spine (ARSIWA Art. 14 + UNGA Res. 1803)
+      into the **Nunavut Inuit** campaign!
+    beneficiaries_and_losers:
+      winners:
+      - Coherent cross-campaign GRA international-law doctrine
+      losers:
+      - Intertemporal-law defenses (must distinguish 1452-1880 acts vs. ongoing 2026 effects!)
+      successor_beneficiaries:
+      - Applied across Draft IACHR, CERD & Special Rapporteur filings
+    timeline_links:
+      antecedents:
+      - 1962 UNGA Res. 1803
+      aftermath:
+      - 2001 ARSIWA (GA Res. 56/83)
+      modern_successors:
+      - 'Continuity link: Cuba repo vector 0030 -> Nunavut repo INU-VEC-0214'
+    linked_vectors:
+    - INU-VEC-0017
+    - INU-VEC-0043
+    - INU-VEC-0211
+    - INU-VEC-0212
+    - INU-VEC-0213
+    - INU-VEC-0215
+    primary_source: UN ILC ARSIWA (2001); UNGA Res. 1803 (XVII) (1962) (PENDING_CAPTURE)
+    corroborating_sources: Cuba exemplar doctrine alignment
+    source_families:
+    - un_record
+    - international_law
+    citation: ILC Articles on Responsibility of States for Internationally Wrongful Acts, G.A. Res. 56/83 (2001),
+      arts. 14, 31-37; G.A. Res. 1803 (XVII) (Dec. 14, 1962).
+    evidence_hook: Explicit cross-campaign doctrinal bridge to latam-us-cu-cuba-master-litigation.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0215
+    vector_name: Genocide Convention (1948) Art. II(b)-(e) — Cultural Genocide, MMIWG & Child Transfer Analysis
+    historical_date: 1948-2026
+    year_start: 1948
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: International Criminal/Human-Rights Standard
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: International_HR
+    description: Canada ratified the 1948 Genocide Convention in 1952 (with domestic Criminal Code provisions omitting
+      cultural destruction per historical drafting limits). Both the **TRC (2015)** ('cultural genocide') and **MMIWG
+      National Inquiry (2019)** (legal finding of ongoing 'genocide' under international law, incl. Art. II(b)/(c)/(d)/(e)
+      — mental/bodily harm, conditions of life, child transfers via residential schools & Sixties Scoop!) place
+      Canada's historic and ongoing policies inside serious Genocide Convention scrutiny — requiring careful counsel
+      vetting of *dolus specialis* proof standards!
+    actors_and_roles:
+    - name: UN Genocide Convention (1948)
+      category: INTERNATIONAL_BODY
+      role: Prohibits genocide including forcible child transfer (Art. II(e))
+      interest: Ergá omnes international obligation
+    - name: TRC (2015) & MMIWG National Inquiry (2019)
+      category: COMMISSION_INQUIRY
+      role: Canadian official inquiries invoking cultural/legal genocide
+      interest: Document systemic colonial intent/effects
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: State party since 1952; contested legal applicability pre-1952
+      interest: Face international reputational & legal scrutiny
+    follow_the_money: 'Notice key evidentiary discipline: counsel MUST distinguish ''cultural genocide'' (TRC),
+      sociological/structural genocide (MMIWG), and ICJ-level *dolus specialis* proof before asserting formal genocide
+      counts!'
+    motive_and_quid_pro_quo: Formal register & legal precision protect credibility before Canadian courts and international
+      tribunals.
+    beneficiaries_and_losers:
+      winners:
+      - Powerful international-law framing anchored in Canada's OWN official inquiries
+      losers:
+      - High evidentiary bar (*specific intent*) requires documentary precision
+      successor_beneficiaries:
+      - 04_International_Tribunals submissions & counsel-gated legal memos
+    timeline_links:
+      antecedents:
+      - 1948 Genocide Convention (Canada ratified 1952)
+      aftermath:
+      - 2015 TRC
+      - 2019 MMIWG Legal Analysis
+      modern_successors:
+      - Red-Team calibrated claim discipline
+    linked_vectors:
+    - INU-VEC-0047
+    - INU-VEC-0048
+    - INU-VEC-0101
+    - INU-VEC-0136
+    - INU-VEC-0214
+    primary_source: MMIWG Supplementary Report on Genocide (2019); TRC Vol. 1 (PENDING_CAPTURE)
+    corroborating_sources: 1948 Convention text (UNTC)
+    source_families:
+    - treaty_record
+    - commission_report
+    - international_law
+    citation: Convention on the Prevention and Punishment of the Crime of Genocide, 78 U.N.T.S. 277 (1948), art.
+      II.
+    evidence_hook: 'Red-Team note: clearly distinguish TRC/MMIWG findings from ICJ *dolus specialis* standard.'
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0216
+    vector_name: Oral History, Inuit Qaujimajatuqangit (IQ) & Delgamuukw Evidentiary Protocol
+    historical_date: 1997-2026
+    year_start: 1997
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Evidentiary Doctrine & Admissibility
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Constitutional_Jurisprudence
+    description: Codifies courtroom admissibility of Inuit Elders' oral histories and *Inuit Qaujimajatuqangit*
+      (IQ — holistic Inuit societal values and traditional ecological knowledge) alongside Métis Elder testimony
+      per *Delgamuukw* ([1997] 3 S.C.R. 1010) and *Tsilhqot'in* (2014 SCC 44), adapting evidentiary rules so colonial
+      written silence cannot erase Indigenous truth.
+    actors_and_roles:
+    - name: Inuit & Métis Elders / Knowledge Holders
+      category: INDIGENOUS_COMMUNITY
+      role: Primary eyewitnesses & custodians of intergenerational memory
+      interest: Ensure dignified, culturally safe testimony
+    - name: Canadian Courts & Co-Management Boards (NIRB/NWB)
+      category: COURT_APEX
+      role: Obligated to weigh oral history on equal footing
+      interest: Adapt hearsay rules to sui generis claims
+    follow_the_money: Balances archival asymmetry where Crown/HBC/churches hold centuries of written ledgers while
+      Indigenous records are oral.
+    motive_and_quid_pro_quo: Essential counterweight to Bill C-39's compressed 1-year technical-document dump timelines!
+    beneficiaries_and_losers:
+      winners:
+      - Evidentiary parity for Inuit/Métis testimony in court & NIRB
+      losers:
+      - Risk of judicial discounting if uncorroborated or improperly translated
+      successor_beneficiaries:
+      - 06_Trial_and_Appellate_Prep/02_Expert_Witness_Disciplines
+    timeline_links:
+      antecedents:
+      - 1997 Delgamuukw
+      - 2007-2013 QTC testimony
+      aftermath:
+      - 2014 Tsilhqot'in
+      - 2017 Clyde River
+      modern_successors:
+      - Operational Elder-affidavit protocol
+    linked_vectors:
+    - INU-VEC-0039
+    - INU-VEC-0049
+    - INU-VEC-0057
+    - INU-VEC-0240
+    - INU-VEC-0244
+    primary_source: Delgamuukw [1997] 3 S.C.R. 1010; QTC protocols
+    corroborating_sources: ITK National Inuit Strategy on Research (2018) (PENDING_CAPTURE)
+    source_families:
+    - judicial_docket
+    - indigenous_submission
+    citation: Delgamuukw v. British Columbia, [1997] 3 S.C.R. 1010, paras. 80-108 (verify exact para range on Lexum
+      PDF).
+    evidence_hook: Verify exact paragraph citations before filing.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0221
+    vector_name: 356-Year Follow-the-Money Ledger — HBC Capital Accumulation (1670 -> 1869-70 -> 1885 CPR -> 2025
+      CCAA)
+    historical_date: 1670-2025
+    year_start: 1670
+    year_end: 2025
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Longitudinal Forensic Accounting Spine
+    significance: CRITICAL
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: 'Unbroken 355-year capital-accumulation trace linking: (1) 1670 Charter monopoly (''two elks, two
+      black beavers'') -> (2) 1821 NWC merger + BMO/McGill Montreal elite fur wealth -> (3) 1863 International Financial
+      Society buyout -> (4) 1869-70 Deed of Surrender (£300,000 + 1/20th Fertile Belt / ~7M acres!) -> (5) Donald
+      Smith interlocking HBC + BMO + CPR (bailed out 1885 via Batoche!) -> (6) 1970s-2008 R.J. Reynolds/Thomson/NRDC
+      Equity ownership -> (7) March 7, 2025 CCAA liquidation & $18M Weston/Thomson Royal Charter auction — with
+      ZERO restitution tranche to Indigenous nations whose homelands funded every era!'
+    actors_and_roles:
+    - name: HBC Successive Ownership Lineage (Prince Rupert -> IFS -> Thomson -> NRDC Equity)
+      category: CORPORATION_HISTORIC
+      role: 355-year wealth-extraction chain
+      interest: Compound land/fur/retail equity across eras
+    - name: Bank of Montreal, City of London Banks & International Financial Society
+      category: CORPORATION_FINANCE
+      role: Financiers of fur, scrip, land & rail buyouts
+      interest: Capture debt/equity returns
+    - name: Donald Smith (Lord Strathcona) — Interlocking Governor
+      category: PERSON_CORPORATE
+      role: Single individual bridging HBC + Bank of Montreal + CPR!
+      interest: Synchronize monopoly, banking & military-rail bailout
+    - name: Weston & Thomson Dynasties (2025 Charter Buyers)
+      category: FAMILY_DYNASTY
+      role: $18M joint purchasers donating Charter to 4 museums
+      interest: Public heritage stewardship
+    follow_the_money: 'EXPLICIT GAPS FLAGGED: Cumulative 1670-1870 dividends, post-1870 7M-acre land-sale proceeds,
+      and 2025 CCAA creditor recoveries are **UNQUANTIFIED_PENDING_FORENSIC_ACCOUNTING** from HBCA/archives/ONSC
+      orders — zero fabricated totals!'
+    motive_and_quid_pro_quo: Proves settler wealth is NOT ancient abstract history — it compounded directly into
+      Canada's modern banks, railways, retail empires, universities, and dynastic fortunes!
+    beneficiaries_and_losers:
+      winners:
+      - 355 years of shareholders, lenders, railways, dynastic estates & 2025 creditors
+      losers:
+      - Inuit, Métis & First Nations receiving zero equity share of historical surplus
+      successor_beneficiaries:
+      - Forensic-accounting mandate for expert witness TOR (06_Trial_and_Appellate_Prep)
+    timeline_links:
+      antecedents:
+      - 1670 HBC Charter
+      aftermath:
+      - 1869-70 Deed
+      - 1885 CPR
+      - 2025 CCAA Liquidation
+      modern_successors:
+      - Cross-era follow-the-money spine uniting entire repository!
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    - INU-VEC-0122
+    - INU-VEC-0154
+    - INU-VEC-0158
+    - INU-VEC-0190
+    - INU-VEC-0198
+    - INU-VEC-0241
+    primary_source: HBCA (Archives of Manitoba); ONSC 2025 CCAA Orders (PENDING_CAPTURE)
+    corroborating_sources: Academic economic histories (verify exact citations before quoting totals)
+    source_families:
+    - corporate_record
+    - archive_record
+    - insolvency_docket
+    citation: Longitudinal synthesis node — requires forensic-accountant audit of HBCA Ledgers & ONSC 2025 filings
+      before asserting any aggregate dollar sum.
+    evidence_hook: Zero unverified cumulative trillions/billions fabricated!
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0225
+    vector_name: Modern Arctic Extractive Financial Web — ESTMA Disclosures, EDC Credit & Sovereign-Debt Exposure
+    historical_date: 2015-2026
+    year_start: 2015
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Corporate Disclosure & Credit-Web Node
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: Maps modern Nunavut/Inuit Nunangat capital flows across **Export Development Canada (EDC)** (Baffinland
+      DIP lender!), **Oaktree Capital Management**, **Hartree Partners**, **ArcelorMittal**, **EMG**, **Agnico Eagle**,
+      **B2Gold**, **MMG/China Minmetals**, **Orano (French State)**, **Glencore**, **Vale**, and **Teck** — anchored
+      in Canada's mandatory *Extractive Sector Transparency Measures Act* (ESTMA, S.C. 2014, c. 39, s. 376) reporting
+      payments to governments & Indigenous entities!
+    actors_and_roles:
+    - name: Export Development Canada (EDC)
+      category: STATE_ENTERPRISE_CANADA
+      role: Crown export-credit agency financing extractive projects (incl. Baffinland DIP!)
+      interest: Back Canadian/strategic mining exports
+    - name: Global Private Equity, Steel & State Miners (Oaktree, Hartree, EMG, ArcelorMittal, MMG, Orano)
+      category: CORPORATION_FINANCE
+      role: Equity/debt/SOE holders across Arctic deposits
+      interest: Maximize risk-adjusted extraction returns
+    - name: Agnico Eagle, B2Gold, Glencore, Vale, Teck
+      category: CORPORATION_EXTRACTIVE
+      role: ESTMA-reporting operators in Inuit Nunangat
+      interest: Disclose government/Indigenous payments
+    follow_the_money: ESTMA creates a **lawful, public, mandatory payment-disclosure ledger** letting analysts compare
+      royalties/taxes paid to Ottawa/GN vs. IIBAs paid to Inuit vs. dividends paid to global shareholders (batch
+      CSV harvest queued for Phase F2!).
+    motive_and_quid_pro_quo: Follow-the-money transparency engine replacing guesswork with audited public filings!
+    beneficiaries_and_losers:
+      winners:
+      - Global shareholders, senior lenders, foreign SOEs
+      losers:
+      - Non-renewable depletion & residual environmental/social risk borne locally
+      successor_beneficiaries:
+      - 07_Enforcement/02_Corporate_Supply_Chain_ESG_Notice_Matrix
+    timeline_links:
+      antecedents:
+      - 2014 ESTMA enactment
+      aftermath:
+      - 2026 Baffinland CCAA EDC DIP; Bill C-39 capital push
+      modern_successors:
+      - Top Phase F2 public-data harvest target (natural-resources.canada.ca ESTMA)
+    linked_vectors:
+    - INU-VEC-0061
+    - INU-VEC-0064
+    - INU-VEC-0065
+    - INU-VEC-0066
+    - INU-VEC-0071
+    - INU-VEC-0074
+    - INU-VEC-0242
+    - INU-VEC-0246
+    - INU-VEC-0247
+    primary_source: NRCan ESTMA Portal & EDC Transaction Disclosures (PENDING_CAPTURE)
+    corroborating_sources: FTI Baffinland Monitor reports
+    source_families:
+    - corporate_record
+    - government_portal
+    - insolvency_docket
+    citation: Extractive Sector Transparency Measures Act, S.C. 2014, c. 39, s. 376 (ESTMA public filings PENDING_CAPTURE).
+    evidence_hook: Phase F2 automated harvest lead.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0226
+    vector_name: Master Archival & Custodial Discovery Map — LAC, HBCA, NCTR, QTC, UK TNA, Vatican, US NARA & ONSC
+    historical_date: 1452-2026
+    year_start: 1452
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Archival Custody & Discovery Hub
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Archival_Portals
+    description: 'Central custodian index for Phase F/G/Discovery retrieval across eight primary archival families:
+      (1) **Library and Archives Canada** (RG10 Indian Affairs, RG15 Scrip, RG22/RG85 Northern Affairs, RG29 Health/C.D.
+      Howe); (2) **Hudson''s Bay Company Archives** (Archives of Manitoba — 1670-2025!); (3) **National Centre for
+      Truth and Reconciliation** (residential schools); (4) **Qikiqtani Truth Commission Archive** (QIA); (5) **UK
+      National Archives** (Colonial Office/Privy Council 1880 Order, 1769 Moravian, 1670 Charter); (6) **Vatican
+      Apostolic Archive** (1452-1493-1537-2023); (7) **US NARA** (USAF/DoD DEW Line & Crystal II); (8) **Canadian
+      Court/Parliamentary Dockets** (ONSC Commercial List HBC/Baffinland, SCC Lexum, LEGISinfo/Hansard, NIRB Registry!).'
+    actors_and_roles:
+    - name: Library and Archives Canada (LAC)
+      category: ARCHIVE_INSTITUTION
+      role: Custodian of RG10/15/22/29/85
+      interest: ATIP & archival preservation
+    - name: Hudson's Bay Company Archives (Archives of Manitoba)
+      category: ARCHIVE_INSTITUTION
+      role: Custodian of 1670-2025 HBC ledgers & Charter
+      interest: Co-custodian under 2025 $18M donation
+    - name: NCTR & QTC Archives
+      category: ARCHIVE_INSTITUTION
+      role: Indigenous/truth-commission evidentiary repositories
+      interest: Protect survivor testimony & school files
+    - name: UK National Archives, Vatican Apostolic Archive & US NARA
+      category: ARCHIVE_INSTITUTION
+      role: Foreign sovereign/ecclesiastical repositories
+      interest: Hold foundational decrees & Cold War records
+    follow_the_money: Maps exact ATIP/FOIA/archival discovery costs and lead times; zero reliance on secret/unauthorized
+      sources.
+    motive_and_quid_pro_quo: Ensures 100% lawful, transparent, multi-family archival corroboration per Cuba Baseline
+      §5.5!
+    beneficiaries_and_losers:
+      winners:
+      - Public chain-of-custody defensibility across 8 archival families
+      losers:
+      - Access backlogs, redactions & colonial classification barriers (documented in Gap Log)
+      successor_beneficiaries:
+      - 02_Discovery/01_Master_ATIP_FOIA_and_Archival_Production_Plan
+    timeline_links:
+      antecedents:
+      - 1452-2026 record creation
+      aftermath:
+      - Ongoing Phase F2 captures & ATIP filings
+      modern_successors:
+      - Backbone of Master_Chain_of_Custody_Log & Evidence Intake
+    linked_vectors:
+    - INU-VEC-0047
+    - INU-VEC-0049
+    - INU-VEC-0061
+    - INU-VEC-0063
+    - INU-VEC-0075
+    - INU-VEC-0094
+    - INU-VEC-0157
+    - INU-VEC-0246
+    primary_source: LAC (NUN-SRC-001), NCTR (NUN-SRC-036), QIA (NUN-SRC-004), Vatican (NUN-SRC-026), FTI (NUN-SRC-035)
+    corroborating_sources: HBCA; UK TNA; US NARA (PENDING_CAPTURE)
+    source_families:
+    - government_archive
+    - archive_record
+    - ecclesiastical_record
+    - military_record
+    - insolvency_docket
+    citation: Cross-repository custodial index — see 02_Discovery/01_Master_ATIP_FOIA_and_Archival_Production_Plan.md.
+    evidence_hook: Multi-family corroboration engine.
+    source_artifact_id: NUN-SRC-001
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: 652286b17bbecc9c1c5a1c95a9e2c9641e6f9d4db934d02a1b3e92fc5e1e894c
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-001.html
+    source_artifact_url: https://www.canada.ca/en/library-archives.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0241
+    vector_name: 149-Year Dynasty & Banking Interlock — HBC, BMO, CPR, Thomson, Weston, Zucker & NRDC Equity (1876-2025)
+    historical_date: 1876-2025
+    year_start: 1876
+    year_end: 2025
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Corporate-Banking-Dynasty Interlock
+    significance: CRITICAL
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: 'STAGGERING DOCUMENTED INTERLOCK ACROSS 149 YEARS: (1) **First cousins George Stephen** (President,
+      **Bank of Montreal** 1876–1881 + **CPR**) and **Donald Smith / Lord Strathcona** (President, **BMO** 1887–1905
+      + **CPR** + **HBC Governor** 1889–1914!) fused banking, railway, and Rupert''s Land corporate power; (2) **1979
+      ''Store Wars'':** **Kenneth Thomson** defeated **Galen Weston Sr.** to acquire HBC; (3) **2005:** American
+      financier **Jerry Zucker** took HBC private — **advised by Bank of Montreal!**; (4) **2008:** **Richard Baker
+      / NRDC Equity Partners** acquired HBC for **\$1.1B**; (5) **2025:** **David Thomson (DKRT)** and the **Weston
+      family (Wittington)** *united* on an **\$18M joint bid** for the 1670 Royal Charter after HBC''s March 7,
+      2025 CCAA filing!'
+    actors_and_roles:
+    - name: George Stephen (1st Baron Mount Stephen — BMO Pres. 1876-81 / CPR)
+      category: PERSON_CORPORATE
+      role: Bridged BMO credit + CPR transcontinental monopoly
+      interest: Monetize western land grants
+    - name: Donald Smith (1st Baron Strathcona — BMO Pres. 1887-1905 / CPR / HBC Gov. 1889-1914)
+      category: PERSON_CORPORATE
+      role: Triple-hatted titan controlling BMO + CPR + HBC simultaneously!
+      interest: Synchronize colonial land, rail, banking & fur empires
+    - name: Bank of Montreal (BMO)
+      category: CORPORATION_FINANCE
+      role: Recurring financial nexus across 1876-1905 AND 2005 HBC takeover!
+      interest: Advisory fees, credit syndication & capital power
+    - name: Kenneth Thomson (1979 HBC buyer) & David Thomson (DKRT, 2025)
+      category: FAMILY_DYNASTY
+      role: Controlled HBC 1979-1997; co-bought 1670 Charter (2025)
+      interest: Dynastic capital accumulation & public stewardship
+    - name: Galen Weston Sr. (1979 rival) & Weston Family (Wittington, 2025)
+      category: FAMILY_DYNASTY
+      role: 1979 HBC bidder; 2025 \$18M joint Charter donor
+      interest: Corporate rivalry -> 2025 heritage alliance
+    - name: Jerry Zucker (2005 HBC buyer) & Richard Baker / NRDC Equity (2008, \$1.1B)
+      category: PERSON_CORPORATE
+      role: Private-equity / leveraged retail extraction phase ending in 2025 CCAA
+      interest: Real-estate & equity monetization
+    follow_the_money: Continuous chain of financialization from **1869–70 £300K + 7M acres** → **CPR \$25M + 25M
+      acres** → **2008 \$1.1B NRDC buyout** → **2025 CCAA liquidation & \$18M Charter auction** — zero cents flowing
+      as reparations to Inuit, First Nations, or Métis!
+    motive_and_quid_pro_quo: Proves Canada's founding banking/dynastic fortunes are **structurally intertwined**
+      across 150 years with the very chartered company that claimed Rupert's Land in 1670! *(Strictly factual corporate-ownership
+      record — zero allegation of unlawful conduct against 2025 donors.)*
+    beneficiaries_and_losers:
+      winners:
+      - BMO, CPR/CPKC, Thomson dynasty, Weston dynasty, private-equity creditors & 2025 estate
+      losers:
+      - Rupert's Land Indigenous nations receiving zero restitution equity
+      successor_beneficiaries:
+      - Four-museum Charter custody (2025+) & economic-history accounting
+    timeline_links:
+      antecedents:
+      - 1670 HBC Charter
+      - 1869-70 Deed of Surrender
+      - 1885 Batoche/CPR bailout
+      aftermath:
+      - 2025-03-07 HBC CCAA & \$18M Charter auction
+      modern_successors:
+      - Economic Overlap & Benefactor Interlock centerpiece!
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0122
+    - INU-VEC-0158
+    - INU-VEC-0190
+    - INU-VEC-0221
+    - INU-VEC-0247
+    primary_source: Canada's History; Toronto Life (Store Wars); UrbanToronto; Global/CTV News
+    corroborating_sources: HBCA; Ontario Superior Court 2025 CCAA; BMO historical archive
+    source_families:
+    - corporate_record
+    - insolvency_docket
+    - press_archive
+    citation: 'Corporate ownership chain: HBC (1670) / Thomson (1979) / Zucker-BMO (2005) / NRDC \$1.1B (2008) /
+      Weston-Thomson \$18M (2025) (exact transaction PDFs PENDING_CAPTURE).'
+    evidence_hook: Public corporate/securities/insolvency records; strictly factual non-defamatory register.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0245
+    vector_name: Classic Academic Monographs, Ethnographies, Field Diaries & Photojournalism Corpus (1888-2010)
+    historical_date: 1888-2010
+    year_start: 1888
+    year_end: 2010
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Academic & Ethnographic Secondary/Primary Corpus
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Archival_Portals
+    description: 'Foundational scholarly, ethnographic, photographic & archival monographs documenting Inuit life,
+      sovereignty, famine, law, and policy: **Franz Boas** (*The Central Eskimo*, 1888), **Knud Rasmussen** (*Fifth
+      Thule Expedition*, 1921–1924 diaries/reports), **Vilhjalmur Stefansson** (1908–1912), **Richard Harrington**
+      (*The Face of the Arctic*, 1952 — famine photojournalism!), **Farley Mowat** (*People of the Deer*, 1952;
+      *The Desperate People*, 1959), **Hugh Brody** (*The People''s Land*, 1975), **Shelagh Grant** (*Sovereignty
+      or Security?*, 1988; *Arctic Justice*, 2002; *Polar Imperative*, 2010), **Frank Tester & Peter Kulchyski**
+      (*Tammarniit (Mistakes)*, 1994; *Kiumajut (Talking Back)*, 2007), **Alan R. Marcus** (*Relocating Eden*, 1995),
+      **Renée Fossett** (*In Order to Live Untroubled*, 2001), and **P. Whitney Lackenbauer** (DEW Line / Canadian
+      Rangers).'
+    actors_and_roles:
+    - name: Franz Boas (1888) & Knud Rasmussen (Fifth Thule Expedition, 1921-24)
+      category: PERSON_ACADEMIC
+      role: Classic ethnographic baseline mapping Inuit habitation & law
+      interest: Prove continuous pre-Ottawa Arctic occupation
+    - name: Richard Harrington (1952) & Farley Mowat (1952/1959)
+      category: PERSON_MEDIA
+      role: Exposed Caribou Inuit starvation & state neglect to global public
+      interest: Force Ottawa's 1950s northern policy reckoning
+    - name: Hugh Brody (1975) & Renée Fossett (2001)
+      category: PERSON_ACADEMIC
+      role: Critical socio-economic & Central Arctic histories (1550-1940)
+      interest: Document pre-welfare Inuit autonomy
+    - name: Shelagh D. Grant (1988, 2002, 2010)
+      category: PERSON_ACADEMIC
+      role: Archival authority on sovereignty, security & 1923 Pond Inlet trial
+      interest: Expose state motives behind law & relocation
+    - name: Frank J. Tester & Peter Kulchyski (1994, 2007)
+      category: PERSON_ACADEMIC
+      role: Seminal archival critiques of 1939-63 relocations & game management
+      interest: Cite primary RG85 memos verbatim
+    - name: Alan R. Marcus (1995) & P. Whitney Lackenbauer
+      category: PERSON_ACADEMIC
+      role: High Arctic exile & DEW Line / Canadian Rangers scholars
+      interest: Document military-sovereignty nexus
+    follow_the_money: Provides ready-made secondary citation map straight into specific LAC RG85, RG13, RG22, and
+      HBCA archival boxes — drastically compressing expert-historian research costs!
+    motive_and_quid_pro_quo: 'Note evidentiary nuance: **Farley Mowat** faced official Ottawa pushback over literary
+      dramatization — always pair with **Harrington photographs + RG85 primary records + Tester/Kulchyski**!'
+    beneficiaries_and_losers:
+      winners:
+      - Peer-reviewed archival scholarship corroborating Inuit testimony
+      losers:
+      - Historically resisted by federal departments minimizing relocation blame
+      successor_beneficiaries:
+      - Expert-witness bibliography (`06_Trial_and_Appellate_Prep/02`)
+    timeline_links:
+      antecedents:
+      - 1880-1963 Arctic colonial transition
+      aftermath:
+      - 1994 RCAP, 2007-2013 QTC, modern litigation
+      modern_successors:
+      - Full catalog in `Master_Bibliography_Archives_and_Primary_Accounts.md`
+    linked_vectors:
+    - INU-VEC-0001
+    - INU-VEC-0107
+    - INU-VEC-0231
+    - INU-VEC-0233
+    - INU-VEC-0234
+    - INU-VEC-0235
+    - INU-VEC-0244
+    - INU-VEC-0248
+    primary_source: UBC Press; UCalgary Press; Smithsonian; McGill-Queen's; Douglas & McIntyre
+    corroborating_sources: WorldCat; Archive.org; Arctic Institute of North America (AINA)
+    source_families:
+    - academic_policy
+    - government_archive
+    - oral_history
+    citation: Standard scholarly bibliography — verify exact page pins from physical/library PDFs prior to court
+      filing.
+    evidence_hook: Secondary authority / expert-historian lead map (Canada Evidence Act s. 7 / expert qualification).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0246
+    vector_name: Expanded Data Archives, Declassified Intelligence, Lobbying & Legal Databases Hub
+    historical_date: 1940-2026
+    year_start: 1940
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Research Databases & Declassified Portals
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Archival_Portals
+    description: 'Expands Phase F2 research infrastructure beyond LAC/HBCA/NCTR/QTC/TNA/Vatican/NARA to **10 additional
+      specialized repositories**: (1) **Arctic Institute of North America (AINA, Univ. of Calgary)** (*Arctic* journal
+      & ASTIS database!), (2) **Polar Data Catalogue (PDC)**, (3) **Inuit Heritage Trust**, (4) **NWT Archives**
+      & **Nunavut Archives**, (5) **Office of the Commissioner of Lobbying of Canada — Registry of Lobbyists** (mapping
+      exact Bill C-5 / C-39 corporate lobbyists!), (6) **CanLII**, (7) **OpenParliament.ca**, (8) **CIA FOIA Electronic
+      Reading Room** (declassified Cold War Arctic / DEW Line / Soviet overflight records!), (9) **Open Government
+      Canada** (`open.canada.ca` FCSI / Nutrition North / ESTMA), and (10) **SEDAR+** (Canadian mining issuer filings!).'
+    actors_and_roles:
+    - name: Arctic Institute of North America (AINA, UCalgary) & Polar Data Catalogue
+      category: ARCHIVE_INSTITUTION
+      role: Premier polar research, journal & environmental-data repositories
+      interest: Scientific baseline & cumulative-impact data
+    - name: Inuit Heritage Trust, NWT Archives & Nunavut Archives
+      category: ARCHIVE_INSTITUTION
+      role: Territorial & Inuit-governed archival custodians
+      interest: Preserve place names, archaeology, photos & oral history
+    - name: Office of the Commissioner of Lobbying (Registry of Lobbyists)
+      category: AGENCY_REGULATORY
+      role: Public record of corporate lobbyists meeting ministers on C-5/C-39
+      interest: Expose economic-interest overlap & undue influence
+    - name: CIA FOIA Electronic Reading Room
+      category: ARCHIVE_INSTITUTION
+      role: Declassified US intelligence records on Cold War Arctic/DEW Line
+      interest: Corroborate foreign-pressure sovereignty motives
+    - name: CanLII, OpenParliament, SEDAR+ & Open Government Canada
+      category: ARCHIVE_INSTITUTION
+      role: Open legal, legislative, securities & subsidy datasets
+      interest: Repeatable Phase F2 automated/manual harvest
+    follow_the_money: Zero-dollar public transparency databases converting opaque corporate/state networks into
+      auditable CSV tables (ESTMA, Lobbying, FCSI, Nutrition North, SEDAR+!).
+    motive_and_quid_pro_quo: Lobbying Registry directly connects **which mining/energy/PE executives met LeBlanc,
+      MacKinnon, Hajdu, and PCO** before Bill C-5 (2025) & Bill C-39 (2026)!
+    beneficiaries_and_losers:
+      winners:
+      - 100% lawful, open, verifiable multi-family research stack
+      losers:
+      - Access lag & redactions inside ATIP/CIA FOIA files
+      successor_beneficiaries:
+      - Phase F2 harvest roadmap (`02_Discovery/01_Master_ATIP_FOIA_Plan`)
+    timeline_links:
+      antecedents:
+      - 1940s-2026 data accumulation
+      aftermath:
+      - Ongoing automated monitoring
+      modern_successors:
+      - Expands multi-family source diversity per Cuba Baseline §5.5
+    linked_vectors:
+    - INU-VEC-0225
+    - INU-VEC-0226
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: AINA; PDC; IHT; NWT Archives; LobbyCanada.gc.ca; CIA Reading Room; CanLII; OpenParliament
+    corroborating_sources: Open.canada.ca; SEDAR+ (PENDING_CAPTURE)
+    source_families:
+    - government_archive
+    - military_record
+    - corporate_record
+    - academic_policy
+    - judicial_docket
+    citation: Multi-repository discovery index — see `Master_Bibliography_Archives_and_Primary_Accounts.md`.
+    evidence_hook: Open public-record databases (Phase F2 queue).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0247
+    vector_name: Mining Royalty Streamers, Institutional Capital & Benefactor Matrix — Wheaton/Goose, PE, EDC &
+      Chartered Banks
+    historical_date: 2000-2026
+    year_start: 2000
+    year_end: 2026
+    era: International Human Rights, Follow-the-Money & Archival Framework
+    category: Financial Intermediary & Benefactor Layer
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: 'Captures the **upstream financial-royalty & institutional-investor benefactor layer** profiting
+      from northern extraction without sitting on mine-site hearing panels: **Wheaton Precious Metals** — flagship
+      **Goose Project (Back River Gold District)** stream (`Feb. 2022`: **US\$125M upfront + US\$20M equity** in
+      Sabina Gold & Silver for **4.15%** payable gold → **2.15%** after 130,000 oz → **1.5%** after 200,000 oz;
+      `2023`: B2Gold acquired Sabina and exercised 33% buyback for **US\$46M**, reducing Wheaton''s stream to **2.7805%
+      / 1.4405% / 1.005%**!). By contrast, **Franco-Nevada, Osisko Gold Royalties, and Sandstorm** hold minimal
+      direct stream/NSR footprint on Nunavut''s core Meadowbank/Meliadine (100% Agnico Eagle) or Mary River iron-ore
+      (Baffinland) mines. Alongside Wheaton: **Oaktree Capital Management**, **Hartree Partners**, **Energy & Minerals
+      Group (EMG)**, **ArcelorMittal**, **Export Development Canada (EDC)**, and Canadian Big-Five chartered banks
+      (BMO, RBC, CIBC, Scotiabank, TD).'
+    actors_and_roles:
+    - name: Wheaton Precious Metals Corp. (Goose Project Streamer)
+      category: CORPORATION_FINANCE
+      role: US$125M+US$20M Feb. 2022 stream w/ Sabina; post-2023 B2Gold buyback 2.7805%/1.4405%/1.005%
+      interest: Capture top-line gold-stream cash flow insulated from operating/closure liability
+    - name: Franco-Nevada, Osisko & Sandstorm (Comparative Streamers)
+      category: CORPORATION_FINANCE
+      role: 'Checked for Nunavut exposure: minimal direct footprint on Meadowbank/Meliadine/Mary River'
+      interest: Benchmark streaming sector boundaries (zero false attribution)
+    - name: Oaktree Capital Management, Hartree Partners & EMG
+      category: CORPORATION_FINANCE
+      role: Private-equity & distressed-credit holders (Baffinland)
+      interest: Priority secured recovery in CCAA SISP
+    - name: Export Development Canada (EDC)
+      category: STATE_ENTERPRISE_CANADA
+      role: Crown export-credit DIP lender (Baffinland)
+      interest: Public-backed backstop for export extraction
+    - name: Canadian Big-Five Banks & Bondholders
+      category: CORPORATION_FINANCE
+      role: Syndicated lenders & M&A advisors across mining/HBC
+      interest: Interest spreads & advisory fees
+    follow_the_money: Royalty/streaming & senior-secured structures extract *gross revenue or top-of-waterfall recoveries*
+      insulated from operating losses, caribou mitigations, and perpetual tailings remediation (compare **Redwater**
+      2019 SCC 5!).
+    motive_and_quid_pro_quo: Exact documented SEC/issuer-release streaming structure on Goose Project (`Sabina ->
+      B2Gold -> Wheaton`) proves capital-stack separation — while accurately excluding Meadowbank/Meliadine/Mary
+      River from false Franco-Nevada attribution!
+    beneficiaries_and_losers:
+      winners:
+      - Wheaton Precious Metals, distressed-debt funds, export-credit & banking syndicates
+      losers:
+      - Inuit landholders & taxpayers bearing residual boom-bust & closure risk
+      successor_beneficiaries:
+      - ESG/shareholder/OECD NCP tracking (`07_Enforcement/02`)
+    timeline_links:
+      antecedents:
+      - 1993 NLCA
+      - 2008-2026 Nunavut mining boom
+      aftermath:
+      - 2026 Baffinland CCAA
+      modern_successors:
+      - Economic Overlap & Benefactor Interlock centerpiece!
+    linked_vectors:
+    - INU-VEC-0061
+    - INU-VEC-0064
+    - INU-VEC-0065
+    - INU-VEC-0074
+    - INU-VEC-0076
+    - INU-VEC-0225
+    - INU-VEC-0241
+    - INU-VEC-0242
+    - INU-VEC-0246
+    - INU-VEC-0250
+    - INU-VEC-2685
+    - INU-VEC-2686
+    - INU-VEC-2687
+    - INU-VEC-2688
+    - INU-VEC-2689
+    - INU-VEC-2690
+    - INU-VEC-2691
+    - INU-VEC-2692
+    - INU-VEC-2693
+    - INU-VEC-2694
+    primary_source: Wheaton Precious Metals / B2Gold / SEC filings (PENDING_LOCAL_CAPTURE)
+    corroborating_sources: Northern Miner; NRCan ESTMA; SEDAR+
+    source_families:
+    - corporate_record
+    - insolvency_docket
+    citation: Wheaton-Sabina (Feb. 2022, US$125M + US$20M equity) & B2Gold 33% buyback (US$46M, 2023) — verify PDFs
+      in Phase G.
+    evidence_hook: Issuer-disclosure / SEC-filing lead; zero unverified Franco-Nevada Nunavut claim.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2685
+    vector_name: 'Investigative Lead [SPEC-01]: Bill C-5/C-39 Lobbyist-to-Schedule-3 Corridor Correlation'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Compare 2025–2026 Lobbying Registry meetings
+      (LeBlanc, MacKinnon, Hodgson, Hajdu, PCO) against future `Schedule 3` Regions of National Interest (`TODO-004`/`005`).'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-01
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-01 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2686
+    vector_name: 'Investigative Lead [SPEC-02]: Baffinland CCAA Stay Expiry (Mar. 31, 2027) vs. Devolution (Apr.
+      1, 2027) 24-Hour Window'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Test whether restructuring sale/DIP terms
+      lock in Phase 2 rail/port expectations *before* Nunavut receives territorial Crown-land authority the next
+      morning.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-02
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-02 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2687
+    vector_name: 'Investigative Lead [SPEC-03]: QIA Confidential Royalty Flow & 2026 CCAA Unsecured Exposure'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Trace whether Inuit-owned contractor receivables
+      & surface royalties sit behind EDC DIP / Oaktree / Hartree first-lien debt in *In re Baffinland*.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-03
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-03 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2688
+    vector_name: 'Investigative Lead [SPEC-04]: Nutrition North Canada Per-Kg Subsidy Pass-Through Spread'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Quantify retail margin spread between federal
+      air-freight subsidies paid to Northern/NorthMart (`North West Company Inc.`) vs. shelf prices across 25 Nunavut
+      communities (`TODO-013`).'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-04
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-04 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2689
+    vector_name: 'Investigative Lead [SPEC-05]: US DoD Title III / Mineral Security Partnership <-> Bill C-39 Speedup'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Investigate whether US critical-mineral supply
+      agreements or 2025–2026 tariff pressures shaped Canada''s 20-day Bill C-5 & 86-day Bill C-39 drafting timelines.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-05
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-05 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2690
+    vector_name: 'Investigative Lead [SPEC-06]: Kiggavik / Izok Dormant Foreign-SOE Leases Under Bill C-39 `s. 8.2`'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Check whether Orano S.A. (French State) or
+      MMG (China Minmetals) projects qualify as ''eligible type'' projects inside future Regions of National Interest
+      overriding NIRB rejections.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-06
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-06 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2691
+    vector_name: 'Investigative Lead [SPEC-07]: TBS FCSI `AnnualData_*` vs. Public Accounts Multi-Year Cumulative
+      Gap'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Reconcile the `$44.7M` single-year XML Nunavut
+      snapshot against multi-billion-dollar Public Accounts environmental-liability accruals (`Giant Mine` `$4.38B+`
+      benchmark; `TODO-006`).'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-07
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-07 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2692
+    vector_name: 'Investigative Lead [SPEC-08]: Zero-Security Devolution Permits (`NUN-SRC-044`) Transfer Risk'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Extract every `''No Security Held''` permit
+      in `NUN-SRC-044.pdf` pp. 151–239 and test whether orphaned remediation debt shifts to the Government of Nunavut
+      on April 1, 2027.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-08
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-08 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2693
+    vector_name: 'Investigative Lead [SPEC-09]: Unmarked Graves & RG29 Transfers (Nanilavut Cross-Match)'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Cross-index Camsell, Mountain, Parc Savard,
+      Ninette & Moose Factory death registries against E-/W-number records for Inuit families never notified of
+      burial locations.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-09
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-09 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2694
+    vector_name: 'Investigative Lead [SPEC-10]: S.C. 2026, c. 36 `s. 117(2)` Proclamation Timing Trap'
+    historical_date: '2026-12-30'
+    year_start: 2026
+    year_end: 2027
+    era: Bill C-39 & Accelerated Extractive Sovereign Override Era (2023-2026)
+    category: SPECULATIVE_RESEARCH_LEAD
+    significance: HIGH
+    stratum: S8_DOCTRINE_FINANCE
+    sector: Financial_Web
+    description: '**`SPECULATIVE_RESEARCH_LEAD` — NOT ALLEGED FACT:** Monitor `Canada Gazette Part II` weekly: once
+      `s. 114–115` proclaim, any *pending* Trial Division JR of `BCA ss. 5/8.2` OICs retroactively transfers upward
+      into the FCA.'
+    actors_and_roles:
+    - name: GRA Research / Volunteer Team
+      category: RESEARCH_TEAM
+      role: Hypothesis tracking for SPEC-10
+      interest: Convert open lead to hashed primary evidence or exclude w/ rationale
+    follow_the_money: Targeted follow-the-money / timing / policy hypothesis requiring primary-record retrieval
+      (`TODO_PENDING_SOURCES/`).
+    motive_and_quid_pro_quo: 'Explicit hypothesis-segregation discipline: separates speculation from documented
+      records.'
+    beneficiaries_and_losers:
+      winners:
+      - Recorded project/policy sponsors
+      losers:
+      - Affected Inuit/community risk-bearers
+      successors:
+      - 2026-2027 oversight
+    timeline_links:
+      antecedents:
+      - Modern treaty / colonial baseline
+      aftermath:
+      - Bill C-39 / Devolution era
+      modern_successors:
+      - Ongoing tracking
+    linked_vectors:
+    - INU-VEC-0009
+    - INU-VEC-0243
+    - INU-VEC-0247
+    primary_source: TODO_PENDING_SOURCES/README.md
+    corroborating_sources: TODO_PENDING_SOURCES/README.md
+    source_families:
+    - corporate_record
+    citation: Investigative Hypothesis SPEC-10 (NOT legal allegation — pending primary evidence).
+    evidence_hook: Data-gathering / investigative lead; verify primary sources & admissibility during Phase G/H.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: SPECULATIVE_LEAD
+    shard: vectors-0211-0240-stratum8-intl-law-finance-archives.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'

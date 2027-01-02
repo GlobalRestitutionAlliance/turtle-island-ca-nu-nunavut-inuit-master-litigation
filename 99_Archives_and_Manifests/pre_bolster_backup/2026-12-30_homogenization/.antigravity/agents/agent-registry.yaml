@@ -1,0 +1,220 @@
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+generated_at: '2026-12-30T00:55:00-05:00'
+total_agents: 25
+note: ACTIVE_SCAFFOLD lanes only — not autonomous deployed bots (INV-QUOTA-01 compliant).
+agents:
+- id: agent-forum-and-compliance-tracker
+  status: ACTIVE_SCAFFOLD
+  scope: Track legal-forum pathways (Federal Court Rule 300, NCJ, ONSC Commercial List, SCC, CERD, IACHR, HRC/CESCR)
+    and compliance with Canadian/international norms; maintain PENDING_PRIMARY_SOURCE discipline.
+  source_families:
+  - SCC Lexum
+  - LEGISinfo
+  - UN OHCHR
+  - OAS/IACHR
+- id: agent-archives-and-source-digger
+  status: ACTIVE_SCAFFOLD
+  scope: Survey and capture primary holdings from LAC (RG10/15/22/29/85), HBCA, NCTR, QTC, UK National Archives,
+    Vatican Apostolic Archive, and US NARA.
+  source_families:
+  - LAC
+  - HBCA
+  - NCTR
+  - QTC
+  - UK TNA
+  - Vatican
+  - US NARA
+- id: agent-bill-c39-statutory-auditor
+  status: ACTIVE_SCAFFOLD
+  scope: Monitor Bill C-39 (45-1, Building Canada Strong Act) implementing regulations, Regions of National Interest
+    Orders in Council, and omnibus deltas vs. Bill C-5 (2025), Bill C-39 (1998), IAA, NuPPAA, Fisheries, SARA, CEPA,
+    and Labour Code.
+  source_families:
+  - LEGISinfo
+  - Canada Gazette
+  - Senate APPA
+- id: agent-devolution-transition-monitor
+  status: ACTIVE_SCAFFOLD
+  scope: Track Nunavut Lands and Resources Devolution Agreement (Jan. 18, 2024 -> Apr. 1, 2027 target) legislation,
+    royalty-sharing clauses, and Bill C-39 override carve-outs.
+  source_families:
+  - CIRNAC
+  - Government of Nunavut
+  - NTI
+- id: agent-baffinland-ccaa-tracker
+  status: ACTIVE_SCAFFOLD
+  scope: Track In re Baffinland / Nunavut Iron Ore CCAA (May 15, 2026; stay to Mar. 31, 2027), FTI Monitor reports,
+    SISP bids, EDC DIP priority, Oaktree/Hartree claims, and Redwater reclamation superpriority.
+  source_families:
+  - FTI Consulting
+  - ONSC Commercial List
+  - QIA
+  - NIRB
+- id: agent-hbc-nwc-lineage-forensic-accountant
+  status: ACTIVE_SCAFFOLD
+  scope: Trace 356-year HBC-NWC-North West Company Inc. corporate/land/retail lineage (1670 Charter -> 1869-70 Deed
+    -> 1987 Northern Stores -> 2025 CCAA $18M Charter auction -> Nutrition North subsidies).
+  source_families:
+  - HBCA
+  - ONSC CCAA
+  - NRCan/Nutrition North
+  - SEDAR+
+- id: agent-arctic-mining-and-estma-auditor
+  status: ACTIVE_SCAFFOLD
+  scope: Audit ESTMA mandatory payment filings and closure bonding for Agnico Eagle, B2Gold, MMG/Minmetals (Izok),
+    Orano (Kiggavik), De Beers, Glencore (Raglan), Vale (Voisey's Bay), and Teck/Cominco (Polaris).
+  source_families:
+  - NRCan ESTMA
+  - SEDAR+
+  - NIRB
+  - NWB
+- id: agent-contaminated-sites-and-dew-line-auditor
+  status: ACTIVE_SCAFFOLD
+  scope: Inventory Giant Mine ($4.38B), DEW Line, NWS, Jericho, Lupin, Nanisivik, Polaris, and FCSAP Nunavut liabilities
+    via Public Accounts and OAG reports.
+  source_families:
+  - TBS FCSI
+  - CIRNAC
+  - DND
+  - OAG
+  - US NARA
+- id: agent-high-arctic-relocation-historian
+  status: ACTIVE_SCAFFOLD
+  scope: Cross-verify 1953-1955 Inukjuak/Pond Inlet -> Resolute Bay/Grise Fiord relocation memos, broken return
+    promises, RCAP 1994 report, and 2010 apology.
+  source_families:
+  - LAC RG85
+  - RCAP
+  - Makivvik
+  - QIA
+- id: agent-qimmiit-and-rcmp-accountability-analyst
+  status: ACTIVE_SCAFFOLD
+  scope: Reconcile QTC testimony (Achieving Saimaqatigiingniq), 2006 RCMP self-review, 2019 Qikiqtani apology, and
+    2024 Nunavik $45M settlement.
+  source_families:
+  - QTC
+  - Makivvik
+  - LAC RCMP
+  - CIRNAC
+- id: agent-medical-evacuation-and-nanilavut-tracer
+  status: ACTIVE_SCAFFOLD
+  scope: Trace CGS C.D. Howe Eastern Arctic Patrol logs, E-/W-number mappings, southern TB sanatoria (Camsell, Mountain,
+    Parc Savard, Ninette, Moose Factory), and Nanilavut grave records.
+  source_families:
+  - LAC RG29
+  - ITK Nanilavut
+  - QTC
+- id: agent-residential-day-schools-and-churches-auditor
+  status: ACTIVE_SCAFFOLD
+  scope: Audit Turquetil Hall, Stringer Hall, Grollier Hall, Churchill Vocational, 40+ federal day schools, Oblates/Grey
+    Nuns/Anglican/Moravian archives, and IRSSA/McLean release scopes.
+  source_families:
+  - NCTR
+  - Oblate Archives
+  - Anglican Synod
+  - Moravian Archives
+- id: agent-cold-war-norad-sovereignty-analyst
+  status: ACTIVE_SCAFFOLD
+  scope: Track WWII Crimson Route (Crystal II/Iqaluit), DEW Line, Mid-Canada Line, NORAD, CFS Alert, Nanisivik Naval
+    Facility, NWS, and 2022+ NORAD Modernization.
+  source_families:
+  - DND
+  - NORAD
+  - US NARA
+  - PBO
+- id: agent-metis-ethnogenesis-and-scrip-investigator
+  status: ACTIVE_SCAFFOLD
+  scope: Trace 1605-1610 Acadia/Brûlé contact -> 1740s Great Lakes Métis -> 1779/1783 NWC -> 1811-1816 Selkirk/Seven
+    Oaks -> 1870 Manitoba Act -> LAC RG15 scrip fraud -> 1885 Batoche -> 1938 Alberta settlements.
+  source_families:
+  - LAC RG15
+  - HBCA
+  - Métis Museum
+  - Sister Métis Repo
+- id: agent-doctrine-of-discovery-and-imperial-law-scholar
+  status: ACTIVE_SCAFFOLD
+  scope: Analyze 1452 Dum Diversas, 1455 Romanus Pontifex, 1493 Inter caetera, 1537 Sublimis Deus, 1496 Cabot, 1577
+    Frobisher, 1670 Charter, 1763 Proclamation, 1880 Arctic Order, and 2023 Vatican repudiation.
+  source_families:
+  - Vatican Archive
+  - UK TNA
+  - Justice Laws Canada
+- id: agent-scc-constitutional-and-s35-counsel
+  status: ACTIVE_SCAFFOLD
+  scope: Synthesize s. 35, s. 91(24), Honour of the Crown, Sparrow, Delgamuukw, Powley, Haida, Mikisew Cree (2005/2018),
+    MMF, Tsilhqot'in, Daniels, Clyde River, Yahey, Restoule, Dickson, and Bill C-92 (2024 SCC 5).
+  source_families:
+  - SCC Lexum
+  - CanLII
+  - Justice Laws Canada
+- id: agent-undrip-cerd-iachr-international-counsel
+  status: ACTIVE_SCAFFOLD
+  scope: Draft and track UNDRIP/UNDA s. 5 compliance gaps, CERD Early Warning/Urgent Action, IACHR/ADRIP petitions,
+    ICCPR/ICESCR shadow reports, and ARSIWA Art. 14 continuing-wrong claims.
+  source_families:
+  - UN OHCHR
+  - CERD
+  - OAS/IACHR
+  - UNPFII
+- id: agent-cumulative-impacts-and-ecology-modeler
+  status: ACTIVE_SCAFFOLD
+  scope: Integrate mining, shipping, seismic, DEW Line, climate, and caribou/narwhal cumulative impacts under Yahey
+    (2021 BCSC 1287) and Inuit Qaujimajatuqangit.
+  source_families:
+  - NIRB
+  - NPC
+  - NWMB
+  - ECCC
+  - ITK
+- id: agent-damages-and-reparations-economist
+  status: ACTIVE_SCAFFOLD
+  scope: Design unquantified damages methodologies (equitable compensation, unjust enrichment, reclamation trusts,
+    intergenerational loss) — zero fabricated totals.
+  source_families:
+  - Public Accounts
+  - ESTMA
+  - HBCA
+  - StatsCan
+- id: agent-oral-history-and-iq-custodian
+  status: ACTIVE_SCAFFOLD
+  scope: Maintain Delgamuukw-compliant Elder interview, Inuktitut/Michif translation, free-prior-informed research
+    consent, and cultural-sensitivity protocols.
+  source_families:
+  - QTC
+  - NCTR
+  - ITK Research Strategy
+- id: agent-omega-archival-harvester
+  status: ACTIVE_SCAFFOLD
+  scope: Execute lawful, rate-limited Phase F public-source captures with FIPS 180-4 SHA-256 sidecars and honest
+    failure logs (zero anti-bot bypasses).
+  source_families:
+  - Immutable_Ledger
+  - EVIDENCE_INTAKE_LOG
+- id: agent-citation-gate
+  status: ACTIVE_SCAFFOLD
+  scope: Verify every statutory section, SCC neutral citation, docket ID, and quote against local hashed PDFs before
+    allowing status upgrade beyond PENDING_PRIMARY_SOURCE.
+  source_families:
+  - Immutable_Ledger
+  - LEGAL_ACCURACY_REVIEW_CHECKLIST
+- id: agent-red-team-crown-defense-adversary
+  status: ACTIVE_SCAFFOLD
+  scope: Stress-test every pleading against Mikisew Cree (2018) law-making bar, NLCA Art. 2.7.1 releases, IRSSA/McLean/NTI
+    settlement releases, limitations, CCAA stay, and defamation.
+  source_families:
+  - 05_Strategic_Doctrines_and_Red_Team
+- id: agent-graph-topology-and-matrix-engineer
+  status: ACTIVE_SCAFFOLD
+  scope: Maintain bidirectional linked_vectors parity, regenerate timeline & actor matrix after every corpus edit,
+    and enforce 10-point Vector/Node audit gates.
+  source_families:
+  - build_nunavut_framework.py
+  - audit_completeness.py
+- id: agent-esg-investor-and-oecd-ncp-tracker
+  status: ACTIVE_SCAFFOLD
+  scope: Monitor lawful public-disclosure, OECD NCP, institutional-investor, and export-credit accountability channels
+    for Arctic extractive operators and lenders.
+  source_families:
+  - EDC
+  - ESTMA
+  - OECD NCP

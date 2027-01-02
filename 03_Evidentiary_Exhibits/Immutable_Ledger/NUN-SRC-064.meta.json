@@ -1,6 +1,6 @@
 {
   "source_id": "NUN-SRC-064",
-  "portal_name": "Senate Debates No. 116 (Dec. 16, 2026) \u2014 Bill C-39 Final 3rd Reading (58-21-4 Abstentions, Sen. Karetak-Lindell NAY)",
+  "portal_name": "Senate Debates No. 116 (Dec. 16, 2026) — Bill C-39 Final 3rd Reading (58-21-4 Abstentions, Sen. Karetak-Lindell NAY)",
   "requested_url": "https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e",
   "final_url": "https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e",
   "http_status": 200,
@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F3 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-064.html",
-  "linked_vectors": "INU-VEC-0007;0008;0243"
+  "linked_vectors": "INU-VEC-0007;0008;0243",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "52a5ac2fa6ac69e0d19a5292414f7a2254154718b3c9e610dcaea4a5229a6922",
+  "cas_rel": "objects/52/a5/52a5ac2fa6ac69e0d19a5292414f7a2254154718b3c9e610dcaea4a5229a6922.html",
+  "cas_bytes": 209861,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

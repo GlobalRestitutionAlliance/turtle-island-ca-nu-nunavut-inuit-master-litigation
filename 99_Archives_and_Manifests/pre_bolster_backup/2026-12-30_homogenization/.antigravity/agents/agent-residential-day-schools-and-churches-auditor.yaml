@@ -1,0 +1,15 @@
+id: agent-residential-day-schools-and-churches-auditor
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Audit Turquetil Hall, Stringer Hall, Grollier Hall, Churchill Vocational, 40+ federal day schools, Oblates/Grey
+  Nuns/Anglican/Moravian archives, and IRSSA/McLean release scopes.
+source_families:
+- NCTR
+- Oblate Archives
+- Anglican Synod
+- Moravian Archives
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

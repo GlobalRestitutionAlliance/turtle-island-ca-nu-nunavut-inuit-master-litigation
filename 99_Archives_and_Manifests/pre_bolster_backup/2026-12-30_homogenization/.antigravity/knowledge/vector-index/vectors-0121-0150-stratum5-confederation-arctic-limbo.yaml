@@ -1,0 +1,4083 @@
+vector_index:
+  campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+  stratum: S5_STATE_CONSOLIDATION
+  shard_file: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+  total_vectors: 65
+  last_updated: '2026-12-30T00:50:00-05:00'
+  status_doctrine: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+  vectors:
+  - vector_id: INU-VEC-0121
+    vector_name: British North America Act, 1867 (Constitution Act, 1867) — ss. 91(24) & 146
+    historical_date: '1867-03-29'
+    year_start: 1867
+    year_end: 1867
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Imperial Constitutional Statute
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Imperial statute creating the Dominion of Canada WITHOUT a single Indigenous, Inuit, or Métis signatory.
+      Section 91(24) assigned exclusive federal jurisdiction over 'Indians, and Lands reserved for the Indians'
+      — triggering a 149-year battle over whether Inuit (resolved 1939!) and Métis (resolved 2016!) were included
+      — while s. 146 pre-authorized annexation of Rupert's Land and the North-Western Territory.
+    actors_and_roles:
+    - name: Parliament of the United Kingdom
+      category: GOVERNMENT_IMPERIAL
+      role: Enacted BNA Act without Indigenous consent
+      interest: Federate British North American colonies & prepare westward expansion
+    - name: Fathers of Confederation (John A. Macdonald et al.)
+      category: PERSON_POLITICAL
+      role: Architects of Canadian federal expansion
+      interest: Annex Rupert's Land & assimilate Indigenous peoples
+    - name: First Nations, Inuit & Métis Nations
+      category: INDIGENOUS_COMMUNITY
+      role: Excluded entirely from Confederation talks
+      interest: Pre-existing sovereignty disregarded
+    follow_the_money: Created sovereign borrowing platform enabling transcontinental railway bonds backed by anticipated
+      Indigenous lands in Rupert's Land.
+    motive_and_quid_pro_quo: Foundational statutory blueprint converting Indigenous nations into objects of federal
+      jurisdiction rather than sovereign treaty partners.
+    beneficiaries_and_losers:
+      winners:
+      - Dominion of Canada & British bondholders/railway promoters
+      losers:
+      - All Indigenous peoples across northern North America
+      successor_beneficiaries:
+      - Constitution Act, 1867 (still core of Canadian federalism; amended 1982 & 1998 Bill C-39)
+    timeline_links:
+      antecedents:
+      - 1763 Royal Proclamation
+      - 1670 HBC Charter
+      aftermath:
+      - 1868 Rupert's Land Act
+      - 1870 Transfer
+      - 1939 Re Eskimos
+      - 2016 Daniels
+      modern_successors:
+      - 'Double Bill C-39 link: 1998 Bill C-39 amended s. 1867 for Nunavut Senate seat!'
+    linked_vectors:
+    - INU-VEC-0031
+    - INU-VEC-0060
+    - INU-VEC-0108
+    - INU-VEC-0122
+    - INU-VEC-0123
+    - INU-VEC-0125
+    - INU-VEC-0132
+    - INU-VEC-0196
+    primary_source: Constitution Act, 1867, 30 & 31 Vict., c. 3 (U.K.)
+    corroborating_sources: Justice Laws Canada; LAC Confederation archives
+    source_families:
+    - constitution
+    - statute
+    citation: Constitution Act, 1867, 30 & 31 Vict., c. 3 (U.K.), ss. 91(24), 146.
+    evidence_hook: Targeted at NUN-SRC-018.
+    source_artifact_id: NUN-SRC-018
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0122
+    vector_name: Rupert's Land Act, 1868 (U.K.) & 1869-1870 Deed of Surrender (£300,000 + 1/20th Fertile Belt)
+    historical_date: 1868-07-31 to 1869-11-19
+    year_start: 1868
+    year_end: 1870
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Imperial Land Transfer — Unconsented Sale
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: The largest real-estate transfer in North American history — executed strictly between London,
+      Ottawa, and the Hudson's Bay Company WITHOUT consulting a single Inuit, Cree, Anishinaabe, Dene, or Métis
+      nation! Under the Deed of Surrender (Nov. 19, 1869), HBC relinquished its 1670 monopoly claims to ~3.9 million
+      km² in exchange for £300,000 sterling (~C$1.5M), 1/20th of all land in the 'Fertile Belt' (~7 million acres!),
+      and ~45,000+ acres around its trading posts (verify exact post acreage!).
+    actors_and_roles:
+    - name: Hudson's Bay Company (International Financial Society / City of London syndicate)
+      category: CORPORATION_HISTORIC
+      role: Vendor selling paper monopoly it lacked Indigenous consent to hold
+      interest: Monetize 1670 Charter for £300K + 7M acres + posts
+    - name: Government of Canada (George-Étienne Cartier, William McDougall, Sir John A. Macdonald)
+      category: GOVERNMENT_CANADA
+      role: Purchaser paying £300K via London-guaranteed loan
+      interest: Open Prairie/Arctic lands for settlement & railway
+    - name: British Crown / Colonial Office (Lord Granville)
+      category: GOVERNMENT_IMPERIAL
+      role: Broker of Deed of Surrender under 1868 Act
+      interest: Shift imperial defense/admin cost to Canada
+    - name: Red River Métis, First Nations & Inuit of Rupert's Land
+      category: INDIGENOUS_COMMUNITY
+      role: Wholly unconsulted occupants of transferred lands
+      interest: Zero payment; resistance triggered immediately (1869)
+    follow_the_money: '**£300,000 sterling** (~C$1.5M in 1870) paid to HBC shareholders (newly recapitalized in
+      1863 by the International Financial Society!) + **1/20th of the Fertile Belt** (~7 million acres monetized
+      over subsequent decades for tens of millions!) — exact cumulative HBC post-1870 land-sale proceeds PENDING_PRIMARY_SOURCE
+      HBCA ledger audit!'
+    motive_and_quid_pro_quo: 'Unabashed corporate-imperial transaction: European investors flipped a 1670 parchment
+      claim back to the Crown and Canada for cash and prime agricultural land while ignoring Indigenous sovereignty
+      — directly sparking the 1869-1870 Red River Resistance!'
+    beneficiaries_and_losers:
+      winners:
+      - HBC shareholders / International Financial Society, Dominion of Canada, railway speculators
+      losers:
+      - Métis Nation, First Nations & Inuit across one-third of modern Canada
+      successor_beneficiaries:
+      - Direct lineage to 2025 HBC CCAA liquidation & $18M Charter auction!
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter
+      - 1863 International Financial Society buyout of HBC
+      aftermath:
+      - 1869-1870 Red River Resistance
+      - 1870 Manitoba Act
+      - 1871-1921 Numbered Treaties
+      modern_successors:
+      - Core unjust-enrichment & nemo dat quod non habet claim vector!
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0121
+    - INU-VEC-0123
+    - INU-VEC-0154
+    - INU-VEC-0155
+    - INU-VEC-0158
+    - INU-VEC-0190
+    - INU-VEC-0221
+    - INU-VEC-0241
+    primary_source: Rupert's Land Act, 1868 (31 & 32 Vict., c. 105); Deed of Surrender (1869)
+    corroborating_sources: The Canadian Encyclopedia; Manitoba Museum; Justice Laws Canada
+    source_families:
+    - statute
+    - corporate_record
+    - government_archive
+    citation: Rupert's Land Act, 1868 (U.K.), 31 & 32 Vict., c. 105; Deed of Surrender (Nov. 19, 1869), Schedule
+      to Rupert's Land and North-Western Territory Order (June 23, 1870).
+    evidence_hook: Verify exact post-reserved acreage (~45,000-50,000 acres) and 1863 IFS buyout price during Phase
+      G.
+    source_artifact_id: NUN-SRC-019
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0123
+    vector_name: Rupert's Land and North-Western Territory Order (effective July 15, 1870)
+    historical_date: 1870-06-23 / 1870-07-15
+    year_start: 1870
+    year_end: 1870
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Imperial Order in Council — Annexation
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: 'Imperial Order in Council of June 23, 1870 (effective July 15, 1870) formally annexing BOTH Rupert''s
+      Land and the vast North-Western Territory into Canada — explicitly embedding **Term 14**, obligating Canada
+      to settle ''claims of the Indian tribes to compensation for lands required for purposes of settlement'' in
+      conformity with equitable principles! (Note: legal scope of Term 14 for Inuit & Métis remains a crucial constitutional
+      argument.)'
+    actors_and_roles:
+    - name: Queen Victoria / Imperial Privy Council
+      category: GOVERNMENT_IMPERIAL
+      role: Issued annexation Order in Council
+      interest: Transfer Rupert's Land & NW Territory to Canada
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: Assumed legal obligation under Term 14
+      interest: Settle Indian claims only as settlement required
+    follow_the_money: Conditioned transfer of ~6M+ km² (total NW + Rupert's Land) on £300K HBC payout + Term 14
+      Indigenous settlement promise — fulfilled selectively via Numbered Treaties, delayed/violated for Métis &
+      ignored for Arctic Inuit until 1993!
+    motive_and_quid_pro_quo: Establishes an EXPLICIT Imperial constitutional promise (Term 14) binding Canada upon
+      entry — compare 1870 Inuit exclusion vs. 1993 NLCA (123 years later!).
+    beneficiaries_and_losers:
+      winners:
+      - Dominion of Canada territorial expansion
+      losers:
+      - Unsettled Inuit & Métis claims ignored for up to 123 years
+      successor_beneficiaries:
+      - Constitutional schedule to Constitution Act, 1982
+    timeline_links:
+      antecedents:
+      - 1869-1870 Deed of Surrender
+      aftermath:
+      - 1870-1921 Numbered Treaties & Métis scrip
+      - 1993 NLCA
+      modern_successors:
+      - Term 14 constitutional-obligation hook in Statement of Claim
+    linked_vectors:
+    - INU-VEC-0033
+    - INU-VEC-0063
+    - INU-VEC-0121
+    - INU-VEC-0122
+    - INU-VEC-0124
+    - INU-VEC-0156
+    primary_source: Rupert's Land and North-Western Territory Order (June 23, 1870) — Justice Laws Canada
+    corroborating_sources: Supreme Court jurisprudence citing Term 14 (PENDING_CAPTURE)
+    source_families:
+    - constitution
+    - imperial_record
+    citation: Order of Her Majesty in Council admitting Rupert's Land and the North-Western Territory into the Union
+      (June 23, 1870, eff. July 15, 1870), Term 14.
+    evidence_hook: Targeted at NUN-SRC-019.
+    source_artifact_id: NUN-SRC-019
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0124
+    vector_name: Adjacent Territories Order (July 31 / Sept. 1, 1880) — Transfer of British Arctic Archipelago
+    historical_date: 1880-07-31 / 1880-09-01
+    year_start: 1880
+    year_end: 1880
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Imperial Order in Council — Arctic Annexation
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: By a single brief Imperial Order in Council dated July 31, 1880 (effective September 1, 1880),
+      Great Britain transferred ALL remaining British territories and adjacent islands in North America (the vast
+      Arctic Archipelago — modern Nunavut High Arctic!) to the Dominion of Canada. ZERO Inuit consent, ZERO treaties,
+      ZERO notification to inhabitants, and NO Term 14 compensation clause — classic fiat assertion of paper sovereignty
+      over inhabited Inuit homelands!
+    actors_and_roles:
+    - name: Government of the United Kingdom / Imperial Privy Council
+      category: GOVERNMENT_IMPERIAL
+      role: Purported to transfer Arctic Archipelago by unilateral Order
+      interest: Preempt US/European Arctic claims without military cost
+    - name: Dominion of Canada
+      category: GOVERNMENT_CANADA
+      role: Accepted paper title; left region largely unadministered for decades
+      interest: Reserve future strategic/resource domain
+    - name: Inuit of the Arctic Archipelago
+      category: INDIGENOUS_COMMUNITY
+      role: Sovereign continuous occupants — zero notice or consent
+      interest: Unconsulted annexation
+    follow_the_money: Zero-cost transfer to Canada — contrast £300,000 paid to HBC in 1870 vs. £0 paid to Inuit
+      in 1880!
+    motive_and_quid_pro_quo: Triggered by fears of American exploration/claims (e.g., Charles Francis Hall / private
+      mining license request by Lt. William Mintzer on Baffin Island 1874 — verify exact Mintzer petition date!).
+    beneficiaries_and_losers:
+      winners:
+      - Dominion of Canada paper claim over Arctic Archipelago & Northwest Passage
+      losers:
+      - Inuit sovereignty erased on imperial maps without notice
+      successor_beneficiaries:
+      - Modern Canadian Arctic sovereignty claim; precursor to 1953 relocations & Bill C-39 zones
+    timeline_links:
+      antecedents:
+      - 1576-1578 Frobisher
+      - 1616 Baffin/Bylot
+      - 1870 Rupert's Land Order
+      aftermath:
+      - 1895 Districts of Franklin/Ungava
+      - 1903-1911 Bernier patrols
+      - 1953 High Arctic Relocations
+      modern_successors:
+      - Foundational sovereignty-defect node in Consolidated Statement of Claim!
+    linked_vectors:
+    - INU-VEC-0001
+    - INU-VEC-0004
+    - INU-VEC-0040
+    - INU-VEC-0123
+    - INU-VEC-0126
+    - INU-VEC-0127
+    - INU-VEC-0128
+    - INU-VEC-0129
+    - INU-VEC-0189
+    - INU-VEC-0191
+    - INU-VEC-0234
+    - INU-VEC-0235
+    - INU-VEC-0239
+    - INU-VEC-0240
+    - INU-VEC-2604
+    - INU-VEC-2605
+    - INU-VEC-2606
+    - INU-VEC-2607
+    - INU-VEC-2608
+    - INU-VEC-2609
+    - INU-VEC-2610
+    - INU-VEC-2611
+    - INU-VEC-2612
+    - INU-VEC-2613
+    - INU-VEC-2614
+    - INU-VEC-2615
+    - INU-VEC-2616
+    - INU-VEC-2617
+    - INU-VEC-2618
+    - INU-VEC-2619
+    - INU-VEC-2620
+    - INU-VEC-2621
+    - INU-VEC-2622
+    - INU-VEC-2623
+    - INU-VEC-2624
+    - INU-VEC-2625
+    - INU-VEC-2626
+    - INU-VEC-2627
+    - INU-VEC-2628
+    primary_source: Adjacent Territories Order (July 31, 1880) — UK National Archives / CAID
+    corroborating_sources: 'The Canadian Encyclopedia; Constitution Act, 1982 Schedule item 9 (verify item #)'
+    source_families:
+    - constitution
+    - imperial_record
+    - government_archive
+    citation: Order in Council respecting British Territories and Possessions in North America (Adjacent Territories
+      Order), July 31, 1880, eff. Sept. 1, 1880.
+    evidence_hook: Verify Constitution Act, 1982 Schedule item number & Mintzer petition date during Phase G.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0125
+    vector_name: 1876 Indian Act (Consolidation of 1857 Gradual Civilization & 1869 Enfranchisement Acts)
+    historical_date: '1876-04-12'
+    year_start: 1857
+    year_end: 1876
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Colonial Assimilation Statute
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Consolidating earlier Province of Canada assimilation statutes (1857 Gradual Civilization Act,
+      1869 Gradual Enfranchisement Act), the Indian Act of 1876 established comprehensive racialized wardship over
+      First Nations — imposing band councils, blood-quantum/patrilineal status rules (stripping women's status),
+      property controls, cultural bans (potlatch/Sun Dance added 1884/1895), and permit/pass controls — while defining
+      Métis and Inuit in shifting exclusionary ways to ration Crown liability.
+    actors_and_roles:
+    - name: Parliament of Canada
+      category: GOVERNMENT_CANADA
+      role: Enacted racialized wardship & assimilation code
+      interest: Extinguish Indigenous legal identities via 'enfranchisement'
+    - name: Duncan Campbell Scott (later Deputy Superintendent, 1913-1932)
+      category: PERSON_POLITICAL
+      role: Notorious architect of forced residential-school assimilation
+      interest: '''Get rid of the Indian problem'' policy'
+    - name: First Nations, Inuit & Métis Peoples
+      category: INDIGENOUS_COMMUNITY
+      role: Subjected to inclusion/exclusion control regime
+      interest: Resistance, survival, legal repeal/reform
+    follow_the_money: Federal Indian Trust Fund mismanagement (historical railway/land-surrender diversion allegations
+      — exact audit scope outside Nunavut-only, linked via sister repos).
+    motive_and_quid_pro_quo: Statutory instrument explicitly designed to shrink Crown's Treaty/s. 91(24) obligations
+      over time via assimilation & exclusion.
+    beneficiaries_and_losers:
+      winners:
+      - Settler land clearance & federal administrative control
+      losers:
+      - Intergenerational status loss, cultural bans, gender discrimination
+      successor_beneficiaries:
+      - R.S.C. 1985, c. I-5 (still in force today — NUN-SRC-016!)
+    timeline_links:
+      antecedents:
+      - 1857 Gradual Civilization Act
+      - 1867 BNA Act s. 91(24)
+      aftermath:
+      - 1884/1885 Pass System & Potlatch Ban
+      - 1924 Eskimo Amendment
+      - 1985 Bill C-31
+      modern_successors:
+      - Context statute explaining 1924 Inuit amendment & Métis exclusion
+    linked_vectors:
+    - INU-VEC-0121
+    - INU-VEC-0131
+    - INU-VEC-0132
+    - INU-VEC-0135
+    - INU-VEC-0136
+    - INU-VEC-0159
+    primary_source: Indian Act, S.C. 1876, c. 18; R.S.C. 1985, c. I-5
+    corroborating_sources: Justice Laws Canada; TRC Vol. 1
+    source_families:
+    - statute
+    - commission_report
+    citation: An Act to amend and consolidate the laws respecting Indians, S.C. 1876, c. 18; current R.S.C. 1985,
+      c. I-5.
+    evidence_hook: Targeted at NUN-SRC-016.
+    source_artifact_id: NUN-SRC-016
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0126
+    vector_name: 1895 Districts Order (Franklin, Keewatin, Ungava, Mackenzie) & 1912 Quebec Boundaries Extension
+      Act
+    historical_date: 1895-10-02 to 1912
+    year_start: 1895
+    year_end: 1912
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Unilateral Cartographic Partitioning
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Ottawa unilaterally carved Inuit Nunangat into administrative districts (Franklin, Keewatin, Mackenzie,
+      Ungava, 1895 Order in Council) and in 1912 enacted the Quebec Boundaries Extension Act transferring Ungava
+      (Nunavik Inuit homeland) to Quebec — explicitly conditioned on Quebec obtaining surrenders of Indian/Indigenous
+      title 'to the same extent' as Canada, a condition LEFT UNFULFILLED for 63 years until the 1975 James Bay hydroelectric
+      crisis!
+    actors_and_roles:
+    - name: Government of Canada (Parliament)
+      category: GOVERNMENT_CANADA
+      role: Transferred Ungava to Quebec with statutory title condition
+      interest: Satisfy provincial expansion demands
+    - name: Province of Quebec
+      category: GOVERNMENT_PROVINCIAL
+      role: Received Ungava territory; ignored title-surrender duty until 1970s
+      interest: Access northern hydro/mineral resources
+    - name: Inuit of Nunavik (Ungava)
+      category: INDIGENOUS_COMMUNITY
+      role: Transferred between governments without consent or notice
+      interest: 63-year breach of statutory condition
+    follow_the_money: Value of uncompensated Nunavik hydro/mineral endowment vastly dwarfed 1975 JBNQA settlement
+      cash.
+    motive_and_quid_pro_quo: Directly precipitated both the 1939 Re Eskimos relief-cost dispute AND the 1975 JBNQA
+      crisis.
+    beneficiaries_and_losers:
+      winners:
+      - Quebec territorial expansion & Hydro-Québec
+      losers:
+      - Nunavik Inuit denied consent & caught in federal-provincial cost-shifting
+      successor_beneficiaries:
+      - 1939 Re Eskimos; 1975 JBNQA
+    timeline_links:
+      antecedents:
+      - 1870 Rupert's Land Order
+      - 1880 Adjacent Territories Order
+      aftermath:
+      - 1927-1939 Re Eskimos
+      - 1975 JBNQA
+      modern_successors:
+      - Textbook statutory-breach precedent linking 1912 -> 1975
+    linked_vectors:
+    - INU-VEC-0041
+    - INU-VEC-0124
+    - INU-VEC-0132
+    - INU-VEC-0197
+    primary_source: Quebec Boundaries Extension Act, 1912, S.C. 1912, c. 45 (verify exact chapter!)
+    corroborating_sources: Makivvik historical records; LAC
+    source_families:
+    - statute
+    - government_archive
+    citation: Quebec Boundaries Extension Act, 1912 (exact S.C. chapter verify during Phase G; 1895 OIC PENDING_CAPTURE).
+    evidence_hook: Flag exact 1912 chapter number for Phase G verification.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0127
+    vector_name: CGS Neptune (1903-1904, A.P. Low) & CGS Arctic (1904-1911, Capt. Joseph-Elzéar Bernier) Sovereignty
+      Patrols
+    historical_date: 1903-1911
+    year_start: 1903
+    year_end: 1911
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Arctic Sovereignty Expeditions
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Alarmed by foreign Arctic expeditions (Norway's Otto Sverdrup 1898-1902, US Robert Peary), Ottawa
+      dispatched A.P. Low aboard CGS Neptune (1903-1904) and Capt. Joseph-Elzéar Bernier aboard CGS Arctic (1904-1911)
+      to plant Canadian flags, deposit sovereignty plaques (Melville Island, 1909 — claiming entire 'sector' to
+      North Pole!), issue whaling licenses, and establish NWMP/customs outposts — explicitly treating Inuit as non-sovereign
+      subjects while depending on Inuit guides and survival skills!
+    actors_and_roles:
+    - name: Capt. Joseph-Elzéar Bernier (CGS Arctic) & A.P. Low (CGS Neptune)
+      category: PERSON_MILITARY
+      role: Federal expedition commanders asserting 'sector theory'
+      interest: Plant flags, collect whaling fees, preempt foreign claims
+    - name: Government of Canada (Dept. of Marine & Fisheries / NWMP)
+      category: GOVERNMENT_CANADA
+      role: Sponsoring patrols and licensing posts
+      interest: Convert 1880 paper claim into 'effective occupation'
+    - name: Inuit Hunters & Guides (uncredited sovereignty enablers)
+      category: INDIGENOUS_COMMUNITY
+      role: Guided patrols & ensured winter survival
+      interest: Zero sovereignty recognition
+    follow_the_money: Patrols collected customs/whaling license fees from Scottish/American whalers operating in
+      Inuit waters — zero share paid to Inuit.
+    motive_and_quid_pro_quo: Classic 'effective occupation' theater directly prefiguring the 1953-1955 High Arctic
+      human-relocation sovereignty scheme!
+    beneficiaries_and_losers:
+      winners:
+      - Canada's international Arctic Archipelago claim
+      losers:
+      - Inuit sovereignty eclipsed despite constituting 100% of permanent population
+      successor_beneficiaries:
+      - 1920s RCMP Arctic posts -> 1953 High Arctic Relocations
+    timeline_links:
+      antecedents:
+      - 1880 Adjacent Territories Order
+      - 1898-1902 Sverdrup Expedition
+      aftermath:
+      - 1922-1926 RCMP Eastern Arctic Posts
+      - 1930 Norway-Canada Exchange of Notes
+      modern_successors:
+      - Demonstrates unbroken 1880->1909->1953->2026 sovereignty-over-Inuit continuum
+    linked_vectors:
+    - INU-VEC-0001
+    - INU-VEC-0091
+    - INU-VEC-0094
+    - INU-VEC-0098
+    - INU-VEC-0124
+    - INU-VEC-0128
+    - INU-VEC-0129
+    - INU-VEC-0161
+    - INU-VEC-0239
+    primary_source: The Canadian Encyclopedia; Érudit; LAC expedition logs (PENDING_CAPTURE)
+    corroborating_sources: CGS Neptune (1906 report) & CGS Arctic (1909/1910 reports)
+    source_families:
+    - government_archive
+    - academic_policy
+    citation: A.P. Low, Report on the Dominion Government Expedition to Hudson Bay and the Arctic Islands (1906);
+      J.-E. Bernier, Report on the Dominion of Canada Government Expedition (1909/1910) (PENDING_CAPTURE).
+    evidence_hook: Official Dominion expedition reports (1906/1909/1910); public historical record (Canada Evidence
+      Act s. 24 / ancient docs).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0128
+    vector_name: Otto Sverdrup Norwegian Claim (1898-1902) & 1930 Norway-Canada $67,000 Settlement
+    historical_date: 1898-1930
+    year_start: 1898
+    year_end: 1930
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Foreign Claim Buyout
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: International_HR
+    description: Norwegian explorer Otto Sverdrup mapped and claimed Ellesmere/Axel Heiberg/Amund Ringnes/Ellef
+      Ringnes Islands ('Sverdrup Islands') for Norway (1898-1902). In 1930, Canada paid Sverdrup $67,000 CAD via
+      Exchange of Notes to extinguish Norway's claim and buy his maps/logs — starkly illustrating Canada paid a
+      Norwegian explorer $67,000 while paying Inuit $0 for the very same islands!
+    actors_and_roles:
+    - name: Otto Sverdrup & Kingdom of Norway
+      category: GOVERNMENT_FOREIGN
+      role: Asserted rival European discovery claim
+      interest: Secure cash/archival compensation
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: Paid $67,000 to settle rival European claim
+      interest: Eliminate legal cloud over High Arctic Archipelago
+    - name: Inuit of High Arctic / Ellesmere
+      category: INDIGENOUS_COMMUNITY
+      role: Ancestral occupants paid zero
+      interest: Excluded from diplomatic exchange
+    follow_the_money: '**$67,000 CAD** paid to foreign explorer (1930) vs. **$0** paid to Inuit inhabitants — sharp
+      equitable comparator!'
+    motive_and_quid_pro_quo: 'Reveals racialized asymmetry of international ''discovery'' law: European map-makers
+      bought out, Indigenous occupants ignored.'
+    beneficiaries_and_losers:
+      winners:
+      - Canadian diplomatic title certainty
+      losers:
+      - Inuit sovereignty wholly discounted
+      successor_beneficiaries:
+      - Contemporary High Arctic sovereignty posture
+    timeline_links:
+      antecedents:
+      - 1880 Adjacent Territories Order
+      aftermath:
+      - 1953 High Arctic Relocation (Resolute/Grise Fiord on those exact islands!)
+      modern_successors:
+      - Devastating juxtaposition in Doctrine-of-Discovery brief
+    linked_vectors:
+    - INU-VEC-0001
+    - INU-VEC-0124
+    - INU-VEC-0127
+    primary_source: Canada-Norway Exchange of Notes (Aug. 8, 1930) (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia (Sverdrup Islands); LAC
+    source_families:
+    - treaty_record
+    - government_archive
+    citation: Exchange of Notes between Canada and Norway regarding the Sverdrup Islands (1930) (exact CTS citation
+      PENDING_PRIMARY_SOURCE).
+    evidence_hook: Verify exact $67,000 CAD payment date/treaty series in Phase G.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0129
+    vector_name: 1920s RCMP Arctic Posts & Imposition of Crown Criminal Law (R. v. Sinnisiak & Uluksuk, 1917; Kikkik,
+      1958)
+    historical_date: 1917-1958
+    year_start: 1917
+    year_end: 1958
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Colonial Criminal Jurisdiction
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: To cement effective occupation, Ottawa deployed RCMP posts across the High Arctic (Pond Inlet 1921/22,
+      Craig Harbour 1922, Pangnirtung 1923, Dundas Harbour 1924, Bache Peninsula 1926) and staged show trials imposing
+      British-Canadian criminal law onto Inuit customary-law societies — notably *R. v. Sinnisiak & Uluksuk* (1917,
+      Edmonton — death sentences commuted!) over two killed Oblate priests, and the 1958 Rankin Inlet *Kikkik* starvation
+      trial.
+    actors_and_roles:
+    - name: Royal Canadian Mounted Police (RCMP)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Enforced Crown sovereignty, customs & criminal arrest
+      interest: Project Canadian jurisdiction over unconsented Inuit
+    - name: Canadian Criminal Courts (Edmonton 1917; NWT 1958)
+      category: COURT_PROVINCIAL
+      role: Tried Inuit lacking English/Crown-law notice
+      interest: Assert universal Crown criminal jurisdiction
+    - name: Sinnisiak, Uluksuk & Kikkik (Inuit Defendants)
+      category: INDIGENOUS_COMMUNITY
+      role: First/emblematic Inuit subjected to alien penal law
+      interest: Survival under customary Inuit law (maligait/piqujait)
+    follow_the_money: Federal policing budgets displaced Inuit customary governance while relying on unpaid/low-paid
+      Inuit 'Special Constables' for survival.
+    motive_and_quid_pro_quo: Criminal trials served explicit performative sovereignty function — demonstrating to
+      foreign powers (US, Norway, Denmark) that Canadian law ruled the Arctic.
+    beneficiaries_and_losers:
+      winners:
+      - Canadian sovereignty assertion & missionary protection
+      losers:
+      - Inuit legal systems supplanted; traumatic southern imprisonment/trials
+      successor_beneficiaries:
+      - Modern calls for Inuit customary-law revitalization in Nunavut justice
+    timeline_links:
+      antecedents:
+      - 1880 Adjacent Territories Order
+      - 1903-1911 Bernier patrols
+      aftermath:
+      - 1950s-1970s RCMP Qimmiit shootings & relocations
+      modern_successors:
+      - Legal-pluralism evidence contradicting 'peaceful consent' narrative
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0124
+    - INU-VEC-0127
+    - INU-VEC-0234
+    - INU-VEC-0235
+    primary_source: LAC / RCMP archival files; historical court transcripts (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Nunatsiaq News; Kikkik scholarship
+    source_families:
+    - judicial_docket
+    - government_archive
+    - academic_policy
+    citation: R. v. Sinnisiak & Uluksuk (1917, Alta. S.C., Edmonton) & R. v. Kikkik (1958, NWT Terr. Ct.) — exact
+      reported citations PENDING_PRIMARY_SOURCE.
+    evidence_hook: Never invent case-reporter citations; mark pending until court records pulled.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0130
+    vector_name: 1920s-1940s HBC Eastern Arctic Monopoly, Fur Price Collapse & Reindeer Project (1929-1935)
+    historical_date: 1920-1940
+    year_start: 1920
+    year_end: 1940
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Economic Dependency & Debt-Credit Control
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Following the 1900s collapse of commercial whaling, Inuit livelihoods pivoted heavily to Arctic
+      white-fox trapping sold into a virtual Hudson's Bay Company (HBC) trading-post monopoly across the Eastern
+      Arctic (with brief Revillon Frères rivalry, bought out by HBC in 1926/1936!). Great Depression fur crashes
+      plunged families into HBC credit-debt and starvation — triggering both the federal relief dispute in *Re Eskimos*
+      (1939) and the costly 1929-1935 Mackenzie Reindeer Project.
+    actors_and_roles:
+    - name: Hudson's Bay Company (HBC)
+      category: CORPORATION_HISTORIC
+      role: Dominant Arctic store/fur buyer & credit monopolist
+      interest: Extract white-fox fur spreads & lock debt-credit dependency
+    - name: Revillon Frères (French rival absorbed by HBC)
+      category: CORPORATION_HISTORIC
+      role: Temporary competition (1903-1936)
+      interest: Share fur-trade profits
+    - name: Inuit Trappers & Families
+      category: INDIGENOUS_COMMUNITY
+      role: Exposed to global commodity shocks without bargaining power
+      interest: Survival during 1930s famine/fur crash
+    follow_the_money: HBC shifted debt/relief burden onto Canadian taxpayers once fur collapsed in the 1930s — forcing
+      federal-Quebec litigation over who paid Inuit famine relief!
+    motive_and_quid_pro_quo: 'Economic tether: post managers doubled as unofficial relief/police/census intermediaries
+      linking commercial trade directly to colonial state control.'
+    beneficiaries_and_losers:
+      winners:
+      - HBC fur-trade monopoly profits (pre-1929) & taxpayer bailout of relief costs (1930s)
+      losers:
+      - Inuit trappers trapped in monopsony debt cycles & 1930s starvation
+      successor_beneficiaries:
+      - 1939 Re Eskimos SCC ruling; 1941 E-number Family Allowance credit routing
+    timeline_links:
+      antecedents:
+      - 1820s-1910s Arctic Whaling
+      aftermath:
+      - 1939 Re Eskimos
+      - 1941 E-Number Disc System
+      - 1950s centralization
+      modern_successors:
+      - 'Follow-the-money nexus: private fur profits -> public relief socialization'
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    - INU-VEC-0096
+    - INU-VEC-0132
+    - INU-VEC-0161
+    - INU-VEC-0162
+    - INU-VEC-0233
+    primary_source: HBCA / Archives of Manitoba; LAC RG85 (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Backhouse / Re Eskimos scholarship
+    source_families:
+    - corporate_record
+    - government_archive
+    - academic_policy
+    citation: HBC Fur Trade Department Northern Posts ledgers (HBCA — PENDING_CAPTURE).
+    evidence_hook: HBCA business & fur-ledger archives (ancient-document / business-record exception); follow-the-money
+      nexus.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0131
+    vector_name: July 19, 1924 — An Act to amend the Indian Act, S.C. 1924, c. 47 ('Eskimo Affairs')
+    historical_date: '1924-07-19'
+    year_start: 1924
+    year_end: 1924
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Federal Statute — Inuit Administrative Control
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: 'On July 19, 1924, Parliament enacted S.C. 1924, c. 47, adding to s. 4 of the 1906 Indian Act:
+      ''The Superintendent General of Indian Affairs shall have charge of Eskimo affairs.'' Ottawa initially proposed
+      broader wardship provisions placing Inuit directly under full Indian Act control; after opposition leader
+      Arthur Meighen pushed back, the scaled-back clause passed — leaving Inuit in statutory ambiguity for 15 years
+      until *Re Eskimos* (1939)!'
+    actors_and_roles:
+    - name: Parliament of Canada (PM Mackenzie King Govt)
+      category: GOVERNMENT_CANADA
+      role: Enacted S.C. 1924, c. 47
+      interest: Centralize Inuit relief/sovereignty under Indian Affairs
+    - name: Duncan Campbell Scott (Indian Affairs)
+      category: PERSON_POLITICAL
+      role: Championed bureaucratic control over Inuit
+      interest: Expand departmental remit & wardship
+    - name: Arthur Meighen (Opposition Leader)
+      category: PERSON_POLITICAL
+      role: Resisted full Indian Act wardship over Inuit
+      interest: Trimmed clause to administrative 'charge'
+    follow_the_money: Minimal direct relief appropriated; bureaucratic tug-of-war persisted between Indian Affairs
+      and Dept. of Interior (NW Territories & Yukon Branch) through 1930s.
+    motive_and_quid_pro_quo: Explicit textual proof of Ottawa asserting unilateral legal authority over Inuit affairs
+      without a single Inuit representative or treaty!
+    beneficiaries_and_losers:
+      winners:
+      - Federal administrative claim without reciprocal statutory protections
+      losers:
+      - Inuit left in 'non-citizen ward / no-treaty' statutory limbo
+      successor_beneficiaries:
+      - Repealed in 1930/1951? — verify 1951 Indian Act s. 4(1) explicit exclusion of Inuit!
+    timeline_links:
+      antecedents:
+      - 1876 Indian Act
+      - 1912 Quebec Boundaries Extension Act
+      aftermath:
+      - 1939 Re Eskimos SCC ruling
+      - 1951 Indian Act s. 4(1) exclusion of Inuit
+      modern_successors:
+      - Statutory archaeology proving continuous federal jurisdiction/neglect
+    linked_vectors:
+    - INU-VEC-0108
+    - INU-VEC-0125
+    - INU-VEC-0132
+    - INU-VEC-0135
+    - INU-VEC-0234
+    primary_source: Statutes of Canada 1924, c. 47 (s. 1, Royal Assent July 19, 1924)
+    corroborating_sources: AboriginalHistory.ca; University of Toronto Press; Érudit
+    source_families:
+    - statute
+    - parliamentary_record
+    - academic_policy
+    citation: An Act to amend the Indian Act, S.C. 1924, c. 47, s. 1 (assented to July 19, 1924).
+    evidence_hook: Exact statute verified via research wave 4; verify 1951 s. 4(1) Inuit exclusion during Phase
+      G.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0132
+    vector_name: Reference Re Eskimos, [1939] S.C.R. 104 — Inuit Are 'Indians' Under s. 91(24)
+    historical_date: '1939-04-05'
+    year_start: 1935
+    year_end: 1939
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Supreme Court Constitutional Reference
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Triggered by a bitter fiscal dispute between Quebec and Ottawa over who had to pay emergency relief
+      to starving Nunavik/Ungava Inuit after HBC's fur-trade crash, the Supreme Court of Canada ruled unanimously
+      on April 5, 1939 that Inuit ('Eskimos') are 'Indians' within s. 91(24) of the Constitution Act, 1867 — making
+      them an EXCLUSIVE federal constitutional responsibility! (Exact structural twin of *Daniels v. Canada*, 2016
+      SCC 12 for Métis!)
+    actors_and_roles:
+    - name: Supreme Court of Canada
+      category: COURT_APEX
+      role: Unanimously held Inuit = 'Indians' under s. 91(24)
+      interest: Resolve Ottawa-Quebec relief-cost dispute
+    - name: Government of Canada
+      category: GOVERNMENT_CANADA
+      role: Sought to offload Inuit relief onto Quebec
+      interest: Evade federal fiscal responsibility
+    - name: Province of Quebec
+      category: GOVERNMENT_PROVINCIAL
+      role: Refused relief burden citing federal constitutional duty
+      interest: Shift cost back to Ottawa
+    - name: Hudson's Bay Company (historical witnesses/records cited)
+      category: CORPORATION_HISTORIC
+      role: Historical terminology/records weighed by Court
+      interest: Determine 1867 meaning of 'Indian'
+    follow_the_money: Dispute was literally sparked by unpaid depression-era famine-relief bills owed to HBC & missions
+      (exact CAD relief dispute total PENDING_PRIMARY_SOURCE court factum!).
+    motive_and_quid_pro_quo: Inuit were NOT even represented as a party before the Court determining their constitutional
+      identity — proving classic colonial objectification of Indigenous peoples!
+    beneficiaries_and_losers:
+      winners:
+      - Confirmed federal constitutional responsibility (and forced post-war programs)
+      losers:
+      - Inuit excluded from their own constitutional hearing; spawned 1941 E-number & 1950s paternalism
+      successor_beneficiaries:
+      - Direct doctrinal twin of Daniels v. Canada (2016 SCC 12) for Métis!
+    timeline_links:
+      antecedents:
+      - 1867 BNA Act s. 91(24)
+      - 1912 Quebec Boundaries Act
+      - 1924 Indian Act amendment
+      aftermath:
+      - 1941 E-number disc system
+      - 1951 Indian Act exclusion
+      - 1950s High Arctic/Qimmiit/TB era
+      modern_successors:
+      - Core constitutional responsibility anchor in Statement of Claim
+    linked_vectors:
+    - INU-VEC-0060
+    - INU-VEC-0094
+    - INU-VEC-0095
+    - INU-VEC-0096
+    - INU-VEC-0107
+    - INU-VEC-0121
+    - INU-VEC-0125
+    - INU-VEC-0126
+    - INU-VEC-0130
+    - INU-VEC-0131
+    primary_source: Supreme Court of Canada — [1939] S.C.R. 104
+    corroborating_sources: UTP Publishing; Oxford Reference; Publications.gc.ca
+    source_families:
+    - judicial_docket
+    - legal_commentary
+    citation: Reference as to whether 'Indians' in s. 91(24) of the B.N.A. Act includes 'Eskimo', [1939] S.C.R.
+      104 (Apr. 5, 1939).
+    evidence_hook: Verified SCC citation; pair with Daniels (2016 SCC 12) in constitutional spine.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0133
+    vector_name: 1930 Natural Resources Transfer Agreements (MB, SK, AB) & Exclusion of Métis Rights
+    historical_date: '1930'
+    year_start: 1930
+    year_end: 1930
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Constitutional Resource Transfer
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Metis_Origin_Scrip
+    description: The Constitution Act, 1930 transferred Crown lands and natural resources to Manitoba, Saskatchewan,
+      and Alberta — safeguarding 'Indian' hunting/fishing for food while EXCLUDING Métis rights, intensifying Prairie
+      Métis criminalization, impoverishment, and Road Allowance displacement during the Great Depression.
+    actors_and_roles:
+    - name: Government of Canada & Provinces of MB, SK, AB
+      category: GOVERNMENT_CANADA
+      role: Reallocated vast prairie resource wealth
+      interest: Transfer Crown royalties to provinces while limiting Treaty rights
+    - name: Prairie Métis Communities
+      category: INDIGENOUS_COMMUNITY
+      role: Excluded from NRTA protections
+      interest: Subsistence harvesting criminalized
+    follow_the_money: Transferred billions in future oil, gas, potash, coal, and forestry royalties solely to provincial
+      crowns — zero royalty share to First Nations or Métis.
+    motive_and_quid_pro_quo: Parallels Nunavut's 2024/2027 Devolution — except Prairie NRTAs excluded Métis altogether!
+    beneficiaries_and_losers:
+      winners:
+      - Provincial treasuries & resource-extraction licensees
+      losers:
+      - Prairie Métis & First Nations facing commercial-harvesting bans
+      successor_beneficiaries:
+      - 2003 Powley & ongoing Métis harvesting litigation
+    timeline_links:
+      antecedents:
+      - 1870 Manitoba Act
+      - 1871-1921 Numbered Treaties
+      aftermath:
+      - 1938 Alberta Métis Betterment Act
+      modern_successors:
+      - Cross-link to turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
+    linked_vectors:
+    - INU-VEC-0014
+    - INU-VEC-0059
+    - INU-VEC-0134
+    - INU-VEC-0156
+    primary_source: Constitution Act, 1930 (20 & 21 Geo. V, c. 26 (U.K.))
+    corroborating_sources: Justice Laws Canada; Métis National Council
+    source_families:
+    - constitution
+    - statute
+    citation: Constitution Act, 1930, 20 & 21 Geo. V, c. 26 (U.K.).
+    evidence_hook: Judicial notice of Imperial constitutional statute (Constitution Act, 1930; Canada Evidence Act
+      s. 18).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0134
+    vector_name: 1938 Alberta Métis Population Betterment Act & Ewing Commission (Peavine / 8 Settlements)
+    historical_date: 1934-1940
+    year_start: 1934
+    year_end: 1940
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Provincial Land-Base Statute (Métis)
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Metis_Origin_Scrip
+    description: Following relentless organizing by the Métis Association of Alberta (Brady, Norris, Dion, Callihoo)
+      and the Ewing Commission (1934-1936), Alberta enacted the Métis Population Betterment Act (1938) setting aside
+      12 colonies (later consolidated to 8 settlements, incl. Peavine, Paddle Prairie, Gift Lake, etc.) — today
+      the ONLY constitutionally protected, land-based Métis settlements in Canada (1990 Alberta Constitution amendment)!
+    actors_and_roles:
+    - name: Métis Association of Alberta (Jim Brady, Malcolm Norris, Joe Dion, Felix Callihoo)
+      category: PERSON_INDIGENOUS
+      role: Grassroots organizers forcing land-base inquiry
+      interest: Secure permanent Métis land base during Depression destitution
+    - name: Province of Alberta & Ewing Commission
+      category: GOVERNMENT_PROVINCIAL
+      role: Allocated 12 colonies (4 later rescinded by province!)
+      interest: Relieve destitute Road Allowance conditions
+    follow_the_money: Alberta later rescinded 4 of the original 12 settlements (Wolf Lake, Touchwood, Marlboro,
+      Cold Lake — verify exact revocation dates!) and fought settlements over subsurface oil/gas revenues for decades
+      (*Peavine*/*Buffalo Lake*/*Alberta* disputes!).
+    motive_and_quid_pro_quo: Demonstrates persistent fragility of Crown-granted statutory land bases without full
+      constitutional/subsurface protection.
+    beneficiaries_and_losers:
+      winners:
+      - Historic land-base victory for 8 Alberta Métis Settlements
+      losers:
+      - Loss of 4 rescinded colonies & protracted subsurface revenue disputes
+      successor_beneficiaries:
+      - Metis Settlements General Council (MSGC) — sole land-based Métis polity in Canada
+    timeline_links:
+      antecedents:
+      - 1873-1920s Scrip dispossession
+      - 1886+ Road Allowance People
+      aftermath:
+      - 1989-1990 Alberta-Metis Settlements Accord
+      modern_successors:
+      - Comparator for Inuit IOL subsurface security vs. Bill C-39 overrides
+    linked_vectors:
+    - INU-VEC-0016
+    - INU-VEC-0133
+    - INU-VEC-0157
+    - INU-VEC-0160
+    primary_source: Metis Population Betterment Act, S.A. 1938 (2nd Sess.), c. 6; MSGC
+    corroborating_sources: The Canadian Encyclopedia; Ewing Commission Report (1936)
+    source_families:
+    - statute
+    - commission_report
+    - indigenous_submission
+    citation: Metis Population Betterment Act, S.A. 1938 (exact chapter verify in Phase G).
+    evidence_hook: Cross-link to sister Métis repo.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0135
+    vector_name: 1951 Indian Act Overhaul (s. 4(1) Inuit Carve-Out) & 1969 White Paper Attempt
+    historical_date: 1951-1969
+    year_start: 1951
+    year_end: 1969
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Statutory Exclusion & Assimilation Policy
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: 'Two pivotal post-WWII federal policy shocks: (1) the **1951 *Indian Act*** overhaul (dropping
+      some bans while adding s. 88 extending provincial laws, setting up the Sixties Scoop!) explicitly clarified
+      Inuit were excluded from the *Indian Act* statutory framework via s. 4(1), keeping Inuit under bespoke Northern
+      Affairs paternalism; (2) the **1969 White Paper** (*Statement of the Government of Canada on Indian Policy*,
+      Jean Chrétien / PM Pierre Trudeau) proposed abolishing Indian status and treaties altogether — uniting Indigenous
+      resistance nationwide and catalyzing ITC (1971)!'
+    actors_and_roles:
+    - name: Parliament of Canada (1951) & Trudeau/Chrétien Govt (1969)
+      category: GOVERNMENT_CANADA
+      role: Re-engineered assimilationist policy
+      interest: End distinct treaty/Indigenous legal status
+    - name: Harold Cardinal (*The Unjust Society*), First Nations & Inuit Leaders
+      category: PERSON_INDIGENOUS
+      role: Crushed 1969 White Paper; forged modern Indigenous politics
+      interest: Preserve inherent rights & treaties
+    follow_the_money: 1969 White Paper sought to extinguish perpetual treaty/fiduciary liabilities on the federal
+      balance sheet in a single legislative stroke!
+    motive_and_quid_pro_quo: Direct political trigger of Canada's modern Indigenous rights movement (ITC 1971, Calder
+      1973, s. 35 1982!).
+    beneficiaries_and_losers:
+      winners:
+      - Unified pan-Indigenous political mobilization defeating assimilation
+      losers:
+      - 1951 s. 88 enabled Sixties Scoop removals
+      successor_beneficiaries:
+      - Historical foil proving termination agendas recur in new regulatory guises
+    timeline_links:
+      antecedents:
+      - 1924 Indian Act s. 180/4 amendment
+      - 1939 Re Eskimos
+      aftermath:
+      - 1969 Red Paper
+      - 1971 ITC
+      - 1973 Calder
+      modern_successors:
+      - Explains statutory origin of Inuit non-Indian-Act status
+    linked_vectors:
+    - INU-VEC-0040
+    - INU-VEC-0052
+    - INU-VEC-0101
+    - INU-VEC-0108
+    - INU-VEC-0125
+    - INU-VEC-0131
+    primary_source: Indian Act, S.C. 1951, c. 29, s. 4(1); 1969 White Paper (PENDING_CAPTURE)
+    corroborating_sources: Publications.gc.ca; NCTR; Canadian Encyclopedia
+    source_families:
+    - statute
+    - government_archive
+    citation: Indian Act, S.C. 1951, c. 29, s. 4(1); Canada, Statement of the Government of Canada on Indian Policy
+      (1969).
+    evidence_hook: Judicial notice of federal statute (S.C. 1951, c. 29) & official 1969 White Paper public record.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0136
+    vector_name: 1879 Davin Report (Nicholas Flood Davin) — Blueprint for Canada's Residential School System
+    historical_date: '1879-03-14'
+    year_start: 1879
+    year_end: 1883
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: State Assimilation Blueprint
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Residential_Schools
+    description: Commissioned by PM Sir John A. Macdonald, journalist/MP **Nicholas Flood Davin** toured US industrial
+      schools and submitted the **March 14, 1879 *Report on Industrial Schools for Indians and Half-Breeds*** —
+      explicitly recommending church-run, federally funded boarding schools to isolate Indigenous and **Métis ('Half-Breed')**
+      children from their parents ('aggressive civilization')! Direct policy genesis of the entire 120-year residential-school
+      regime spanning First Nations, Métis, and later Inuit hostels!
+    actors_and_roles:
+    - name: Nicholas Flood Davin
+      category: PERSON_POLITICAL
+      role: Author of 1879 assimilation blueprint
+      interest: Replicate US Carlisle-style boarding schools in Canada
+    - name: Sir John A. Macdonald (Prime Minister)
+      category: PERSON_POLITICAL
+      role: Commissioned & implemented Davin Report
+      interest: Erase Indigenous nations to clear West for settlers/rail
+    - name: First Nations, Métis & Inuit Children
+      category: INDIGENOUS_COMMUNITY
+      role: Explicitly targeted (title names 'Indians and Half-Breeds'!)
+      interest: 120-year intergenerational trauma
+    follow_the_money: Expressly adopted church-outsourcing model to minimize federal expenditure per child while
+      suppressing Indigenous languages and title claims.
+    motive_and_quid_pro_quo: Explicit textual smoking gun naming BOTH 'Indians' AND 'Half-Breeds' (Métis) — refuting
+      any claim that Métis were outside residential-school intent!
+    beneficiaries_and_losers:
+      winners:
+      - Crown-church cost-minimized assimilation infrastructure
+      losers:
+      - 150,000+ Indigenous children subjected to residential schooling nationwide
+      successor_beneficiaries:
+      - TRC Final Report (2015); IRSSA (2006/2007)
+    timeline_links:
+      antecedents:
+      - 1876 Indian Act
+      - 1870 Manitoba Act
+      aftermath:
+      - 1883-1997 Residential School & Hostel Network (incl. Turquetil, Stringer, Grollier)
+      modern_successors:
+      - Primary intent-evidence exhibit linking state policy directly to child removal
+    linked_vectors:
+    - INU-VEC-0047
+    - INU-VEC-0096
+    - INU-VEC-0102
+    - INU-VEC-0103
+    - INU-VEC-0125
+    - INU-VEC-0215
+    - INU-VEC-0236
+    primary_source: NCTR; Library and Archives Canada — Davin Report (1879) (PENDING_CAPTURE)
+    corroborating_sources: FNCaringSociety; Canada.ca; HealingTheGenerations
+    source_families:
+    - government_archive
+    - commission_report
+    citation: Nicholas Flood Davin, Report on Industrial Schools for Indians and Half-Breeds (Ottawa, Mar. 14, 1879)
+      (PENDING_CAPTURE).
+    evidence_hook: Explicitly targets both First Nations and Métis; later extended to Inuit.
+    source_artifact_id: NUN-SRC-036
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: 87fa02ec254a59512afd85043f7ad54037e0ff4a756af813bc4ec42aa013c43c
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-036.html
+    source_artifact_url: https://nctr.ca/
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0137
+    vector_name: 1918-1919 Spanish Flu Arctic Pandemic & Labrador Inuit Devastation (Okak & Hebron)
+    historical_date: 1918-1919
+    year_start: 1918
+    year_end: 1919
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Imported Epidemic Collapse
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Brought north on colonial supply vessels (e.g., SS *Harmony* to Moravian Labrador missions!), the
+      1918-1919 influenza pandemic wiped out roughly one-third of Labrador Inuit — obliterating the Moravian town
+      of **Okak** (abandonment, ~207 dead of ~263 residents — verify exact count on Parks Canada/Memorial Univ.!),
+      killing roughly two-thirds of Hebron residents, and hitting Arctic communities across Nunavik, Hudson Bay,
+      and Western Arctic without equitable quarantine or medical aid.
+    actors_and_roles:
+    - name: Moravian Mission Vessels / Supply Ships
+      category: CORPORATION_LOGISTICS
+      role: Unquarantined maritime vectors introducing pandemic
+      interest: Maintain autumn cargo schedule
+    - name: Government of Canada / Dominion of Newfoundland
+      category: GOVERNMENT_CANADA
+      role: Provided minimal/delayed Arctic medical relief
+      interest: Neglect remote Indigenous health
+    - name: Labrador & Arctic Inuit Communities (Okak, Hebron)
+      category: INDIGENOUS_COMMUNITY
+      role: Catastrophic demographic loss & forced abandonment
+      interest: Trauma, orphaned children, erased villages
+    follow_the_money: Commercial/mission supply schedules continued despite known pandemic outbreaks in southern
+      ports.
+    motive_and_quid_pro_quo: Illustrates structural healthcare abandonment across Inuit Nunangat three decades before
+      the C.D. Howe TB ship era.
+    beneficiaries_and_losers:
+      winners:
+      - Maritime commerce continuity
+      losers:
+      - Devastated Labrador Inuit communities & permanent loss of Okak
+      successor_beneficiaries:
+      - 1950s Hebron forced relocation (1959) & 2005 LILCA
+    timeline_links:
+      antecedents:
+      - 1771 Moravian Mission (Nain/Okak)
+      aftermath:
+      - 1959 Hebron relocation
+      - 1950-1969 TB epidemics
+      modern_successors:
+      - Verify exact Okak death toll (207/263?) during Phase G.
+    linked_vectors:
+    - INU-VEC-0094
+    - INU-VEC-0161
+    - INU-VEC-0195
+    - INU-VEC-0249
+    primary_source: The Canadian Encyclopedia; Moravian Archives; Nunatsiavut (PENDING_CAPTURE)
+    corroborating_sources: Memorial University Labrador heritage collections
+    source_families:
+    - archive_record
+    - ecclesiastical_record
+    - academic_policy
+    citation: 1918-1919 Okak / Hebron Influenza records (exact death counts PENDING_PRIMARY_SOURCE verification).
+    evidence_hook: Check exact Okak mortality count before quoting in filed brief.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0234
+    vector_name: Alikomiak & Tatamagana (1923 Trial; Feb. 1, 1924 Herschel Island Hanging) — First Inuit Executed
+      by Canada
+    historical_date: 1922 to 1924-02-01
+    year_start: 1922
+    year_end: 1924
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Colonial Capital Punishment / Show Trial
+    significance: CRITICAL
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: Following customary killings and the subsequent deaths of RCMP Cpl. **William Andrew Doak** and
+      HBC trader **Otto Binder** at Tree River (Coronation Gulf/Kent Peninsula), Ottawa transported young hunter
+      **Alikomiak** (estimated ~16 years old!) and his elder relative **Tatamagana** to **Herschel Island** for
+      a summer 1923 show trial — condemning and hanging both on **February 1, 1924**, the **FIRST Inuit ever executed
+      under Canadian law**!
+    actors_and_roles:
+    - name: Alikomiak (~16 yrs) & Tatamagana (Copper Inuit)
+      category: INDIGENOUS_COMMUNITY
+      role: First Inuit executed by Canadian state
+      interest: Tried in foreign language/legal system without jury of peers
+    - name: RCMP Cpl. William Andrew Doak & HBC Trader Otto Binder
+      category: AGENCY_LAW_ENFORCEMENT
+      role: State/corporate victims triggering exemplary hanging
+      interest: Enforce southern law & HBC post control
+    - name: Government of Canada / Department of Justice & NWMP/RCMP
+      category: GOVERNMENT_CANADA
+      role: Refused commutation to stage Arctic deterrence
+      interest: Assert uncontested sovereignty via capital punishment
+    follow_the_money: Federal judicial-party transport & Herschel Island gallows expense explicitly justified as
+      sovereign deterrence protecting HBC traders and Arctic posts.
+    motive_and_quid_pro_quo: 'Shocking racialized disparity: **1917 Sinnisiak & Uluksuk** death sentences were commuted;
+      by **1924**, Ottawa executed a ~16-year-old Inuk boy to send a message to both Inuit and rival states (US/Norway)!'
+    beneficiaries_and_losers:
+      winners:
+      - Canadian sovereignty optics & HBC trader security
+      losers:
+      - Alikomiak & Tatamagana executed; Inuit customary law (piqujait/maligait) criminalized
+      successor_beneficiaries:
+      - Historical justice & commutation-review debates
+    timeline_links:
+      antecedents:
+      - 1917 R. v. Sinnisiak & Uluksuk
+      - 1920s RCMP Arctic Expansion
+      aftermath:
+      - 1924-07-19 Indian Act Eskimo Amendment (5 months later!)
+      modern_successors:
+      - 'Exact 1924 double-punch: Feb. 1 hanging + July 19 Indian Act control statute!'
+    linked_vectors:
+    - INU-VEC-0124
+    - INU-VEC-0129
+    - INU-VEC-0131
+    - INU-VEC-0235
+    - INU-VEC-0245
+    primary_source: Dictionary of Canadian Biography; The Canadian Encyclopedia; LAC RCMP records
+    corroborating_sources: CBC News; Nunatsiaq News; Up Here; UCalgary Arctic Institute
+    source_families:
+    - judicial_docket
+    - government_archive
+    - academic_policy
+    - press_archive
+    citation: R. v. Alikomiak; R. v. Tatamagana (Herschel Island, 1923; executed Feb. 1, 1924) (exact court file
+      PENDING_PRIMARY_SOURCE).
+    evidence_hook: Archival criminal trial transcripts & Justice Dept. commutation file (LAC RG13, PENDING_CAPTURE).
+    source_artifact_id: NUN-SRC-001
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: 652286b17bbecc9c1c5a1c95a9e2c9641e6f9d4db934d02a1b3e92fc5e1e894c
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-001.html
+    source_artifact_url: https://www.canada.ca/en/library-archives.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0235
+    vector_name: 1920-1923 Robert Janes / Pond Inlet Trial — Nuqallaq, Aatitaaq & Ululijarnaaq ('Arctic Justice')
+    historical_date: 1920-1923
+    year_start: 1920
+    year_end: 1923
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Eastern Arctic Sovereignty Show Trial
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Constitutional_Jurisprudence
+    description: When Newfoundland fur trader **Robert Janes** grew violent and threatening toward Tununirmiut Inuit
+      near Pond Inlet (northern Baffin Island) in 1920, leader **Nuqallaq** executed him under Inuit customary law
+      to protect the community. In 1923, Ottawa dispatched a shipborne court to Pond Inlet to try Nuqallaq, **Aatitaaq**,
+      and **Ululijarnaaq** — convicting Nuqallaq and imprisoning him south (Stony Mountain!), where he contracted
+      tuberculosis and died soon after returning north (chronicled in Shelagh Grant's *Arctic Justice*, 2002!).
+    actors_and_roles:
+    - name: Nuqallaq, Aatitaaq & Ululijarnaaq (Tununirmiut Inuit)
+      category: INDIGENOUS_COMMUNITY
+      role: Protected camp under Inuit customary law; tried by shipborne court
+      interest: Imprisonment south & TB death of Nuqallaq
+    - name: Robert Janes (Newfoundland Fur Trader)
+      category: PERSON_CORPORATE
+      role: Rogue trader threatening local camp
+      interest: Competitive fur-trading intrusion
+    - name: Government of Canada / Shipborne Judicial Party (1923)
+      category: GOVERNMENT_CANADA
+      role: Staged Eastern Arctic's first murder trial
+      interest: Prove 'effective occupation' to foreign states
+    follow_the_money: Shipborne court voyage financed specifically to project Crown jurisdiction over Baffin Island
+      fur trade.
+    motive_and_quid_pro_quo: 'Classic legal-imperialism template: convicting Inuit leaders for protecting their
+      families against dangerous foreign traders so Ottawa could tell Washington and Oslo it ''ruled'' Baffin Island.'
+    beneficiaries_and_losers:
+      winners:
+      - Canadian Eastern Arctic sovereignty claim
+      losers:
+      - Nuqallaq's TB death; suppression of Inuit legal order
+      successor_beneficiaries:
+      - 1923 Pond Inlet -> 1924 Herschel Island -> 1958 Kikkik
+    timeline_links:
+      antecedents:
+      - 1880 Adjacent Territories Order
+      - 1903-1911 Bernier patrols
+      aftermath:
+      - 1924 Alikomiak & Tatamagana executions
+      modern_successors:
+      - Shelagh Grant, Arctic Justice (2002) primary archival monograph
+    linked_vectors:
+    - INU-VEC-0124
+    - INU-VEC-0129
+    - INU-VEC-0234
+    - INU-VEC-0245
+    primary_source: 'Shelagh D. Grant, Arctic Justice: On Trial for Murder, Pond Inlet, 1923 (2002)'
+    corroborating_sources: Nunatsiaq News; UToronto; UCalgary; Sheridan College
+    source_families:
+    - judicial_docket
+    - academic_policy
+    - government_archive
+    citation: R. v. Nuqallaq et al. (Pond Inlet, Baffin Island, Aug. 1923) (exact LAC RG13 transcript PENDING_CAPTURE).
+    evidence_hook: Archival court record + peer-reviewed monograph corroboration.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0237
+    vector_name: Arctic Mission Hospitals & Anglican Leaders — St. Luke's (Pangnirtung), Ste. Thérèse (Chesterfield),
+      Fleming & Peck
+    historical_date: 1894-1960s
+    year_start: 1894
+    year_end: 1969
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: Mission Medical & Linguistic Institutions
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Residential_Schools
+    description: 'Church-run medical and linguistic outposts preceded direct federal hospitals across Nunavut: **St.
+      Luke''s Hospital** (Pangnirtung, Baffin Island, est. 1930–1931 by Anglican Church with federal subsidy), **Ste.
+      Thérèse Hospital** (Chesterfield Inlet, est. 1929 by Oblates & Grey Nuns), pioneered by **Rev. Edmund Peck**
+      (1850–1924, ''Apostle to the Inuit'', Blacklead Island, Inuktitut syllabics dictionaries!) and **Bishop Archibald
+      Fleming** (1883–1953, ''Flying Bishop'', first Anglican Bishop of the Arctic, 1933–1949).'
+    actors_and_roles:
+    - name: St. Luke's Hospital (Pangnirtung, est. 1930-31)
+      category: INSTITUTION_MEDICAL
+      role: Eastern Arctic Anglican/federal TB & medical hub
+      interest: First hospital serving Baffin Inuit
+    - name: Ste. Thérèse Hospital (Chesterfield Inlet, est. 1929)
+      category: INSTITUTION_MEDICAL
+      role: Catholic Oblate/Grey Nuns regional medical-isolation centre
+      interest: Serve Kivalliq coast; linked to Turquetil Hall
+    - name: Bishop Archibald Fleming (1st Anglican Bishop of the Arctic, 1933-49)
+      category: PERSON_CLERGY
+      role: Built Anglican northern school/hospital/mission network
+      interest: Expand Protestant Arctic authority
+    - name: Rev. Edmund Peck (1850-1924, Blacklead Island)
+      category: PERSON_CLERGY
+      role: Promoted Inuktitut syllabics & Anglican missions
+      interest: Christianize Baffin Island whaling stations
+    follow_the_money: Federal grants subsidized church hospitals while avoiding full northern provincial-equivalent
+      healthcare investment — setting up forced 1950s C.D. Howe evacuations south!
+    motive_and_quid_pro_quo: 'Duality preserved honestly: genuine early medical/literacy infrastructure intertwined
+      inextricably with religious conversion and state outsourcing.'
+    beneficiaries_and_losers:
+      winners:
+      - Church-state northern footprint & Anglican/Catholic institutional dominance
+      losers:
+      - Traditional Inuit healing/shamanism (*angakkuit*) suppressed; segregated northern care tier
+      successor_beneficiaries:
+      - 1950-1969 C.D. Howe TB evacuations & southern sanatoria
+    timeline_links:
+      antecedents:
+      - 1820s-1910s Cumberland Sound / Blacklead whaling
+      aftermath:
+      - 1950-1969 C.D. Howe
+      - 1951 Turquetil Hall
+      modern_successors:
+      - Ecclesiastical archival targets (Anglican General Synod & Oblates)
+    linked_vectors:
+    - INU-VEC-0094
+    - INU-VEC-0095
+    - INU-VEC-0102
+    - INU-VEC-0106
+    - INU-VEC-0161
+    primary_source: Archivaria; QTC records; SFU / Chinook Winds Anglican Archives
+    corroborating_sources: TRC Vol. 2; Inuit Heritage Trust (PENDING_CAPTURE)
+    source_families:
+    - ecclesiastical_record
+    - archive_record
+    - commission_report
+    citation: St. Luke's Pangnirtung & Ste. Thérèse Chesterfield Inlet records (PENDING_CAPTURE).
+    evidence_hook: Church archival discovery targets (`DISC-008`).
+    source_artifact_id: NUN-SRC-004
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: 6912ec649e7b6cf6f33a5e69af91502eccc36f47d864387b4f2a216e9a28f143
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-004.html
+    source_artifact_url: https://www.qia.ca/
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2576
+    vector_name: 'HBC Historic Post: Wolstenholme (Ivujivik) (est. 1909)'
+    historical_date: '1909'
+    year_start: 1909
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Wolstenholme (Ivujivik)** (approx. est. `1909`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Wolstenholme (Ivujivik)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1909
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Wolstenholme (Ivujivik))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Wolstenholme (Ivujivik) (est. 1909, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2577
+    vector_name: 'HBC Historic Post: Port Harrison (Inukjuak) (est. 1920)'
+    historical_date: '1920'
+    year_start: 1920
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Port Harrison (Inukjuak)** (approx. est. `1920`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Port Harrison (Inukjuak)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1920
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Port Harrison (Inukjuak))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Port Harrison (Inukjuak) (est. 1920, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2578
+    vector_name: 'HBC Historic Post: Povungnituk (Puvirnituq) (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Povungnituk (Puvirnituq)** (approx. est. `1921`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Povungnituk (Puvirnituq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Povungnituk (Puvirnituq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Povungnituk (Puvirnituq) (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2579
+    vector_name: 'HBC Historic Post: Cape Smith (Akulivik) (est. 1922)'
+    historical_date: '1922'
+    year_start: 1922
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Cape Smith (Akulivik)** (approx. est. `1922`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Cape Smith (Akulivik)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1922
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Cape Smith (Akulivik))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Cape Smith (Akulivik) (est. 1922, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2580
+    vector_name: 'HBC Historic Post: Wakeham Bay (Kangiqsujuaq) (est. 1927)'
+    historical_date: '1927'
+    year_start: 1927
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Wakeham Bay (Kangiqsujuaq)** (approx. est.
+      `1927`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Wakeham Bay (Kangiqsujuaq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1927
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Wakeham Bay (Kangiqsujuaq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Wakeham Bay (Kangiqsujuaq) (est. 1927, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2581
+    vector_name: 'HBC Historic Post: Sugluk (Salluit) (est. 1925)'
+    historical_date: '1925'
+    year_start: 1925
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Sugluk (Salluit)** (approx. est. `1925`; verify
+      exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Sugluk (Salluit)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1925
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Sugluk (Salluit))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Sugluk (Salluit) (est. 1925, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2582
+    vector_name: 'HBC Historic Post: Payne Bay (Kangirsuk) (est. 1925)'
+    historical_date: '1925'
+    year_start: 1925
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Payne Bay (Kangirsuk)** (approx. est. `1925`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Payne Bay (Kangirsuk)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1925
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Payne Bay (Kangirsuk))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Payne Bay (Kangirsuk) (est. 1925, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2583
+    vector_name: 'HBC Historic Post: Leaf River (Tasiujaq) (est. 1905)'
+    historical_date: '1905'
+    year_start: 1905
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Leaf River (Tasiujaq)** (approx. est. `1905`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Leaf River (Tasiujaq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1905
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Leaf River (Tasiujaq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Leaf River (Tasiujaq) (est. 1905, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2584
+    vector_name: 'HBC Historic Post: Lake Harbour (Kimmirut) (est. 1911)'
+    historical_date: '1911'
+    year_start: 1911
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Lake Harbour (Kimmirut)** (approx. est. `1911`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Lake Harbour (Kimmirut)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1911
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Lake Harbour (Kimmirut))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Lake Harbour (Kimmirut) (est. 1911, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2585
+    vector_name: 'HBC Historic Post: Cape Dorset (Kinngait) (est. 1913)'
+    historical_date: '1913'
+    year_start: 1913
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Cape Dorset (Kinngait)** (approx. est. `1913`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Cape Dorset (Kinngait)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1913
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Cape Dorset (Kinngait))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Cape Dorset (Kinngait) (est. 1913, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2586
+    vector_name: 'HBC Historic Post: Frobisher Bay (Iqaluit) (est. 1914)'
+    historical_date: '1914'
+    year_start: 1914
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Frobisher Bay (Iqaluit)** (approx. est. `1914`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Frobisher Bay (Iqaluit)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1914
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Frobisher Bay (Iqaluit))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Frobisher Bay (Iqaluit) (est. 1914, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2587
+    vector_name: 'HBC Historic Post: Pangnirtung (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Pangnirtung** (approx. est. `1921`; verify
+      exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Pangnirtung
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Pangnirtung)
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Pangnirtung (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2588
+    vector_name: 'HBC Historic Post: Clyde River (Kangiqtugaapik) (est. 1923)'
+    historical_date: '1923'
+    year_start: 1923
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Clyde River (Kangiqtugaapik)** (approx. est.
+      `1923`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Clyde River (Kangiqtugaapik)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1923
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Clyde River (Kangiqtugaapik))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Clyde River (Kangiqtugaapik) (est. 1923, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2589
+    vector_name: 'HBC Historic Post: Pond Inlet (Mittimatalik) (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Pond Inlet (Mittimatalik)** (approx. est. `1921`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Pond Inlet (Mittimatalik)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Pond Inlet (Mittimatalik))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Pond Inlet (Mittimatalik) (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2590
+    vector_name: 'HBC Historic Post: Arctic Bay (Ikpiarjuk) (est. 1926)'
+    historical_date: '1926'
+    year_start: 1926
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Arctic Bay (Ikpiarjuk)** (approx. est. `1926`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Arctic Bay (Ikpiarjuk)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1926
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Arctic Bay (Ikpiarjuk))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Arctic Bay (Ikpiarjuk) (est. 1926, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2591
+    vector_name: 'HBC Historic Post: Fort Ross (Somerset Island) (est. 1937)'
+    historical_date: '1937'
+    year_start: 1937
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Fort Ross (Somerset Island)** (approx. est.
+      `1937`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Fort Ross (Somerset Island)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1937
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Fort Ross (Somerset Island))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Fort Ross (Somerset Island) (est. 1937, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2592
+    vector_name: 'HBC Historic Post: Spence Bay (Taloyoak) (est. 1949)'
+    historical_date: '1949'
+    year_start: 1949
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Spence Bay (Taloyoak)** (approx. est. `1949`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Spence Bay (Taloyoak)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1949
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Spence Bay (Taloyoak))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Spence Bay (Taloyoak) (est. 1949, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2593
+    vector_name: 'HBC Historic Post: Gjoa Haven (Uqsuqtuuq) (est. 1927)'
+    historical_date: '1927'
+    year_start: 1927
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Gjoa Haven (Uqsuqtuuq)** (approx. est. `1927`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Gjoa Haven (Uqsuqtuuq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1927
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Gjoa Haven (Uqsuqtuuq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Gjoa Haven (Uqsuqtuuq) (est. 1927, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2594
+    vector_name: 'HBC Historic Post: Cambridge Bay (Iqaluktuuttiaq) (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Cambridge Bay (Iqaluktuuttiaq)** (approx. est.
+      `1921`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Cambridge Bay (Iqaluktuuttiaq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Cambridge Bay (Iqaluktuuttiaq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Cambridge Bay (Iqaluktuuttiaq) (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2595
+    vector_name: 'HBC Historic Post: Coppermine (Kugluktuk) (est. 1916)'
+    historical_date: '1916'
+    year_start: 1916
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Coppermine (Kugluktuk)** (approx. est. `1916`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Coppermine (Kugluktuk)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1916
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Coppermine (Kugluktuk))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Coppermine (Kugluktuk) (est. 1916, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2596
+    vector_name: 'HBC Historic Post: Repulse Bay (Naujaat) (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Repulse Bay (Naujaat)** (approx. est. `1921`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Repulse Bay (Naujaat)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Repulse Bay (Naujaat))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Repulse Bay (Naujaat) (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2597
+    vector_name: 'HBC Historic Post: Chesterfield Inlet (Igluligaarjuk) (est. 1911)'
+    historical_date: '1911'
+    year_start: 1911
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Chesterfield Inlet (Igluligaarjuk)** (approx.
+      est. `1911`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Chesterfield Inlet (Igluligaarjuk)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1911
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Chesterfield Inlet (Igluligaarjuk))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Chesterfield Inlet (Igluligaarjuk) (est. 1911, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2598
+    vector_name: 'HBC Historic Post: Baker Lake (Qamani''tuaq) (est. 1916)'
+    historical_date: '1916'
+    year_start: 1916
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Baker Lake (Qamani'tuaq)** (approx. est. `1916`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Baker Lake (Qamani'tuaq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1916
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Baker Lake (Qamani'tuaq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Baker Lake (Qamani''tuaq) (est. 1916, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2599
+    vector_name: 'HBC Historic Post: Eskimo Point (Arviat) (est. 1921)'
+    historical_date: '1921'
+    year_start: 1921
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Eskimo Point (Arviat)** (approx. est. `1921`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Eskimo Point (Arviat)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1921
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Eskimo Point (Arviat))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Eskimo Point (Arviat) (est. 1921, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2600
+    vector_name: 'HBC Historic Post: Coral Harbour (Salliq) (est. 1924)'
+    historical_date: '1924'
+    year_start: 1924
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Coral Harbour (Salliq)** (approx. est. `1924`;
+      verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Coral Harbour (Salliq)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1924
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Coral Harbour (Salliq))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Coral Harbour (Salliq) (est. 1924, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2601
+    vector_name: 'HBC Historic Post: Tuktoyaktuk (est. 1934)'
+    historical_date: '1934'
+    year_start: 1934
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Tuktoyaktuk** (approx. est. `1934`; verify
+      exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Tuktoyaktuk
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1934
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Tuktoyaktuk)
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Tuktoyaktuk (est. 1934, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2602
+    vector_name: 'HBC Historic Post: Aklavik (est. 1912)'
+    historical_date: '1912'
+    year_start: 1912
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Aklavik** (approx. est. `1912`; verify exact
+      opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Aklavik
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1912
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Aklavik)
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Aklavik (est. 1912, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2603
+    vector_name: 'HBC Historic Post: Herschel Island (Qikiqtaruk) (est. 1915)'
+    historical_date: '1915'
+    year_start: 1915
+    year_end: 1987
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: HBC Trading Post
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: HBC_Corporate_Succession
+    description: Historic **Hudson's Bay Company** trading post at **Herschel Island (Qikiqtaruk)** (approx. est.
+      `1915`; verify exact opening/closing dates in **HBCA Post Journals**).
+    actors_and_roles:
+    - name: HBC Post — Herschel Island (Qikiqtaruk)
+      category: CORPORATION_HISTORIC
+      role: Regional trading post est. 1915
+      interest: Fur-trade credit & retail monopsony
+    - name: Local Inuit/Indigenous Trappers (Herschel Island (Qikiqtaruk))
+      category: INDIGENOUS_COMMUNITY
+      role: Primary fur suppliers
+      interest: Fair exchange & territorial autonomy
+    follow_the_money: 355-year HBC → 1987 Northern Stores → North West Company Inc. retail monopsony spine.
+    motive_and_quid_pro_quo: Credit-debt trapping, post-led centralization & sovereignty presence.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    primary_source: HBCA Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'HBCA Post Records: Herschel Island (Qikiqtaruk) (est. 1915, verify exact HBCA call number).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2604
+    vector_name: 'RCMP Arctic Detachment: Craig Harbour (Ellesmere Island) (est. 1922)'
+    historical_date: '1922'
+    year_start: 1922
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Craig Harbour (Ellesmere Island)** (approx. est.
+      `1922`; verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Craig Harbour (Ellesmere Island)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1922)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Craig Harbour (Ellesmere Island) (est. 1922, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2605
+    vector_name: 'RCMP Arctic Detachment: Pond Inlet (Mittimatalik) (est. 1922)'
+    historical_date: '1922'
+    year_start: 1922
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Pond Inlet (Mittimatalik)** (approx. est. `1922`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Pond Inlet (Mittimatalik)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1922)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Pond Inlet (Mittimatalik) (est. 1922, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2606
+    vector_name: 'RCMP Arctic Detachment: Pangnirtung (est. 1923)'
+    historical_date: '1923'
+    year_start: 1923
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Pangnirtung** (approx. est. `1923`; verify exact
+      dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Pangnirtung
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1923)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Pangnirtung (est. 1923, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2607
+    vector_name: 'RCMP Arctic Detachment: Dundas Harbour (Devon Island) (est. 1924)'
+    historical_date: '1924'
+    year_start: 1924
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Dundas Harbour (Devon Island)** (approx. est.
+      `1924`; verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Dundas Harbour (Devon Island)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1924)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Dundas Harbour (Devon Island) (est. 1924, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2608
+    vector_name: 'RCMP Arctic Detachment: Bache Peninsula (Ellesmere Island) (est. 1926)'
+    historical_date: '1926'
+    year_start: 1926
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Bache Peninsula (Ellesmere Island)** (approx.
+      est. `1926`; verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Bache Peninsula (Ellesmere Island)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1926)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Bache Peninsula (Ellesmere Island) (est. 1926, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2609
+    vector_name: 'RCMP Arctic Detachment: Lake Harbour (Kimmirut) (est. 1927)'
+    historical_date: '1927'
+    year_start: 1927
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Lake Harbour (Kimmirut)** (approx. est. `1927`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Lake Harbour (Kimmirut)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1927)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Lake Harbour (Kimmirut) (est. 1927, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2610
+    vector_name: 'RCMP Arctic Detachment: Cape Dorset (Kinngait) (est. 1929)'
+    historical_date: '1929'
+    year_start: 1929
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Cape Dorset (Kinngait)** (approx. est. `1929`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Cape Dorset (Kinngait)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1929)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Cape Dorset (Kinngait) (est. 1929, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2611
+    vector_name: 'RCMP Arctic Detachment: Chesterfield Inlet (est. 1914)'
+    historical_date: '1914'
+    year_start: 1914
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Chesterfield Inlet** (approx. est. `1914`; verify
+      exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Chesterfield Inlet
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1914)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Chesterfield Inlet (est. 1914, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2612
+    vector_name: 'RCMP Arctic Detachment: Baker Lake (Qamani''tuaq) (est. 1916)'
+    historical_date: '1916'
+    year_start: 1916
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Baker Lake (Qamani'tuaq)** (approx. est. `1916`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Baker Lake (Qamani'tuaq)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1916)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Baker Lake (Qamani''tuaq) (est. 1916, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2613
+    vector_name: 'RCMP Arctic Detachment: Eskimo Point (Arviat) (est. 1924)'
+    historical_date: '1924'
+    year_start: 1924
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Eskimo Point (Arviat)** (approx. est. `1924`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Eskimo Point (Arviat)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1924)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Eskimo Point (Arviat) (est. 1924, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2614
+    vector_name: 'RCMP Arctic Detachment: Repulse Bay (Naujaat) (est. 1922)'
+    historical_date: '1922'
+    year_start: 1922
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Repulse Bay (Naujaat)** (approx. est. `1922`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Repulse Bay (Naujaat)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1922)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Repulse Bay (Naujaat) (est. 1922, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2615
+    vector_name: 'RCMP Arctic Detachment: Cambridge Bay (est. 1926)'
+    historical_date: '1926'
+    year_start: 1926
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Cambridge Bay** (approx. est. `1926`; verify exact
+      dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Cambridge Bay
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1926)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Cambridge Bay (est. 1926, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2616
+    vector_name: 'RCMP Arctic Detachment: Coppermine (Kugluktuk) (est. 1928)'
+    historical_date: '1928'
+    year_start: 1928
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Coppermine (Kugluktuk)** (approx. est. `1928`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Coppermine (Kugluktuk)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1928)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Coppermine (Kugluktuk) (est. 1928, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2617
+    vector_name: 'RCMP Arctic Detachment: Tree River (Coronation Gulf) (est. 1919)'
+    historical_date: '1919'
+    year_start: 1919
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Tree River (Coronation Gulf)** (approx. est. `1919`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Tree River (Coronation Gulf)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1919)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Tree River (Coronation Gulf) (est. 1919, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2618
+    vector_name: 'RCMP Arctic Detachment: Herschel Island (Qikiqtaruk) (est. 1903)'
+    historical_date: '1903'
+    year_start: 1903
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Herschel Island (Qikiqtaruk)** (approx. est. `1903`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Herschel Island (Qikiqtaruk)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1903)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Herschel Island (Qikiqtaruk) (est. 1903, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2619
+    vector_name: 'RCMP Arctic Detachment: Aklavik (est. 1922)'
+    historical_date: '1922'
+    year_start: 1922
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: MEDIUM
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Aklavik** (approx. est. `1922`; verify exact dates
+      in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Aklavik
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1922)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Aklavik (est. 1922, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-2620
+    vector_name: 'RCMP Arctic Detachment: Port Harrison (Inukjuak) (est. 1936)'
+    historical_date: '1936'
+    year_start: 1936
+    year_end: 2026
+    era: Confederation, Arctic Annexation & Legal Limbo (1867-1940)
+    category: RCMP Arctic Detachment
+    significance: HIGH
+    stratum: S5_STATE_CONSOLIDATION
+    sector: Forced_Relocations
+    description: Historic **RCMP / RNWMP Arctic Detachment** at **Port Harrison (Inukjuak)** (approx. est. `1936`;
+      verify exact dates in **LAC RG18**).
+    actors_and_roles:
+    - name: RCMP Detachment — Port Harrison (Inukjuak)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Sovereignty, policing, E-number & qimmiit administration (est. 1936)
+      interest: Assert Crown jurisdiction
+    follow_the_money: Public policing & sovereignty appropriations (cross-check 45 RCMP FCSI sites in `NUN-SRC-067`!).
+    motive_and_quid_pro_quo: Dual-hat administration concentrating policing, welfare & dog-shooting power.
+    beneficiaries_and_losers:
+      winners:
+      - Recorded state / institutional actor
+      losers:
+      - Affected Inuit children, families & communities
+      successors:
+      - Cross-linked to primary Canada corpus
+    timeline_links:
+      antecedents:
+      - Predecessor colonial / parliamentary / school structure
+      aftermath:
+      - Modern redress, TRC/McLean & 2026-2027 accountability
+      modern_successors:
+      - Ongoing oversight
+    linked_vectors:
+    - INU-VEC-0092
+    - INU-VEC-0093
+    - INU-VEC-0124
+    primary_source: LAC RG18 / QTC (PENDING_CAPTURE)
+    corroborating_sources: 00_Master_Knowledge_Base/Master_Bibliography_Archives_and_Primary_Accounts.md
+    source_families:
+    - government_archive
+    citation: 'RCMP Detachment Record: Port Harrison (Inukjuak) (est. 1936, verify RG18 file ref).'
+    evidence_hook: Official parliamentary roll-call record (Canada Evidence Act s. 19/24), court exhibit Schedule
+      K, or archival post/detachment anchor.
+    source_artifact_id: null
+    traceability_tier: 2
+    notes: ''
+    shard: vectors-0121-0150-stratum5-confederation-arctic-limbo.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'

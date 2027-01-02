@@ -1,0 +1,116 @@
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+generated_at: '2026-12-30T00:55:00-05:00'
+total_skills: 30
+skills:
+- id: forum-compliance-monitoring
+  status: ACTIVE_SCAFFOLD
+  description: Track Canadian domestic and international forum deadlines, jurisdictional limits, and standing prerequisites.
+- id: source-retrieval-and-custody-protocol
+  status: ACTIVE_SCAFFOLD
+  description: Capture public primary sources with .meta.json sidecars and SHA-256 hashes under PUBLIC_CAPTURE_UNAUTHENTICATED.
+- id: bill-c39-regulatory-delta-mapping
+  status: ACTIVE_SCAFFOLD
+  description: Compare Bill C-39 (2026) amending clauses section-by-section against base acts, Bill C-5, NuPPAA,
+    NLCA, and UNDA.
+- id: mikisew-2018-executive-target-scoping
+  status: ACTIVE_SCAFFOLD
+  description: Frame s. 35 challenges against executive Orders in Council, designations, regulations, and permits
+    rather than parliamentary passage alone.
+- id: nlca-art-2-7-1-release-triage
+  status: ACTIVE_SCAFFOLD
+  description: Evaluate NLCA cede/release/surrender clauses against Crown breach, unenumerated implementation duties,
+    and post-1993 wrongs.
+- id: settlement-release-bar-screening
+  status: ACTIVE_SCAFFOLD
+  description: Screen proposed claims against IRSSA (2006), NTI (2015), McLean (2019), and Sixties Scoop (2018)
+    class/treaty releases.
+- id: redwater-ccaa-reclamation-priority
+  status: ACTIVE_SCAFFOLD
+  description: Apply Orphan Well v. Grant Thornton (2019 SCC 5) to assert environmental/closure obligations ahead
+    of secured/DIP lenders in CCAA.
+- id: yahey-cumulative-effects-charting
+  status: ACTIVE_SCAFFOLD
+  description: Aggregate multi-sector permits, shipping, military toxins, and climate stressors into cumulative
+    treaty-infringement matrices.
+- id: delgamuukw-oral-history-admissibility
+  status: ACTIVE_SCAFFOLD
+  description: Prepare Elder oral-history and Inuit Qaujimajatuqangit affidavits meeting Delgamuukw/Tsilhqot'in
+    reliability safeguards.
+- id: estma-corporate-payment-auditing
+  status: ACTIVE_SCAFFOLD
+  description: Extract and cross-tabulate mandatory Extractive Sector Transparency Measures Act payments across
+    Arctic operators.
+- id: hbca-longitudinal-equity-tracing
+  status: ACTIVE_SCAFFOLD
+  description: Reconstruct multi-century land, dividend, credit, and M&A lineages from 1670 HBC Charter through
+    2025 CCAA.
+- id: atip-foia-request-drafting
+  status: ACTIVE_SCAFFOLD
+  description: Draft targeted Access to Information Act (Canada), UK FOI, and US FOIA requests scoped to LAC RG10/15/22/29/85
+    and NARA.
+- id: e-number-surname-cross-indexing
+  status: ACTIVE_SCAFFOLD
+  description: Cross-reference Inuit E-/W-number identification discs with Project Surname records for lawful genealogical/archival
+    tracing.
+- id: cerd-ewuap-urgent-submission-drafting
+  status: ACTIVE_SCAFFOLD
+  description: Draft UN CERD Early Warning & Urgent Action submissions referencing ICERD Art. 5 and General Recommendation
+    XXIII.
+- id: iachr-american-declaration-petitioning
+  status: ACTIVE_SCAFFOLD
+  description: Prepare IACHR admissibility and precautionary-measure outlines under the American Declaration (accounting
+    for non-ratified ACHR).
+- id: iccpr-icescr-shadow-report-assembly
+  status: ACTIVE_SCAFFOLD
+  description: Compile treaty-body shadow reports under ICCPR Arts. 1/27 and ICESCR Arts. 1/11/12/15.
+- id: arsiwa-continuing-wrong-analysis
+  status: ACTIVE_SCAFFOLD
+  description: Structure ARSIWA Art. 14(2) continuing wrongful act and Arts. 31-38 reparation analyses separating
+    historic vs. ongoing harm.
+- id: genocide-convention-element-gating
+  status: ACTIVE_SCAFFOLD
+  description: Distinguish TRC cultural genocide, MMIWG structural findings, and ICJ dolus specialis proof thresholds.
+- id: mcgill-guide-citation-verification
+  status: ACTIVE_SCAFFOLD
+  description: Audit Canadian statutory and SCC/FC/ONSC citations under McGill Guide conventions against local primary
+    PDFs.
+- id: defamation-and-formal-register-scrub
+  status: ACTIVE_SCAFFOLD
+  description: Ensure pleadings/dossiers maintain strictly formal legal register with zero defamatory or extra-legal
+    rhetorical claims.
+- id: fcsi-contaminated-sites-extraction
+  status: ACTIVE_SCAFFOLD
+  description: Extract Nunavut/Arctic federal contaminated-site counts, toxin profiles, and Public Accounts liabilities.
+- id: nutrition-north-subsidy-tracing
+  status: ACTIVE_SCAFFOLD
+  description: Track per-kg air-freight food subsidies paid to Arctic retailers (North West Company Inc. / Northern
+    / NorthMart).
+- id: metis-scrip-rg15-fraud-auditing
+  status: ACTIVE_SCAFFOLD
+  description: Structure LAC RG15 affidavit audits identifying forged powers of attorney, speculator discounting,
+    and bank financing.
+- id: s91-24-parity-mapping
+  status: ACTIVE_SCAFFOLD
+  description: Cross-link Re Eskimos [1939] (Inuit) and Daniels 2016 (Métis) to defeat federal-provincial cost-shifting
+    defenses.
+- id: inuit-nunangat-policy-compliance-check
+  status: ACTIVE_SCAFFOLD
+  description: Compare proposed federal statutes/orders against the 2022 Inuit Nunangat Policy and UNDA Action Plan.
+- id: rjr-macdonald-injunction-drafting
+  status: ACTIVE_SCAFFOLD
+  description: Apply the 3-part RJR-MacDonald test (serious issue, irreparable harm, balance of convenience) to
+    fast-tracked northern permits.
+- id: rule-334-16-class-cert-framing
+  status: ACTIVE_SCAFFOLD
+  description: Map Federal Court Rule 334.16 class-certification criteria, subclasses, and common issues.
+- id: non-party-production-subpoena-scoping
+  status: ACTIVE_SCAFFOLD
+  description: Draft tailored non-party production schedules targeting corporate, bank, church, and archival custodians.
+- id: bidirectional-graph-parity-audit
+  status: ACTIVE_SCAFFOLD
+  description: Verify undirected linked_vectors symmetry, zero duplicate IDs, zero dangling refs, and dynamic SHA-256
+    sync.
+- id: sha256-manifest-and-lf-verification
+  status: ACTIVE_SCAFFOLD
+  description: Generate FIPS 180-4 SHA-256 manifests compatible with `sha256sum -c --strict` and enforce Unix LF
+    line endings.

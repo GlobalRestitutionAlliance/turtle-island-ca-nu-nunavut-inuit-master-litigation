@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-059.pdf",
-  "linked_vectors": "INU-VEC-0033;0051"
+  "linked_vectors": "INU-VEC-0033;0051",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8b80feb20ff510e1e67cafe16b442933a3904398fd8e3463e1ea7766eef7cfd4",
+  "cas_rel": "objects/8b/80/8b80feb20ff510e1e67cafe16b442933a3904398fd8e3463e1ea7766eef7cfd4.pdf",
+  "cas_bytes": 48949,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

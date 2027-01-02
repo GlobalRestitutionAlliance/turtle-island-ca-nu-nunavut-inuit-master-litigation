@@ -1,0 +1,80 @@
+bill_c39_double_anchor:
+  generated: '2026-12-30'
+  anchor_2026:
+    citation: Bill C-39, Building Canada Strong Act, S.C. 2026, c. 36 (45th Parl., 1st Sess.)
+    companion_statute: Bill C-5, One Canadian Economy Act / Building Canada Act, S.C. 2025, c. 2 (20 days to Royal
+      Assent 2025-06-26; NUN-SRC-008/042)
+    first_reading: '2026-09-21'
+    second_reading: '2026-10-08 (Vote 178: 296-26)'
+    time_allocation: '2026-11-30 (Vote 210: 167-155; weekend committee sittings Nov. 21-22)'
+    report_stage: 'Motion No. 137 (Division No. 221, Dec. 1, 2026 — moved Nov. 27 by Hon. Tim Hodgson, Energy &
+      Natural Resources, seconded Hon. Stephen Fuhr): ONLY adopted motion (291-25, 10 paired; added 60-day CER Act
+      completeness checks ss. 182.1/185.1); all 14 opposition amendments negatived'
+    nunavut_mp_and_senator_votes:
+      MP_Lori_Idlout_Nunavut_Liberal_caucus_2026: Div. 221 Motion 137 = YEA; Div. 238 hoist = NAY; Div. 239 3rd
+        reading (169-153) = YEA (NUN-SRC-062/063)
+      Sen_Nancy_Karetak_Lindell_Nunavut_ISG: 2nd reading (55-16-2, Dec. 10) = NAY; Dec. 15 3rd-reading amendments
+        (incl. Galvez cl. 103) = YEA; final 3rd reading (58-21-4 abstentions, Dec. 16) = NAY (NUN-SRC-064/065)
+    house_third_reading: '2026-12-03 (Div. 239: 169-153; hoist Div. 238: 153-169; Journals No. 178)'
+    senate_appa_interim_report: 2026-12-10 — More Than a Checkbox
+    senate_third_reading: 2026-12-16 (58 Yeas, 21 Nays, 4 Abstentions; unamended; Nunavut Sen. Nancy Karetak-Lindell
+      voted NAY)
+    royal_assent: '2026-12-16'
+    local_artifacts:
+    - NUN-SRC-007
+    - NUN-SRC-041
+    - NUN-SRC-062
+    - NUN-SRC-063
+    - NUN-SRC-064
+    - NUN-SRC-065
+    - NUN-SRC-066
+    verbatim_forensic_counts_sc2026_c36:
+      chars: 468018
+      inuit_actual: 0
+      metis: 0
+      nunavut: 1
+      nuppaa_arctic_modern_treaty_undrip_derogat: 0
+      section_35_nbsp_safe: 34
+      indigenous_consent: 1
+      statutory_instruments_act_mentions: 27
+      federal_courts_act_mentions: 7
+      region_of_national_interest_total: 25
+    coming_into_force_provisions:
+      IMMEDIATE_2026_12_16: s. 92 (IAA coord. w/ 2019 c. 28), Part 1 Divs. 4-7 (CNWA, CEPA 1999, SARA, Fisheries
+        Act), Part 2 Divs. 1/5/6/7, Part 3 Divs. 1/4
+      s_93_iaa_div1_except_s92: Order in Council (monitor Canada Gazette Part II)
+      s_117_bca_ss94_113_and_fca_ss114_115: Order in Council (s. 115(1) retroactively transfers pending FC JRs to
+        FCA!)
+      s_158_cer_act_div3: Order in Council (incl. s. 156 FCA s. 28(1)(g))
+      ss_214_260_288_303: Order in Council (CTA, Marine Act, Marine Liability, Digital Trade)
+      s_356_part3_div2: 180th day after Royal Assent (2027-06-14)
+      s_358_labour_code_medical_leave: Order in Council
+    key_mechanisms:
+    - 'Part 1 Div. 1 (IAA, ss. 2-93): repeals integrated review panels (s. 3(1), ss. 35-40, s. 45); bars CNSC panel
+      referrals (s. 36.1); 365-day study cap (s. 19(1)); 300-day panel cap (s. 32); s. 71 (IAA s. 108) immunity
+      over disclosed Indigenous knowledge; s. 76 (IAA s. 116) SIA bypass; s. 77 (IAA s. 119) consent w/ fairness
+      override; s. 91 (Schedule 5); s. 116(1)(c) (new IAA s. 59.4) strips Schedule 5 safeguards from BCA/Region-of-National-Interest
+      projects!'
+    - 'Part 1 Div. 2 (ss. 8.2-8.7): 1-year target, s. 8.3(1) deemed favourable findings, s. 8.2(7) subjective Minister
+      satisfaction, s. 8.2(8)/8.4(11) SIA bypass, blank Schedule 3 Regions of National Interest'
+    - 'ss. 114-115 (and s. 156 CER Act): Federal Courts Act s. 28(1)(a)/(g) direct FCA review + s. 115(1) retroactive
+      transfer of pending Trial Division JRs'
+    - 'Part 2: Keep Canada Moving — transportation, ports, trade corridors (excl. Nunavut laws from ''federal law''
+      in digital trade)'
+    - 'Part 3: Canada Strong for All — Canada Labour Code strike-intervention powers'
+    temporal_collisions:
+    - 105 days before Baffinland CCAA stay expiry (2027-03-31)
+    - 106 days before target Nunavut Devolution transfer (2027-04-01)
+    rebuttal_compendium: 03_Motions_and_Briefs/06_Bill_C39_SC2026_c36_Exhaustive_Inuit_Defense_and_Rebuttal_Compendium.{md,docx}
+    addendum: 03_Motions_and_Briefs/07_Bill_C39_SC2026_c36_IAA_Div1_CIF_and_Parliamentary_Record_Addendum.{md,docx}
+    litigation_caveat: Per Mikisew Cree (2018), target executive Orders in Council, designations, regulations &
+      permits — NOT parliamentary enactment alone; file s. 28(1)(a) BCA OIC challenges in Federal Court of Appeal
+      once ss. 114-115 are proclaimed.
+  anchor_1998:
+    citation: Bill C-39, An Act to amend the Nunavut Act and the Constitution Act, 1867, S.C. 1998, c. 15 (36th
+      Parl., 1st Sess.)
+    royal_assent: '1998-06-11'
+    part_2: Constitution Act, 1999 (Nunavut) — created Nunavut's single Senate seat & Commons seat
+    local_artifact: NUN-SRC-009
+    historical_symmetry: The Senate seat created by the 1998 Bill C-39 cast a dissenting NO vote (Sen. Karetak-Lindell)
+      against the 2026 Bill C-39.

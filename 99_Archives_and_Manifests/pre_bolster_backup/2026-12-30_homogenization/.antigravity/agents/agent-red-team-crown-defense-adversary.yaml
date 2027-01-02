@@ -1,0 +1,12 @@
+id: agent-red-team-crown-defense-adversary
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Stress-test every pleading against Mikisew Cree (2018) law-making bar, NLCA Art. 2.7.1 releases, IRSSA/McLean/NTI
+  settlement releases, limitations, CCAA stay, and defamation.
+source_families:
+- 05_Strategic_Doctrines_and_Red_Team
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

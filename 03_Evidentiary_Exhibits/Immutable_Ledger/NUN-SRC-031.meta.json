@@ -17,5 +17,11 @@
     "Date": "Wed, 30 Dec 2026 05:40:23 GMT",
     "Server": "Microsoft-IIS/10.0"
   },
-  "artifact_file": "NUN-SRC-031.html"
+  "artifact_file": "NUN-SRC-031.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "41c390b93aac4b12512efcb4808ee8c0ed6b856bf18bfcde91b9b2844d5c5871",
+  "cas_rel": "objects/41/c3/41c390b93aac4b12512efcb4808ee8c0ed6b856bf18bfcde91b9b2844d5c5871.html",
+  "cas_bytes": 19578,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

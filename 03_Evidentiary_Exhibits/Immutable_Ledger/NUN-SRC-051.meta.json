@@ -1,6 +1,6 @@
 {
   "source_id": "NUN-SRC-051",
-  "portal_name": "Signed Federal Apology \u2014 Nunavik Qimmiit Slaughter (CIR-24-0059, 2024-11-23 PDF)",
+  "portal_name": "Signed Federal Apology — Nunavik Qimmiit Slaughter (CIR-24-0059, 2024-11-23 PDF)",
   "requested_url": "https://www.makivvik.ca/wp-content/uploads/2024/11/CIR-24-0059_Apology_Dog_Slaughter_EN_Signature.pdf",
   "final_url": "https://www.makivvik.ca/wp-content/uploads/2024/11/CIR-24-0059_Apology_Dog_Slaughter_EN_Signature.pdf",
   "http_status": 200,
@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-051.pdf",
-  "linked_vectors": "INU-VEC-0092;0093"
+  "linked_vectors": "INU-VEC-0092;0093",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "aceebb6d13699a6f7f9973e59c5bb48f05be428319bd0b1e3683816dfd2154c6",
+  "cas_rel": "objects/ac/ee/aceebb6d13699a6f7f9973e59c5bb48f05be428319bd0b1e3683816dfd2154c6.pdf",
+  "cas_bytes": 256267,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

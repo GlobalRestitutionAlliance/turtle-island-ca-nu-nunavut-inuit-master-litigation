@@ -1,6 +1,6 @@
 {
   "source_id": "NUN-SRC-065",
-  "portal_name": "Senate Debates No. 115 (Dec. 15, 2026) \u2014 Bill C-39 3rd Reading Amendments (Galvez/McCallum; Sen. Karetak-Lindell YEA)",
+  "portal_name": "Senate Debates No. 115 (Dec. 15, 2026) — Bill C-39 3rd Reading Amendments (Galvez/McCallum; Sen. Karetak-Lindell YEA)",
   "requested_url": "https://sencanada.ca/en/content/sen/chamber/451/debates/115db_2026-12-15-e",
   "final_url": "https://sencanada.ca/en/content/sen/chamber/451/debates/115db_2026-12-15-e",
   "http_status": 200,
@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F3 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-065.html",
-  "linked_vectors": "INU-VEC-0008;0243"
+  "linked_vectors": "INU-VEC-0008;0243",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3a104d3d0a53c68d1387a5af0051dd380c9c005b2e7a6df9238402b89c66ad81",
+  "cas_rel": "objects/3a/10/3a104d3d0a53c68d1387a5af0051dd380c9c005b2e7a6df9238402b89c66ad81.html",
+  "cas_bytes": 542897,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

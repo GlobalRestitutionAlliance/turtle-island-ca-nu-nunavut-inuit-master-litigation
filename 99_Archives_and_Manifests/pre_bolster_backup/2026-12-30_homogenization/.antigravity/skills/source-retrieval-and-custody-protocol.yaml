@@ -1,0 +1,6 @@
+id: source-retrieval-and-custody-protocol
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+description: Capture public primary sources with .meta.json sidecars and SHA-256 hashes under PUBLIC_CAPTURE_UNAUTHENTICATED.
+review_gate: Phase H qualified Canadian counsel required before external reliance.
+generated_at: '2026-12-30T00:55:00-05:00'

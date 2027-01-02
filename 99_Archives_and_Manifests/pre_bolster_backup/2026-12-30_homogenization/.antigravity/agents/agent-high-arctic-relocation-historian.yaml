@@ -1,0 +1,15 @@
+id: agent-high-arctic-relocation-historian
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Cross-verify 1953-1955 Inukjuak/Pond Inlet -> Resolute Bay/Grise Fiord relocation memos, broken return promises,
+  RCAP 1994 report, and 2010 apology.
+source_families:
+- LAC RG85
+- RCAP
+- Makivvik
+- QIA
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

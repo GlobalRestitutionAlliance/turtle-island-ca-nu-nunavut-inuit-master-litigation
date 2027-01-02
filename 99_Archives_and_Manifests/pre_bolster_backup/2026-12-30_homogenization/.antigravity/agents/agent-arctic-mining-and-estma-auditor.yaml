@@ -1,0 +1,15 @@
+id: agent-arctic-mining-and-estma-auditor
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Audit ESTMA mandatory payment filings and closure bonding for Agnico Eagle, B2Gold, MMG/Minmetals (Izok),
+  Orano (Kiggavik), De Beers, Glencore (Raglan), Vale (Voisey's Bay), and Teck/Cominco (Polaris).
+source_families:
+- NRCan ESTMA
+- SEDAR+
+- NIRB
+- NWB
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

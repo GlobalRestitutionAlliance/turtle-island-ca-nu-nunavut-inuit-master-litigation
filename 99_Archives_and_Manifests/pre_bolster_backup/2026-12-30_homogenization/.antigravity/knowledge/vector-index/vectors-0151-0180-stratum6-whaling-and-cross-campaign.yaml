@@ -1,0 +1,1039 @@
+vector_index:
+  campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+  stratum: S6_RED_RIVER_SCRIP
+  shard_file: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+  total_vectors: 14
+  last_updated: '2026-12-30T00:50:00-05:00'
+  status_doctrine: NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+  vectors:
+  - vector_id: INU-VEC-0151
+    vector_name: 1811 Selkirk Concession — HBC Grants 116,000 sq mi (Assiniboia) Over Métis & Cree/Ojibwe Homeland
+    historical_date: '1811-06-12'
+    year_start: 1811
+    year_end: 1812
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Corporate Land Grant Over Unceded Homeland
+    significance: CRITICAL
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Exercising its disputed 1670 Royal Charter claim, HBC granted Thomas Douglas, 5th Earl of Selkirk,
+      ~116,000 square miles (~300,000 km²) of Assiniboia in the Red River Valley for 10 shillings — establishing
+      the Red River agricultural colony directly atop Métis (la nouvelle nation), Cree, and Anishinaabe bison-hunting
+      and trade corridors without Indigenous consent.
+    actors_and_roles:
+    - name: Hudson's Bay Company (HBC)
+      category: CORPORATION_HISTORIC
+      role: Granted Assiniboia for nominal 10 shillings
+      interest: Insert agricultural buffer against rival North West Company
+    - name: Thomas Douglas, 5th Earl of Selkirk
+      category: PERSON_CORPORATE
+      role: Scottish aristocratic colonizer & major HBC shareholder
+      interest: Resettle evicted Highland crofters onto Indigenous plains
+    - name: Red River Métis, Cree & Anishinaabe Nations
+      category: INDIGENOUS_COMMUNITY
+      role: Dispossessed unconsulted inhabitants
+      interest: Defend bison/pemmican economy & homeland
+    follow_the_money: Nominal 10-shilling fee transferred ~300,000 km² (subject to Selkirk supplying HBC laborers)
+      — classic colonial paper title arbitrage!
+    motive_and_quid_pro_quo: Weaponized settlement to choke the Montreal-based North West Company's pemmican supply
+      chain — directly triggering the Pemmican War and Seven Oaks (1816)!
+    beneficiaries_and_losers:
+      winners:
+      - HBC strategic monopoly & Selkirk estate
+      losers:
+      - Red River Métis, Cree & Ojibwe displaced from ancestral plains corridor
+      successor_beneficiaries:
+      - Modern Manitoba/North Dakota/Minnesota private-property grid
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter
+      - 1783 North West Company
+      aftermath:
+      - 1814 Pemmican Proclamation
+      - 1816 Battle of Seven Oaks
+      - 1817 Selkirk Treaty
+      modern_successors:
+      - Earliest large-scale agrarian corporate dispossession of Métis homeland
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0152
+    - INU-VEC-0153
+    - INU-VEC-0163
+    - INU-VEC-0190
+    - INU-VEC-0198
+    primary_source: HBCA Selkirk Concession (June 12, 1811) (PENDING_CAPTURE)
+    corroborating_sources: Indigenous Peoples Atlas of Canada; The Canadian Encyclopedia
+    source_families:
+    - corporate_record
+    - archive_record
+    - indigenous_submission
+    citation: Grant of Assiniboia by Hudson's Bay Company to Earl of Selkirk (June 12, 1811) (HBCA, PENDING_CAPTURE).
+    evidence_hook: HBCA archival charter grant (ancient-document rule, FRE 803(16) analogue); nemo dat title-chain
+      exhibit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0152
+    vector_name: 1814 Pemmican Proclamation & Pemmican War (Miles Macdonell Embargo)
+    historical_date: '1814-01-08'
+    year_start: 1814
+    year_end: 1816
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Economic Embargo & Colonial Conflict
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: On January 8, 1814, Assiniboia Governor Miles Macdonell issued the Pemmican Proclamation banning
+      all export of pemmican and provisions from Red River for one year — criminalizing the core Métis trade commodity
+      supplying northern NWC fur brigades and sparking the Pemmican War.
+    actors_and_roles:
+    - name: Miles Macdonell (Governor of Assiniboia / HBC-Selkirk)
+      category: PERSON_POLITICAL
+      role: Issued export embargo backing Selkirk Colony
+      interest: Starve NWC transport brigades & feed colonists
+    - name: Red River Métis Free Traders & Bison Hunters
+      category: INDIGENOUS_COMMUNITY
+      role: Core economic producers targeted by embargo
+      interest: Defend sovereign trade & food economy
+    - name: North West Company (NWC)
+      category: CORPORATION_HISTORIC
+      role: Major buyer of Métis pemmican
+      interest: Break HBC blockade of Athabasca brigades
+    follow_the_money: Direct state-like corporate embargo seizing economic surplus of Métis bison-pemmican economy
+      (no statutory parliamentary authority in Assiniboia!).
+    motive_and_quid_pro_quo: Prototype of colonial regulatory decrees criminalizing Indigenous trade to serve corporate
+      monopolies (compare 1885 permit system & modern regulatory preemption).
+    beneficiaries_and_losers:
+      winners:
+      - Selkirk/HBC colony supply priority
+      losers:
+      - Métis producers & traders facing seizure of pemmican stores
+      successor_beneficiaries:
+      - 1816 Battle of Seven Oaks
+    timeline_links:
+      antecedents:
+      - 1811 Selkirk Concession
+      aftermath:
+      - 1816 Battle of Seven Oaks (June 19, 1816)
+      modern_successors:
+      - Economic-warfare node in Métis-HBC continuum
+    linked_vectors:
+    - INU-VEC-0151
+    - INU-VEC-0153
+    - INU-VEC-0198
+    primary_source: HBCA / Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Métis Museum
+    source_families:
+    - corporate_record
+    - archive_record
+    citation: Pemmican Proclamation (Jan. 8, 1814) (HBCA, PENDING_CAPTURE).
+    evidence_hook: HBCA/Assiniboia proclamation record (ancient-document rule); demonstrates extra-parliamentary
+      corporate embargo.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0153
+    vector_name: Battle of Seven Oaks (La Grenouillère, June 19, 1816) — Birth of Métis Nation Flag
+    historical_date: '1816-06-19'
+    year_start: 1816
+    year_end: 1816
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Armed Resistance / Nationhood Milestone
+    significance: CRITICAL
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: On June 19, 1816, Métis horsemen led by Cuthbert Grant flying the blue-and-white infinity flag
+      clashed with HBC Governor Robert Semple's armed party intercepting pemmican carts at Seven Oaks — killing
+      21 HBC/colonist personnel (incl. Semple) and 1 Métis fighter. Marks the decisive public emergence of Métis
+      national self-consciousness ('la nouvelle nation') defending economic sovereignty against corporate-colonial
+      monopoly.
+    actors_and_roles:
+    - name: Cuthbert Grant & Métis Brigades
+      category: PERSON_INDIGENOUS
+      role: Captain of the Métis defending trade corridor
+      interest: Assert Métis nationhood & free trade
+    - name: Robert Semple (Governor of Rupert's Land, HBC)
+      category: PERSON_CORPORATE
+      role: Led armed confrontation against Métis party
+      interest: Enforce HBC charter monopoly
+    - name: North West Company & HBC
+      category: CORPORATION_HISTORIC
+      role: Corporate rivals escalating armed conflict
+      interest: Control continental fur trade
+    follow_the_money: Violent clash pushed British Parliament to intervene and force the 1821 HBC-NWC merger.
+    motive_and_quid_pro_quo: HBC later co-opted Cuthbert Grant as 'Warden of the Plains' — early example of colonial
+      elite co-optation post-conflict.
+    beneficiaries_and_losers:
+      winners:
+      - Historic assertion of Métis national identity & infinity flag
+      losers:
+      - 22 dead; subsequent Selkirk military occupation & trials
+      successor_beneficiaries:
+      - June 19 commemorative day of Métis Nation sovereignty
+    timeline_links:
+      antecedents:
+      - 1811 Selkirk Grant
+      - 1814 Pemmican Proclamation
+      aftermath:
+      - 1817 Selkirk Treaty
+      - 1821 HBC-NWC Forced Merger
+      modern_successors:
+      - Core nationhood node anchoring sister Métis repo
+    linked_vectors:
+    - INU-VEC-0151
+    - INU-VEC-0152
+    - INU-VEC-0154
+    - INU-VEC-0163
+    - INU-VEC-0198
+    primary_source: Archives of Manitoba / HBCA; Coltman Commission Report (1818) (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Métis Nation
+    source_families:
+    - commission_report
+    - archive_record
+    - oral_history
+    citation: Coltman Commission Report on Seven Oaks (1818) (PENDING_CAPTURE).
+    evidence_hook: Coltman Commission Report (1818) & HBCA/oral history (Delgamuukw parity); foundational Métis
+      sovereignty exhibit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0154
+    vector_name: 1821 HBC–NWC Forced Merger & 1849 R. v. Guillaume Sayer ('Le commerce est libre!')
+    historical_date: 1821-03-26 to 1849-05-17
+    year_start: 1821
+    year_end: 1849
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Corporate Monopoly Consolidation & Resistance
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: In 1821, the British Crown coerced a merger of HBC and NWC under the Fur Trade Act (1821), restoring
+      an unchallenged continental monopoly under Governor George Simpson — laying off hundreds of Métis/voyageur
+      families! Decades of resistance culminated in May 1849 when Métis trader Guillaume Sayer was convicted of
+      illegal fur trading yet released with zero penalty before an armed Métis crowd shouting 'Le commerce est libre!'
+      — effectively breaking HBC's trade monopoly 20 years before the Deed of Surrender.
+    actors_and_roles:
+    - name: British Parliament (Fur Trade Act, 1821)
+      category: GOVERNMENT_IMPERIAL
+      role: Enforced corporate merger
+      interest: End bloodshed while preserving British fur empire
+    - name: Sir George Simpson (HBC Governor-in-Chief)
+      category: PERSON_CORPORATE
+      role: Consolidated monopoly, cut posts & Métis employment
+      interest: Maximize London shareholder dividends
+    - name: Guillaume Sayer & Red River Métis Free Traders
+      category: INDIGENOUS_COMMUNITY
+      role: Forced de facto collapse of HBC trade monopoly (1849)
+      interest: Free trade & economic survival
+    follow_the_money: Consolidated HBC monopoly generated peak 19th-century dividends while displacing redundant
+      Métis workers into Red River bison hunts & settlements.
+    motive_and_quid_pro_quo: Corporate rationalization directly created the consolidated Red River Métis polity
+      that resisted Canada in 1869!
+    beneficiaries_and_losers:
+      winners:
+      - HBC shareholders (1821-1849); Métis free-trade victory (1849)
+      losers:
+      - Displaced NWC Métis/voyageur families across Athabasca & Red River
+      successor_beneficiaries:
+      - 1869-1870 Red River Resistance; 2025 HBC CCAA end of lineage
+    timeline_links:
+      antecedents:
+      - 1816 Seven Oaks
+      - 1783 NWC
+      aftermath:
+      - 1849 Sayer Trial
+      - 1863 IFS buyout
+      - 1869-1870 Deed of Surrender
+      modern_successors:
+      - Corporate monopoly -> workforce displacement -> political resistance arc
+    linked_vectors:
+    - INU-VEC-0063
+    - INU-VEC-0078
+    - INU-VEC-0122
+    - INU-VEC-0153
+    - INU-VEC-0155
+    - INU-VEC-0190
+    - INU-VEC-0198
+    - INU-VEC-0221
+    primary_source: An Act for Regulating the Fur Trade, 1821 (1 & 2 Geo. 4, c. 66); HBCA (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia (Sayer Trial, 1849)
+    source_families:
+    - statute
+    - corporate_record
+    - judicial_docket
+    citation: Fur Trade Act, 1821 (U.K.), 1 & 2 Geo. 4, c. 66; R. v. Guillaume Sayer (Assiniboia Gen. Q. Ct., May
+      17, 1849).
+    evidence_hook: Judicial notice of UK Fur Trade Act, 1821 & historical Assiniboia court docket (R. v. Sayer,
+      1849).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0155
+    vector_name: 1869-1870 Red River Resistance — Louis Riel, Provisional Government & Manitoba Act, 1870
+    historical_date: 1869-10 to 1870-07
+    year_start: 1869
+    year_end: 1870
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Constitutional Resistance & Founding Treaty-Statute
+    significance: CRITICAL
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Outraged by Canada's unconsented purchase of Rupert's Land and unauthorized Dominion land surveyors
+      entering river lots, Red River Métis led by Louis Riel stopped Governor-designate William McDougall, formed
+      the National Committee and Provisional Government of Assiniboia, drafted the List of Rights, and forced Ottawa
+      to negotiate the *Manitoba Act, 1870* (May 12, 1870, 33 Vict., c. 3) — guaranteeing 1.4 million acres for
+      Métis children (s. 31), existing river-lot titles (s. 32), French language, and Catholic schools. Canada followed
+      immediately with the Wolseley military expedition (Reign of Terror driving Métis westward!).
+    actors_and_roles:
+    - name: Louis Riel & Provisional Government of Assiniboia
+      category: PERSON_INDIGENOUS
+      role: Negotiated Manitoba's entry into Confederation
+      interest: Protect Métis land, language, faith & self-governance
+    - name: Government of Canada (Sir John A. Macdonald / Cartier)
+      category: GOVERNMENT_CANADA
+      role: Enacted Manitoba Act then dispatched Wolseley troops
+      interest: Secure West & neutralize Métis leverage
+    - name: Thomas Scott & Canadian Party (John Schultz)
+      category: PERSON_POLITICAL
+      role: Orangist expansionist faction opposing Métis rights
+      interest: Annex Red River for Ontario settlers
+    - name: Col. Garnet Wolseley Expedition (1870)
+      category: MILITARY_ALLIED
+      role: 1,200-man military force occupying Red River
+      interest: Suppress Métis; enabled settler-mob terror against Métis
+    follow_the_money: Manitoba Act s. 31 promised **1.4 million acres** (566,560 ha) to Métis children — subsequently
+      delayed/eroded until speculators captured bulk value (see INU-VEC-0157 & 2013 SCC 14!).
+    motive_and_quid_pro_quo: Text-book 'negotiate under duress, breach after troops arrive' statecraft — parallels
+      broken 1953 High Arctic 2-year return promise & NLCA Art. 23 under-implementation!
+    beneficiaries_and_losers:
+      winners:
+      - Dominion of Canada gaining Manitoba & transcontinental corridor
+      losers:
+      - Red River Métis driven westward by Wolseley terror, land delays & scrip fraud
+      successor_beneficiaries:
+      - 2013 Manitoba Metis Federation v. Canada (2013 SCC 14) declaring s. 31 Honour-of-the-Crown breach!
+    timeline_links:
+      antecedents:
+      - 1869-1870 Deed of Surrender (£300K)
+      aftermath:
+      - 1870-1885 Scrip fraud & westward diaspora
+      - 1885 North-West Resistance
+      modern_successors:
+      - Direct constitutional precursor to 2013 SCC 14 & Bill C-53
+    linked_vectors:
+    - INU-VEC-0016
+    - INU-VEC-0019
+    - INU-VEC-0058
+    - INU-VEC-0122
+    - INU-VEC-0154
+    - INU-VEC-0156
+    - INU-VEC-0157
+    - INU-VEC-0158
+    - INU-VEC-0163
+    primary_source: Manitoba Act, 1870, S.C. 1870, c. 3 (Justice Laws Canada)
+    corroborating_sources: 2013 SCC 14 factual record; LAC RG10/RG15
+    source_families:
+    - constitution
+    - statute
+    - judicial_docket
+    citation: Manitoba Act, 1870, 33 Vict., c. 3 (Can.), ss. 31-32 (constitutionalized 1871).
+    evidence_hook: Targeted at NUN-SRC-020.
+    source_artifact_id: NUN-SRC-020
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0156
+    vector_name: Numbered Treaties 1-11 (1871-1921) — Prairie & Northern Boundary Overlap with Métis & Inuit
+    historical_date: 1871-1921
+    year_start: 1871
+    year_end: 1921
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Historic Treaty Series
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Between 1871 and 1921, Canada executed Numbered Treaties 1 through 11 across the former Rupert's
+      Land and North-Western Territory — extinguishing First Nations title claims selectively along agricultural,
+      rail, oil, and mineral corridors (notably Treaty 8 in 1899 for Klondike/Athabasca and Treaty 11 in 1921 for
+      Imperial Oil's Norman Wells oil discovery!), while routing Métis simultaneously into separate Scrip Commissions
+      and leaving Arctic Inuit entirely outside the treaty system.
+    actors_and_roles:
+    - name: Government of Canada (Treaty Commissioners)
+      category: GOVERNMENT_CANADA
+      role: Negotiated land-cession treaties on asymmetric famine terms
+      interest: Satisfy 1870 Term 14 as resources/rails demanded
+    - name: First Nations Treaty Signatories (Cree, Anishinaabe, Dene, Nakoda, etc.)
+      category: INDIGENOUS_COMMUNITY
+      role: Entered nation-to-nation treaties under bison-collapse pressure
+      interest: Secure survival, annuities, hunting rights, schools
+    - name: Imperial Oil (Norman Wells, Treaty 11 catalyst)
+      category: CORPORATION_EXTRACTIVE
+      role: 1920 oil strike triggering Treaty 11 urgency
+      interest: Secure legal certainty for Arctic/Mackenzie oil
+    follow_the_money: Trivial $5 annual annuities exchanged for millions of km² of resource-rich territory (now
+      worth trillions in cumulative extraction!). Compare 2024 Restoule SCC 27 augmentation ruling.
+    motive_and_quid_pro_quo: 'Differential colonial sorting: First Nations -> Numbered Treaties/Indian Act; Métis
+      -> Scrip; Inuit -> left untreatied until 1975-1993!'
+    beneficiaries_and_losers:
+      winners:
+      - Canadian Treasury, railroads, mining/oil majors (Imperial Oil)
+      losers:
+      - Treaty nations denied promised equitable partnership; Métis excluded from Treaty 8/11 land bases
+      successor_beneficiaries:
+      - Modern treaty-interpretation, adhesion & specific-claim dockets
+    timeline_links:
+      antecedents:
+      - 1870 Rupert's Land Order Term 14
+      aftermath:
+      - 1920-1921 Norman Wells / Treaty 11
+      - 1930 NRTAs
+      modern_successors:
+      - Shows unified resource-driven trigger across Treaties 8, 11, JBNQA & Bill C-39
+    linked_vectors:
+    - INU-VEC-0019
+    - INU-VEC-0123
+    - INU-VEC-0133
+    - INU-VEC-0155
+    - INU-VEC-0157
+    - INU-VEC-0199
+    primary_source: CIRNAC Historic Treaty Texts (Treaties 1-11) (PENDING_CAPTURE)
+    corroborating_sources: Restoule (2024 SCC 27); LAC RG10
+    source_families:
+    - treaty_record
+    - government_archive
+    citation: Treaties 1 through 11 (1871-1921) — text archive PENDING_CAPTURE.
+    evidence_hook: Official historic Treaty Texts (Treaties 1-11; Canada Evidence Act s. 24); purposive interpretation
+      per Restoule (2024).
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0157
+    vector_name: Métis Scrip Commissions (1873-1920s) — Systemic Speculator Fraud & Forged Powers of Attorney
+    historical_date: 1873-1920s
+    year_start: 1873
+    year_end: 1924
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Financialized Land Dispossession
+    significance: CRITICAL
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Rather than recognizing collective Métis title, Canada deployed traveling 'Half-Breed Scrip Commissions'
+      issuing transferable bearer-like certificates redeemable for Dominion land (e.g., 160 or 240 acres) or cash
+      ($160/$240). Predatory land speculators, lawyers, bankers, and politicians trailed every commission — buying
+      scrip for pennies on the dollar from destitute families, deploying forged powers of attorney, impersonators,
+      and bank credit lines — stripping Métis of millions of acres across MB, SK, AB, and NWT!
+    actors_and_roles:
+    - name: Department of the Interior (Dominion Lands Branch)
+      category: GOVERNMENT_CANADA
+      role: Designed transferable bearer scrip knowing speculators trailed commissions
+      interest: Extinguish Métis Aboriginal title cheaply & individually
+    - name: Scrip Speculators, Syndicate Lawyers & Chartered Banks
+      category: CORPORATION_FINANCE
+      role: Purchased scrip at steep discounts & forged assignments
+      interest: Capture Prairie agricultural/timber/mineral land windfall
+    - name: Métis Scrip Claimants (MB, SK, AB, NWT)
+      category: INDIGENOUS_COMMUNITY
+      role: Dispossessed of collective land base
+      interest: Poverty, westward flight, Road Allowance squatting
+    follow_the_money: Massive wealth transfer from Métis families to settler land syndicates & banks (exact aggregate
+      acreage & speculator profit ratio PENDING_PRIMARY_SOURCE LAC RG15 audit!). Compare 1.4M acres in MB alone!
+    motive_and_quid_pro_quo: 'Deliberate design flaw: issuing *transferable* bearer scrip rather than *inalienable*
+      collective title guaranteed rapid speculator capture (as Parliament itself had been warned!).'
+    beneficiaries_and_losers:
+      winners:
+      - Land syndicates, railway-adjacent speculators, charter banks financing scrip buyouts
+      losers:
+      - Intergenerational landlessness across Prairie & Northern Métis
+      successor_beneficiaries:
+      - Ongoing *MMF*/MN-S/MNA treaty & scrip-fraud litigation
+    timeline_links:
+      antecedents:
+      - 1870 Manitoba Act s. 31
+      - 1872 Dominion Lands Act
+      aftermath:
+      - 1885 North-West Resistance
+      - 1886+ Road Allowance People
+      - 2013 SCC 14
+      modern_successors:
+      - Follow-the-money archetype linking colonial land law to modern banking
+    linked_vectors:
+    - INU-VEC-0058
+    - INU-VEC-0134
+    - INU-VEC-0155
+    - INU-VEC-0156
+    - INU-VEC-0158
+    - INU-VEC-0160
+    - INU-VEC-0163
+    - INU-VEC-0226
+    primary_source: LAC RG15 (Dept. of the Interior Scrip Records); 2013 SCC 14 (PENDING_CAPTURE)
+    corroborating_sources: RCAP Vol. 4 (Métis); Frank Tough / Augustus scholarship
+    source_families:
+    - government_archive
+    - judicial_docket
+    - commission_report
+    citation: LAC RG15 Series D-II-8-b/c (Half-Breed Scrip Affidavits & Registers) (PENDING_CAPTURE).
+    evidence_hook: Sister-repo centerpiece; exact total acreage figures verified only against RG15 audits.
+    source_artifact_id: NUN-SRC-001
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: 652286b17bbecc9c1c5a1c95a9e2c9641e6f9d4db934d02a1b3e92fc5e1e894c
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-001.html
+    source_artifact_url: https://www.canada.ca/en/library-archives.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0158
+    vector_name: 1873 NWMP Creation & 1885 North-West Resistance — Batoche, CPR Bailout & Louis Riel Execution
+    historical_date: 1873 to 1885-11-16
+    year_start: 1873
+    year_end: 1885
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Military Suppression & Corporate Railway Bailout
+    significance: CRITICAL
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Ottawa created the paramilitary North-West Mounted Police (1873) to enforce Crown control. When
+      ignored Métis/First Nations grievances over failing scrip, disappearing bison, and starvation erupted in the
+      1885 North-West Resistance (Louis Riel, Gabriel Dumont, Duck Lake, Fish Creek, Batoche May 9-12, 1885), PM
+      Macdonald rushed ~8,000 militia troops west on the nearly bankrupt **Canadian Pacific Railway (CPR)** — explicitly
+      saving the CPR from insolvency via federal war loans! Ended with Louis Riel's execution for high treason (Nov.
+      16, 1885, Regina), mass hanging of 8 First Nations men at Battleford (Nov. 27, 1885), and imprisonment of
+      Big Bear & Poundmaker.
+    actors_and_roles:
+    - name: Louis Riel & Gabriel Dumont (Provisional Govt of Saskatchewan)
+      category: PERSON_INDIGENOUS
+      role: Leaders defending Métis/Indigenous land & treaty rights
+      interest: Force Crown response to neglected petitions
+    - name: Big Bear (Mistahimaskwa) & Poundmaker (Pîhtokahanapiwiyin)
+      category: PERSON_INDIGENOUS
+      role: Cree leaders wrongfully convicted post-1885
+      interest: Defend starving treaty peoples
+    - name: Government of Canada (PM John A. Macdonald) & NWMP / Militia
+      category: GOVERNMENT_CANADA
+      role: Crushed resistance; executed Riel & 8 First Nations men
+      interest: Secure West for settler capitalism & save CPR
+    - name: Canadian Pacific Railway (CPR Syndicate — George Stephen, Donald Smith/Strathcona)
+      category: CORPORATION_LOGISTICS
+      role: Near-bankrupt railway saved by 1885 military-transport bailout
+      interest: Monetize 25M-acre land grant + $25M cash subsidy
+    follow_the_money: CPR had already received $25M cash + 25M acres of Prairie land (taken from Indigenous nations!)
+      — 1885 military deployment justified final emergency parliamentary rescue loan keeping CPR solvent! (Exact
+      1885 loan figure verify on Hansard during Phase G.)
+    motive_and_quid_pro_quo: 'Direct state-corporate synergy: crushing Indigenous resistance rescued Canada''s flagship
+      private railway syndicate while clearing the Plains for European settlement!'
+    beneficiaries_and_losers:
+      winners:
+      - CPR Syndicate (incl. Donald Smith, ALSO HBC Governor!), Canadian banks, settler land grantees
+      losers:
+      - Métis & Cree nations — executions, mass dispossession, starvation, trauma
+      successor_beneficiaries:
+      - Modern CPR/CPKC railway wealth rooted in 1885 military-colonial land clearance
+    timeline_links:
+      antecedents:
+      - 1870 Manitoba Act
+      - 1873-1885 Scrip & Starvation Policies
+      aftermath:
+      - 1885 Pass System
+      - 1886+ Métis Road Allowance People
+      modern_successors:
+      - 'Textbook follow-the-money nexus: Donald Smith = BOTH HBC AND CPR!'
+    linked_vectors:
+    - INU-VEC-0122
+    - INU-VEC-0155
+    - INU-VEC-0157
+    - INU-VEC-0159
+    - INU-VEC-0160
+    - INU-VEC-0163
+    - INU-VEC-0221
+    - INU-VEC-0241
+    primary_source: State Trials / R. v. Riel (1885); LAC RG10/RG15 (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; RCAP; Historical CPR parliamentary debates
+    source_families:
+    - judicial_docket
+    - parliamentary_record
+    - government_archive
+    citation: The Queen v. Louis Riel (NWT Stipendiary Magistrate's Court, Regina, July-Aug. 1885; executed Nov.
+      16, 1885) (verify official reporter cite during Phase G).
+    evidence_hook: 'Note extraordinary corporate interlock: Donald Smith (Lord Strathcona) linking HBC + Bank of
+      Montreal + CPR!'
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0159
+    vector_name: 1885 Unlawful Pass System & Starvation-as-Coercion Policy on the Plains
+    historical_date: 1885-1940s
+    year_start: 1885
+    year_end: 1941
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Unlawful Movement Restriction
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Immediately after 1885, Ottawa imposed the extra-statutory **Pass System** (never enacted by Parliament!),
+      prohibiting First Nations residents from leaving reserves without a written Indian Agent pass — enforced by
+      NWMP/RCMP for ~60 years to prevent alliance-building, restrict commerce, and isolate parents from residential-school
+      children.
+    actors_and_roles:
+    - name: Department of Indian Affairs (Hayter Reed, Edgar Dewdney, John A. Macdonald)
+      category: GOVERNMENT_CANADA
+      role: Authorized extra-legal Pass System
+      interest: Control Indigenous movement & prevent coalition resistance
+    - name: NWMP / RCMP
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Enforced passes despite knowing no statute authorized them
+      interest: Suppress mobility
+    - name: Prairie First Nations & Interconnected Métis Kin
+      category: INDIGENOUS_COMMUNITY
+      role: Confined/separated illegally
+      interest: Lost livelihoods, family visits, and political solidarity
+    follow_the_money: Economic suppression barred Indigenous farmers from marketing grain/cattle off-reserve (paired
+      with 1881 Peasant Farming / Permit System) — eliminating Indigenous competition against white settlers!
+    motive_and_quid_pro_quo: Documented proof that Ottawa knowingly deployed *ultra vires* policing orders when
+      Parliament wouldn't pass them — direct precedent for scrutinizing executive overreach under Bill C-39!
+    beneficiaries_and_losers:
+      winners:
+      - Settler farmers shielded from Indigenous market competition
+      losers:
+      - Intergenerational economic sabotage & criminalized mobility
+      successor_beneficiaries:
+      - Direct historical analogue for *ultra vires* executive-order scrutiny
+    timeline_links:
+      antecedents:
+      - 1876 Indian Act
+      - 1885 Batoche
+      aftermath:
+      - 60-year enforcement through 1940s
+      modern_successors:
+      - Demonstrates pattern of illegal administrative control backed by RCMP
+    linked_vectors:
+    - INU-VEC-0125
+    - INU-VEC-0158
+    primary_source: LAC RG10 Pass System records (PENDING_CAPTURE)
+    corroborating_sources: TRC Final Report; Sarah Carter scholarship; Pass System documentary
+    source_families:
+    - government_archive
+    - commission_report
+    - academic_policy
+    citation: Dept. of Indian Affairs Pass System circulars (1885-1940s, LAC RG10, PENDING_CAPTURE).
+    evidence_hook: LAC RG10 official departmental circulars; proves knowingly ultra vires extra-statutory Pass System
+      enforcement.
+    source_artifact_id: NUN-SRC-001
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: 652286b17bbecc9c1c5a1c95a9e2c9641e6f9d4db934d02a1b3e92fc5e1e894c
+    source_artifact_file: 03_Evidentiary_Exhibits/Immutable_Ledger/NUN-SRC-001.html
+    source_artifact_url: https://www.canada.ca/en/library-archives.html
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0160
+    vector_name: 1886-1920s Métis 'Road Allowance People' — Dispossessed Landless Diaspora
+    historical_date: 1886-1938
+    year_start: 1886
+    year_end: 1938
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Structural Dispossession
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Stripped of land through scrip fraud and post-1885 suppression, thousands of Métis families squatted
+      in tar-paper shacks along Crown survey road allowances (the 66-foot Crown strips bordering settler farms)
+      across Saskatchewan, Manitoba, and Alberta — barred from public schools (taxpayer-only rules!), denied municipal
+      services, and repeatedly evicted.
+    actors_and_roles:
+    - name: Federal & Provincial/Municipal Governments
+      category: GOVERNMENT_CANADA
+      role: Denied school/land access & enforced evictions
+      interest: Marginalize unlanded Métis
+    - name: Métis 'Road Allowance' Families
+      category: INDIGENOUS_COMMUNITY
+      role: Forced onto Crown road strips
+      interest: Survival, cohesion, Michif preservation
+    follow_the_money: Zero property base, zero public-school access, zero capital accumulation across two to three
+      generations — structural poverty engineered directly by scrip dispossession.
+    motive_and_quid_pro_quo: Visual proof of how paper-title dispossession converts self-sufficient bison/trade
+      nations into marginalized squatter populations within one generation.
+    beneficiaries_and_losers:
+      winners:
+      - Settler landowners farming expropriated river lots/scrip tracts
+      losers:
+      - Generational Métis displacement & exclusion from public education
+      successor_beneficiaries:
+      - 1938 Alberta Métis Betterment Act; modern urban/rural Métis poverty gaps
+    timeline_links:
+      antecedents:
+      - 1873-1920s Scrip Fraud
+      - 1885 Batoche
+      aftermath:
+      - 1938 Ewing Commission / Alberta Act
+      modern_successors:
+      - Intergenerational damages causal-chain exhibit
+    linked_vectors:
+    - INU-VEC-0134
+    - INU-VEC-0157
+    - INU-VEC-0158
+    primary_source: Maria Campbell / Gabriel Dumont Institute / RCAP Vol. 4 (PENDING_CAPTURE)
+    corroborating_sources: LAC; Métis Museum
+    source_families:
+    - oral_history
+    - commission_report
+    - academic_policy
+    citation: RCAP Vol. 4, Ch. 5 (Métis Perspectives) & Métis Road Allowance archives (PENDING_CAPTURE).
+    evidence_hook: RCAP Vol. 4 & Métis oral-history corpus (Delgamuukw parity); intergenerational damages causation
+      exhibit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0161
+    vector_name: Commercial Arctic Whaling Stations (1820s-1910s) — Kekerten, Blacklead Island & Herschel Island
+    historical_date: 1820-1915
+    year_start: 1820
+    year_end: 1915
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Extractive Ecological Collapse & Epidemics
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Arctic_Mining_CCAA
+    description: Scottish, British, and American commercial whaling fleets operated year-round shore stations inside
+      Inuit waters — notably Kekerten and Blacklead Island (Cumberland Sound, Baffin Island) and Herschel Island
+      (Beaufort Sea/Inuvialuit). Commercial whaling devastated bowhead-whale populations, imported fatal epidemics
+      (measles, influenza, TB, STIs) triggering severe demographic collapse (e.g., Sadlermiut extinction 1902-1903!),
+      and introduced wage/goods dependency before crashing in the early 1900s.
+    actors_and_roles:
+    - name: Scottish/Dundee, British & New England Whaling Fleets
+      category: CORPORATION_EXTRACTIVE
+      role: Extracted bowhead whale oil & baleen
+      interest: Industrial-era lubricant & fashion profits
+    - name: Cumberland Sound & Herschel Island Inuit
+      category: INDIGENOUS_COMMUNITY
+      role: Recruited as hunters/guides/labor; decimated by epidemics
+      interest: Demographic & subsistence crisis
+    - name: NWMP (posted Herschel Island 1903)
+      category: AGENCY_LAW_ENFORCEMENT
+      role: Deployed to tax/assert sovereignty over American whalers
+      interest: Claim Beaufort Sea for Canada
+    follow_the_money: Huge transatlantic oil/baleen profits remitted to Dundee, London, and New Bedford — zero resource
+      royalty paid to Inuit!
+    motive_and_quid_pro_quo: First industrialized resource boom-and-bust inside the Canadian Arctic — exact ecological-epidemic
+      template preceding modern mining!
+    beneficiaries_and_losers:
+      winners:
+      - Scottish/American whaling owners & industrial cities
+      losers:
+      - Inuit demographic catastrophe (Sadlermiut extinction 1902-03!) & bowhead collapse
+      successor_beneficiaries:
+      - Transition into 1920s-1940s HBC white-fox fur monopoly
+    timeline_links:
+      antecedents:
+      - 1818-1820s Royal Navy/Ross/Parry Arctic mapping
+      aftermath:
+      - 1903 Herschel Island NWMP post
+      - 1920s HBC monopoly
+      modern_successors:
+      - Pre-mining Arctic extractive-boom-bust baseline
+    linked_vectors:
+    - INU-VEC-0127
+    - INU-VEC-0130
+    - INU-VEC-0137
+    - INU-VEC-0162
+    - INU-VEC-0192
+    - INU-VEC-0200
+    - INU-VEC-0237
+    - INU-VEC-0240
+    primary_source: Parks Canada / Nunavut Heritage / Canadian Encyclopedia (PENDING_CAPTURE)
+    corroborating_sources: Kekerten Territorial Park archives; Herschel Island Qikiqtaruk records
+    source_families:
+    - government_archive
+    - academic_policy
+    - oral_history
+    citation: Arctic whaling station & Sadlermiut demographic records (PENDING_PRIMARY_SOURCE).
+    evidence_hook: Arctic whaling logbooks, Parks Canada & demographic records; pre-mining extractive-impact baseline.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0162
+    vector_name: HBC–Revillon Frères Arctic Competition & Post Expansion (1903-1936)
+    historical_date: 1903-1936
+    year_start: 1903
+    year_end: 1936
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Corporate Fur Monopoly Consolidation
+    significance: MEDIUM
+    stratum: S6_RED_RIVER_SCRIP
+    sector: HBC_Corporate_Succession
+    description: French fur house Revillon Frères entered Hudson Bay/Eastern Arctic in 1903 to challenge HBC; HBC
+      responded by opening dense Arctic trading posts across Baffin, Kivalliq, and Kitikmeot, reshaping Inuit seasonal
+      movements around post locations — then acquired controlling stake / absorbed Revillon's Canadian operations
+      (1926/1936) to lock in monopsony pricing!
+    actors_and_roles:
+    - name: Hudson's Bay Company (HBC)
+      category: CORPORATION_HISTORIC
+      role: Bought out French competitor to restore monopsony
+      interest: Capture Arctic white-fox fur trade
+    - name: Revillon Frères
+      category: CORPORATION_HISTORIC
+      role: French rival absorbed by HBC
+      interest: Monetize buyout
+    - name: Eastern Arctic Inuit
+      category: INDIGENOUS_COMMUNITY
+      role: Tethered to post locations & debt
+      interest: Vulnerability to 1930s crash
+    follow_the_money: Monopsony elimination depressed prices paid to Inuit trappers just before the Great Depression.
+    motive_and_quid_pro_quo: Demonstrates how corporate M&A directly drives geographic settlement patterns in the
+      Arctic.
+    beneficiaries_and_losers:
+      winners:
+      - HBC post-1926/1936 consolidated fur monopsony
+      losers:
+      - Inuit trappers losing competitive fur pricing
+      successor_beneficiaries:
+      - 1930s depression relief crisis -> 1939 Re Eskimos
+    timeline_links:
+      antecedents:
+      - 1820s-1910s whaling transition
+      aftermath:
+      - 1939 Re Eskimos
+      modern_successors:
+      - Corporate consolidation link
+    linked_vectors:
+    - INU-VEC-0130
+    - INU-VEC-0161
+    primary_source: HBCA / Archives of Manitoba (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia
+    source_families:
+    - corporate_record
+    - archive_record
+    citation: HBC-Revillon Frères acquisition files (1926/1936, HBCA — PENDING_CAPTURE).
+    evidence_hook: HBCA corporate acquisition ledgers (business/ancient-document record); monopsony pricing proof.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0163
+    vector_name: 1817 Selkirk Treaty (Chief Peguis) & 1872 Dominion Lands Act — Settler Grid Over Indigenous Lands
+    historical_date: 1817-07-18 to 1872-04-14
+    year_start: 1817
+    year_end: 1872
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: Treaty & Survey Dispossession Instruments
+    significance: HIGH
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Metis_Origin_Scrip
+    description: Following Seven Oaks (1816), Lord Selkirk signed the **1817 Selkirk Treaty** with Cree and Anishinaabe
+      leaders (incl. Chief Peguis) — exchanging 100 lbs of tobacco annually per nation for Red/Assiniboine riverbanks,
+      yet **ignoring Métis** occupants! Five decades later, Canada's **Dominion Lands Act, 1872** (35 Vict., c.
+      23) carved the West into 160-acre rectangular homestead grids over traditional Métis river lots — fueling
+      the exact survey panic that sparked 1869 and 1885!
+    actors_and_roles:
+    - name: Lord Selkirk / HBC & Chief Peguis (Saulteaux/Cree)
+      category: PERSON_INDIGENOUS
+      role: Negotiated 1817 riverfront lease/treaty
+      interest: Peaceful coexistence vs. colonial permanence
+    - name: Parliament of Canada (Dominion Lands Act, 1872)
+      category: GOVERNMENT_CANADA
+      role: Opened rectangular homestead grid for European immigrants
+      interest: Fast-track white agrarian settlement
+    - name: Red River & Saskatchewan Métis
+      category: INDIGENOUS_COMMUNITY
+      role: Excluded from 1817; river-lot system bulldozed by square grid
+      interest: Dispossession of riverfront farms
+    follow_the_money: Dominion Lands Act gave European settlers 160 acres for a **$10 registration fee** (free-grant
+      patent upon improvement!) while forcing Métis through predatory bearer scrip commissions!
+    motive_and_quid_pro_quo: 'Stark racialized wealth engineering: European immigrants handed fee-simple freeholds;
+      Métis handed transferable paper scrip stripped by speculators!'
+    beneficiaries_and_losers:
+      winners:
+      - European homesteaders, railways, western land companies
+      losers:
+      - Métis river-lot holders & Cree/Anishinaabe nations
+      successor_beneficiaries:
+      - Modern Prairie private-property wealth distribution
+    timeline_links:
+      antecedents:
+      - 1811 Selkirk Grant
+      - 1816 Seven Oaks
+      aftermath:
+      - 1873-1920s Scrip Commissions
+      - 1885 Batoche
+      modern_successors:
+      - Side-by-side statutory disparity exhibit (160-acre settler grant vs. scrip)
+    linked_vectors:
+    - INU-VEC-0151
+    - INU-VEC-0153
+    - INU-VEC-0155
+    - INU-VEC-0157
+    - INU-VEC-0158
+    primary_source: Dominion Lands Act, S.C. 1872, c. 23; Selkirk Treaty (1817) (PENDING_CAPTURE)
+    corroborating_sources: The Canadian Encyclopedia; Manitoba Museum
+    source_families:
+    - statute
+    - treaty_record
+    citation: Dominion Lands Act, 1872, 35 Vict., c. 23; Selkirk Treaty (July 18, 1817) (PENDING_CAPTURE).
+    evidence_hook: Judicial notice of Dominion Lands Act, 1872 & Selkirk Treaty (1817) comparative disparity exhibit.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'
+  - vector_id: INU-VEC-0240
+    vector_name: 19th-Century Royal Navy & Scottish Whaling Web — Ross, Parry, Franklin, McClure & Capt. William
+      Penny
+    historical_date: 1818-1859
+    year_start: 1818
+    year_end: 1859
+    era: Métis Resistance, Scrip Dispossession & Arctic Whaling (1811-1910)
+    category: British Naval Mapping & Whaling Extraction
+    significance: MEDIUM
+    stratum: S6_RED_RIVER_SCRIP
+    sector: Arctic_Mining_CCAA
+    description: 'Following the Napoleonic Wars, Britain deployed Royal Navy surplus officers into the Canadian
+      Arctic: **Sir John Ross** (1818), **Sir William Edward Parry** (1819–1825, Parry Channel), **Sir John Franklin**
+      (*HMS Erebus* & *Terror*, lost 1845 — preserved by Inuit oral history!), **Robert McClure** (*HMS Investigator*,
+      1850–1854, first Northwest Passage transit), and Scottish whaling captain **William Penny** (operating Cumberland
+      Sound / **Kekerten** whaling station, hired by Admiralty/Lady Franklin!).'
+    actors_and_roles:
+    - name: British Royal Navy / Admiralty (Ross, Parry, Franklin, McClure)
+      category: MILITARY_FOREIGN
+      role: Charted Arctic Archipelago channels & bays
+      interest: Secure imperial maritime dominance post-1815
+    - name: Capt. William Penny (Dundee/Aberdeen Scottish Whaling)
+      category: CORPORATION_EXTRACTIVE
+      role: Commercially exploited Cumberland Sound bowheads & piloted Franklin search
+      interest: Whale-oil profit & Arctic mapping
+    - name: Central & Eastern Arctic Inuit (Oral-History Witnesses)
+      category: INDIGENOUS_COMMUNITY
+      role: Guided searches, traded & preserved true Franklin record (later vindicated!)
+      interest: Knowledge discounted by British establishment until 2014/2016 wreck finds!
+    follow_the_money: Admiralty search budgets & Scottish whaling oil wealth built Victorian geographic fame while
+      British officials smeared Inuit eyewitness accounts of Franklin starvation/cannibalism (John Rae report, 1854!)
+      — later proven 100% accurate!
+    motive_and_quid_pro_quo: Demonstrates century-old institutional pattern of **discounting Inuit oral testimony**
+      until European/modern hardware confirms it (exact precursor to RCMP 2006 Qimmiit report vs. QTC!).
+    beneficiaries_and_losers:
+      winners:
+      - British Admiralty mapping underpinning 1880 Arctic Order; Scottish whaling profits
+      losers:
+      - Inuit oral credibility disparaged by Dickens/Admiralty; epidemic devastation at whaling stations
+      successor_beneficiaries:
+      - 2014 Erebus & 2016 Terror finds vindicating Inuit oral history!
+    timeline_links:
+      antecedents:
+      - 1610-1616 Hudson, Baffin & Bylot
+      aftermath:
+      - 1820s-1910s Kekerten/Blacklead/Herschel Island
+      - 1880 Adjacent Territories Order
+      modern_successors:
+      - Powerful *Delgamuukw* oral-history credibility proof!
+    linked_vectors:
+    - INU-VEC-0057
+    - INU-VEC-0124
+    - INU-VEC-0161
+    - INU-VEC-0191
+    - INU-VEC-0216
+    primary_source: Admiralty Polar Archives; Parks Canada (Erebus/Terror) (PENDING_CAPTURE)
+    corroborating_sources: John Rae (1854) report; Dundee whaling logs; PDX scholarship
+    source_families:
+    - imperial_record
+    - oral_history
+    - academic_policy
+    citation: 19th-century Royal Navy & Scottish whaling records (UK TNA ADM series / Parks Canada, PENDING_CAPTURE).
+    evidence_hook: Ancient-document rule + *Delgamuukw* oral-history reliability validation.
+    source_artifact_id: null
+    traceability_tier: 1
+    notes: ''
+    shard: vectors-0151-0180-stratum6-whaling-and-cross-campaign.yaml
+    sha256_hash: null
+    source_artifact_file: null
+    source_artifact_url: null
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: agent-omega-archival-harvester & agent-citation-gate
+    verification_authority: Pending Phase G citation audit & Phase H qualified Canadian counsel sign-off
+    hardened_date: '2026-12-30'

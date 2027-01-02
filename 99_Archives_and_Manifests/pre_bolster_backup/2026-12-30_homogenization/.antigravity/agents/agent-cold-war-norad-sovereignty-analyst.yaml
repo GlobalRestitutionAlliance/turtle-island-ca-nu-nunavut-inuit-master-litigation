@@ -1,0 +1,15 @@
+id: agent-cold-war-norad-sovereignty-analyst
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Track WWII Crimson Route (Crystal II/Iqaluit), DEW Line, Mid-Canada Line, NORAD, CFS Alert, Nanisivik Naval
+  Facility, NWS, and 2022+ NORAD Modernization.
+source_families:
+- DND
+- NORAD
+- US NARA
+- PBO
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

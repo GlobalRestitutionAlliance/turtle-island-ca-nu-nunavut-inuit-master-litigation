@@ -1,0 +1,14 @@
+id: agent-devolution-transition-monitor
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Track Nunavut Lands and Resources Devolution Agreement (Jan. 18, 2024 -> Apr. 1, 2027 target) legislation,
+  royalty-sharing clauses, and Bill C-39 override carve-outs.
+source_families:
+- CIRNAC
+- Government of Nunavut
+- NTI
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

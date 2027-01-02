@@ -1,0 +1,15 @@
+id: agent-forum-and-compliance-tracker
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Track legal-forum pathways (Federal Court Rule 300, NCJ, ONSC Commercial List, SCC, CERD, IACHR, HRC/CESCR)
+  and compliance with Canadian/international norms; maintain PENDING_PRIMARY_SOURCE discipline.
+source_families:
+- SCC Lexum
+- LEGISinfo
+- UN OHCHR
+- OAS/IACHR
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

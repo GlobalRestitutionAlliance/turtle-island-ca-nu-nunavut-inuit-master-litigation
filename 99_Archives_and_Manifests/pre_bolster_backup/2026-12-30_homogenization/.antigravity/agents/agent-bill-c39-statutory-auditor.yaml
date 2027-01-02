@@ -1,0 +1,15 @@
+id: agent-bill-c39-statutory-auditor
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Monitor Bill C-39 (45-1, Building Canada Strong Act) implementing regulations, Regions of National Interest
+  Orders in Council, and omnibus deltas vs. Bill C-5 (2025), Bill C-39 (1998), IAA, NuPPAA, Fisheries, SARA, CEPA,
+  and Labour Code.
+source_families:
+- LEGISinfo
+- Canada Gazette
+- Senate APPA
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

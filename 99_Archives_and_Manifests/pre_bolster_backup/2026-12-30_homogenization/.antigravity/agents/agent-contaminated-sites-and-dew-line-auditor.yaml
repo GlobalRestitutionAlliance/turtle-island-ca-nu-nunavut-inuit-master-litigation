@@ -1,0 +1,16 @@
+id: agent-contaminated-sites-and-dew-line-auditor
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Inventory Giant Mine ($4.38B), DEW Line, NWS, Jericho, Lupin, Nanisivik, Polaris, and FCSAP Nunavut liabilities
+  via Public Accounts and OAG reports.
+source_families:
+- TBS FCSI
+- CIRNAC
+- DND
+- OAG
+- US NARA
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

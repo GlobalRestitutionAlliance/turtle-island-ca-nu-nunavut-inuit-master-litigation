@@ -1,0 +1,13 @@
+id: agent-omega-archival-harvester
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Execute lawful, rate-limited Phase F public-source captures with FIPS 180-4 SHA-256 sidecars and honest failure
+  logs (zero anti-bot bypasses).
+source_families:
+- Immutable_Ledger
+- EVIDENCE_INTAKE_LOG
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

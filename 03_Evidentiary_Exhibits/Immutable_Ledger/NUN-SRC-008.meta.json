@@ -16,5 +16,11 @@
     "Date": "Wed, 30 Dec 2026 05:40:17 GMT",
     "Server": "Kestrel"
   },
-  "artifact_file": "NUN-SRC-008.html"
+  "artifact_file": "NUN-SRC-008.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8",
+  "cas_rel": "objects/6c/a2/6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8.html",
+  "cas_bytes": 79208,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

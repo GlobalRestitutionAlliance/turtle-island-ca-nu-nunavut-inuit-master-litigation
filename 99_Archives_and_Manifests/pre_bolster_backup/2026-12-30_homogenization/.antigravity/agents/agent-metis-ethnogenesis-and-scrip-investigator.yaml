@@ -1,0 +1,15 @@
+id: agent-metis-ethnogenesis-and-scrip-investigator
+campaign: turtle-island-ca-nu-nunavut-inuit-master-litigation
+status: ACTIVE_SCAFFOLD
+scope: Trace 1605-1610 Acadia/Brûlé contact -> 1740s Great Lakes Métis -> 1779/1783 NWC -> 1811-1816 Selkirk/Seven
+  Oaks -> 1870 Manitoba Act -> LAC RG15 scrip fraud -> 1885 Batoche -> 1938 Alberta settlements.
+source_families:
+- LAC RG15
+- HBCA
+- Métis Museum
+- Sister Métis Repo
+guardrails:
+- NO_FABRICATION
+- NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT_AND_COUNSEL_SIGNOFF
+- INV-QUOTA-01_NO_AUTONOMOUS_SUBAGENTS
+generated_at: '2026-12-30T00:55:00-05:00'

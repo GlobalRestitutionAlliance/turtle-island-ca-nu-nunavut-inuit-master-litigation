@@ -1,6 +1,6 @@
 {
   "source_id": "NUN-SRC-060",
-  "portal_name": "SCC Case in Brief \u2014 Mikisew Cree First Nation v. Canada, 2018 SCC 40 (Docket 37441)",
+  "portal_name": "SCC Case in Brief — Mikisew Cree First Nation v. Canada, 2018 SCC 40 (Docket 37441)",
   "requested_url": "https://www.scc-csc.ca/case-dossier/cb/2018/37441-eng.pdf",
   "final_url": "https://www.scc-csc.ca/pdf/cb/2018/37441-eng.pdf",
   "http_status": 200,
@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F2 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-060.pdf",
-  "linked_vectors": "INU-VEC-0002;0004;0009;0142"
+  "linked_vectors": "INU-VEC-0002;0004;0009;0142",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "92ef8d692ac0c63ed15c5792ee47b80340d384bd58d110af09b308496eb94fcb",
+  "cas_rel": "objects/92/ef/92ef8d692ac0c63ed15c5792ee47b80340d384bd58d110af09b308496eb94fcb.pdf",
+  "cas_bytes": 36874,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

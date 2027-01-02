@@ -1,0 +1,26 @@
+project:
+  id: GRA-TURTLE-ISLAND-CA-NUNAVUT-INUIT-001
+  name: Inuit (Nunavut & Inuit Nunangat) Colonization Continuum — Canada Master Litigation Framework
+  description: 1,027-year (1000 CE - 2027 CE) multi-stratum evidentiary, corporate-lineage, statutory, and counsel-review
+    litigation framework anchored at Bill C-39 (2026 Building Canada Strong Act) and Bill C-39 (1998 Nunavut Act
+    amendments), traced retroactively to earliest European colonization involving Inuit (1501 Corte-Real, 1530s
+    Basque whaling, 1576-1578 Frobisher abductions, 1606-1620 Knight/Hudson/Baffin/Munk, 1670 HBC, 1719 Marble Island,
+    1771 Bloody Falls) and 1452-1493 Papal Bulls. Comparative Métis cross-refs linked to sister repo turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation.
+  version: 1.0.0
+  root_directory: W:\Legal\US_TURTLE_ISLAND_NATIVES\turtle-island-ca-nu-nunavut-inuit-master-litigation
+  target_sovereign: Government of Canada (Crown in Right of Canada) & implicated corporate/institutional actors
+  temporal_scope: 1000 CE - 2027 CE (1,027-Year Continuum; primary colonial vein 1452-2026)
+  core_doctrine: Constitution Act, 1982 s. 35 & s. 35(3); Honour of the Crown (Haida/Clyde River/MMF/Restoule);
+    UNDA (S.C. 2021, c. 14); NLCA Paramountcy; Yahey Cumulative Impacts; Redwater Reclamation Priority; ARSIWA Art.
+    14 Continuing Wrongs
+  baseline_exemplar: GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation
+  status: ACTIVE_RESEARCH_CORPUS_PENDING_COUNSEL_REVIEW
+  modules:
+    agents: agents/agent-registry.yaml
+    skills: skills/skill-registry.yaml
+    tools: tools/tool-registry.yaml
+    datasets: datasets/dataset-registry.yaml
+    workflows: workflows/workflow-registry.yaml
+    knowledge: knowledge/
+    templates: templates/template-registry.yaml
+    rules: rules/

@@ -1,6 +1,6 @@
 {
   "source_id": "NUN-SRC-062",
-  "portal_name": "House of Commons Journals No. 176 (Dec. 1, 2026) \u2014 Division No. 221 (Motion 137 carried 291-25, Lori Idlout YEA)",
+  "portal_name": "House of Commons Journals No. 176 (Dec. 1, 2026) — Division No. 221 (Motion 137 carried 291-25, Lori Idlout YEA)",
   "requested_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-176/journals",
   "final_url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-176/journals",
   "http_status": 200,
@@ -12,5 +12,11 @@
   "custodian": "GRA Automated Phase-F3 Harvester (unauthenticated public capture)",
   "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "artifact_file": "NUN-SRC-062.html",
-  "linked_vectors": "INU-VEC-0007;0243"
+  "linked_vectors": "INU-VEC-0007;0243",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "252ffb9edb220d0b4bd23d96f611d635191a551f3447c5fe2f8f6371b2f2c83e",
+  "cas_rel": "objects/25/2f/252ffb9edb220d0b4bd23d96f611d635191a551f3447c5fe2f8f6371b2f2c83e.html",
+  "cas_bytes": 381563,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }

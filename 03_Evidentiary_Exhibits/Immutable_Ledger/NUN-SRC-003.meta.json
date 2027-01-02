@@ -17,5 +17,11 @@
     "Last-Modified": "Wed, 30 Dec 2026 01:42:36 GMT",
     "Server": "cloudflare"
   },
-  "artifact_file": "NUN-SRC-003.html"
+  "artifact_file": "NUN-SRC-003.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "20be9bc3ebb03b883d66e4dbbfdf3d5ef54a7f2f02fa2ba7e9108ab9bb0defd6",
+  "cas_rel": "objects/20/be/20be9bc3ebb03b883d66e4dbbfdf3d5ef54a7f2f02fa2ba7e9108ab9bb0defd6.html",
+  "cas_bytes": 367744,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:18:04Z"
 }
