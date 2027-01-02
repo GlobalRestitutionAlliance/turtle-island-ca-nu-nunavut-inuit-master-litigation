@@ -6,7 +6,7 @@
 ## Campaign Identity
 - **Repository:** `turtle-island-ca-nu-nunavut-inuit-master-litigation`
 - **Baseline Exemplar:** `latam-us-cu-cuba-master-litigation` (permanent Cuba Baseline Standard)
-- **Claimant Polity / People:** Inuit (*Inuit Nunangat*: Nunavut, Nunavik, Inuvialuit, Nunatsiavut) *(secondary comparative Métis cross-refs linked to sister repo `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`)*
+- **Claimant Polity / People:** Inuit (*Inuit Nunangat*: Nunavut, Nunavik, Inuvialuit, Nunatsiavut) *(secondary comparative Métis cross-refs linked to sister repo `turtle-island-ca-mb-prairies-metis-master-litigation`)*
 - **Offending Nation:** Canada (Crown in Right of Canada)
 - **Temporal Continuum:** 1000 CE – 2027 CE (primary retroactive vein: Bill C-39 [2026] ← 1998 Bill C-39 ← earliest European colonization involving Inuit [1771/1719/1670/1606–1620/1576–1578/1530s/1501] ← 1452–1493 Papal Bulls ← 1000 CE)
 

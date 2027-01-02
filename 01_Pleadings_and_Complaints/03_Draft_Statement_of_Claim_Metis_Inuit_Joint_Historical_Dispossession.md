@@ -9,7 +9,7 @@
 
 ## 1. Cross-Repository Coordination Mandate
 
-Prepared for joint counsel review alongside sister repository `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`. Preserves distinct legal identities of **Inuit** and **Métis** peoples under s. 35(2) of the *Constitution Act, 1982* — zero conflation of distinct Indigenous rights or overlapping territorial claims!
+Prepared for joint counsel review alongside sister repository `turtle-island-ca-mb-prairies-metis-master-litigation`. Preserves distinct legal identities of **Inuit** and **Métis** peoples under s. 35(2) of the *Constitution Act, 1982* — zero conflation of distinct Indigenous rights or overlapping territorial claims!
 
 ## 2. Shared Constitutional & Corporate Spine
 

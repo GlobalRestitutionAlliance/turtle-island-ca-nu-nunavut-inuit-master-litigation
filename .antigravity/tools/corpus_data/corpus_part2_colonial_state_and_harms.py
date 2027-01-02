@@ -851,7 +851,7 @@ VECTORS_PART2 = [
         ["2003 Powley & ongoing Métis harvesting litigation"],
         ["1870 Manitoba Act", "1871-1921 Numbered Treaties"],
         ["1938 Alberta Métis Betterment Act"],
-        ["Cross-link to turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation"],
+        ["Cross-link to turtle-island-ca-mb-prairies-metis-master-litigation"],
         ["INU-VEC-0014", "INU-VEC-0059", "INU-VEC-0134", "INU-VEC-0156"],
         "Constitution Act, 1930 (20 & 21 Geo. V, c. 26 (U.K.))",
         "Justice Laws Canada; Métis National Council",

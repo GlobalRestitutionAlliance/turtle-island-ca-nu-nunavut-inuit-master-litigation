@@ -47,7 +47,7 @@ Phases F1 + F2 lawful HTTP harvesters captured **32 official public documents** 
 
 ## 4. Sister-Repository Coordination Links
 
-- `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` — primary Métis Nation / Red River / Scrip campaign (shared vectors: `INU-VEC-0016`, `0058`–`0060`, `0133`–`0134`, `0151`–`0160`, `0163`, `0189`, `0194`, `0198`).
-- `turtle-island-ca-nl-qc-innu-master-litigation` — eastern Labrador/Quebec neighbor (Moravian/Ungava/Voisey's Bay overlaps).
-- `turtle-island-ca-sk-mb-cree-master-litigation` — Numbered Treaties, Hudson Bay watershed & James Bay intersections.
+- `turtle-island-ca-mb-prairies-metis-master-litigation` — primary Métis Nation / Red River / Scrip campaign (shared vectors: `INU-VEC-0016`, `0058`–`0060`, `0133`–`0134`, `0151`–`0160`, `0163`, `0189`, `0194`, `0198`).
+- `turtle-island-ca-nl-innu-master-litigation` — eastern Labrador/Quebec neighbor (Moravian/Ungava/Voisey's Bay overlaps).
+- `turtle-island-ca-sk-cree-master-litigation` — Numbered Treaties, Hudson Bay watershed & James Bay intersections.
 - `latam-us-cu-cuba-master-litigation` — permanent architectural & ARSIWA/UNGA 1803 doctrinal baseline.

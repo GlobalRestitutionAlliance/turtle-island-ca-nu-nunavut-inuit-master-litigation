@@ -519,7 +519,7 @@ def main():
     rv_lines = [
         "# RETROACTIVE TIMELINE VEIN: BILL C-39 (2026) → FIRST EUROPEAN COLONIZATION INVOLVING INUIT",
         "",
-        f"**Generated:** {GENERATED_DATE} | **Direction:** Reverse-chronological primary spine (2026 CE ← 1000 CE) with full horizontal branching *(secondary Métis cross-campaign vectors retained separately in `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` cross-refs)*",
+        f"**Generated:** {GENERATED_DATE} | **Direction:** Reverse-chronological primary spine (2026 CE ← 1000 CE) with full horizontal branching *(secondary Métis cross-campaign vectors retained separately in `turtle-island-ca-mb-prairies-metis-master-litigation` cross-refs)*",
         "**Status:** `ACTIVE_RESEARCH_CORPUS` — every assertion linked to a vector ID in `.antigravity/knowledge/vector-index/`",
         "",
         "> **Strategic Thesis (For Counsel Review):** Bill C-39 (*Building Canada Strong Act*, Royal Assent Dec. 16, 2026) is NOT an isolated modern administrative reform. It is the latest link in an unbroken **574-year doctrinal chain (1452–2026)** — and **~500-year European–Inuit colonization continuum (1501/1530s/1576–2026)** — through which European and Canadian sovereigns have repeatedly asserted unilateral geographic zoning, compressed timelines, corporate charters, resource extraction, abduction, and executive override over inhabited Inuit territories without Free, Prior, and Informed Consent (FPIC).",
@@ -600,9 +600,9 @@ def main():
         "",
         "## 4. Sister-Repository Coordination Links",
         "",
-        "- `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` — primary Métis Nation / Red River / Scrip campaign (shared vectors: `INU-VEC-0016`, `0058`–`0060`, `0133`–`0134`, `0151`–`0160`, `0163`, `0189`, `0194`, `0198`).",
-        "- `turtle-island-ca-nl-qc-innu-master-litigation` — eastern Labrador/Quebec neighbor (Moravian/Ungava/Voisey's Bay overlaps).",
-        "- `turtle-island-ca-sk-mb-cree-master-litigation` — Numbered Treaties, Hudson Bay watershed & James Bay intersections.",
+        "- `turtle-island-ca-mb-prairies-metis-master-litigation` — primary Métis Nation / Red River / Scrip campaign (shared vectors: `INU-VEC-0016`, `0058`–`0060`, `0133`–`0134`, `0151`–`0160`, `0163`, `0189`, `0194`, `0198`).",
+        "- `turtle-island-ca-nl-innu-master-litigation` — eastern Labrador/Quebec neighbor (Moravian/Ungava/Voisey's Bay overlaps).",
+        "- `turtle-island-ca-sk-cree-master-litigation` — Numbered Treaties, Hudson Bay watershed & James Bay intersections.",
         "- `latam-us-cu-cuba-master-litigation` — permanent architectural & ARSIWA/UNGA 1803 doctrinal baseline.",
         "",
     ]
@@ -613,7 +613,7 @@ def main():
         "project": {
             "id": "GRA-TURTLE-ISLAND-CA-NUNAVUT-INUIT-001",
             "name": "Inuit (Nunavut & Inuit Nunangat) Colonization Continuum — Canada Master Litigation Framework",
-            "description": "1,027-year (1000 CE - 2027 CE) multi-stratum evidentiary, corporate-lineage, statutory, and counsel-review litigation framework anchored at Bill C-39 (2026 Building Canada Strong Act) and Bill C-39 (1998 Nunavut Act amendments), traced retroactively to earliest European colonization involving Inuit (1501 Corte-Real, 1530s Basque whaling, 1576-1578 Frobisher abductions, 1606-1620 Knight/Hudson/Baffin/Munk, 1670 HBC, 1719 Marble Island, 1771 Bloody Falls) and 1452-1493 Papal Bulls. Comparative Métis cross-refs linked to sister repo turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation.",
+            "description": "1,027-year (1000 CE - 2027 CE) multi-stratum evidentiary, corporate-lineage, statutory, and counsel-review litigation framework anchored at Bill C-39 (2026 Building Canada Strong Act) and Bill C-39 (1998 Nunavut Act amendments), traced retroactively to earliest European colonization involving Inuit (1501 Corte-Real, 1530s Basque whaling, 1576-1578 Frobisher abductions, 1606-1620 Knight/Hudson/Baffin/Munk, 1670 HBC, 1719 Marble Island, 1771 Bloody Falls) and 1452-1493 Papal Bulls. Comparative Métis cross-refs linked to sister repo turtle-island-ca-mb-prairies-metis-master-litigation.",
             "version": "1.0.0",
             "root_directory": ".",
             "target_sovereign": "Government of Canada (Crown in Right of Canada) & implicated corporate/institutional actors",
@@ -640,7 +640,7 @@ def main():
             "primary_retroactive_anchor": "Bill C-39 (45-1), Building Canada Strong Act (Royal Assent Dec. 16, 2026)",
             "secondary_c39_anchor": "Bill C-39 (36-1), S.C. 1998, c. 15 (Nunavut Act & Constitution Act, 1999 (Nunavut))",
             "inuit_first_colonization_anchor": "1501 Corte-Real -> 1530s Basque/Red Bay -> 1576 Frobisher 1st Inuk captive -> 1577-1578 Kalicho, Arnaq & Nutaaq -> 1606 Knight / 1610-1616 Hudson-Baffin-Bylot / 1619 Munk -> 1670 HBC -> 1719 Marble Island -> 1752/1771 Moravians -> 1771 Bloody Falls",
-            "cross_campaign_metis_ref": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation (comparative context only)",
+            "cross_campaign_metis_ref": "turtle-island-ca-mb-prairies-metis-master-litigation (comparative context only)",
             "eras": [
                 {"era": "1000-1451", "name": "Pre-Colonial Inuit/Thule/Dorset Continuity & Norse Contact", "vectors": ["INU-VEC-0180"]},
                 {"era": "1452-1810", "name": "Papal Bulls, First European-Inuit Abductions & Contact, 1670 HBC Charter & Bloody Falls", "vectors": [x["vector_id"] for x in chron if x["stratum"] == "S7_FIRST_COLONIZATION"]},

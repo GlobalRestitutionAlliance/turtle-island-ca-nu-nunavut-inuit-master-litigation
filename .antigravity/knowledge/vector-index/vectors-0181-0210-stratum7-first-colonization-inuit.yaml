@@ -637,7 +637,7 @@ vector_index:
     significance: CONTEXTUAL
     stratum: S7_FIRST_COLONIZATION
     sector: Metis_Origin_Scrip
-    description: CROSS-CAMPAIGN CONTEXT (primary Métis lineage resides in sister repo `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`;
+    description: CROSS-CAMPAIGN CONTEXT (primary Métis lineage resides in sister repo `turtle-island-ca-mb-prairies-metis-master-litigation`;
       NOT the primary Inuit origin anchor, which is anchored at `INU-VEC-0180`, `0185`, `0200`, `0201`, `0188`,
       `0202`, `0191`). Following Port-Royal in Acadia (1605) and Québec (1608), Samuel de Champlain sent Étienne
       Brûlé (1610) into the Algonquin/Wendat interior — launching the *coureurs de bois* / *mariage à la façon du
@@ -666,7 +666,7 @@ vector_index:
       losers:
       - Subsequent European imperial wars, epidemics & erasure of Indigenous mothers' rights
       successor_beneficiaries:
-      - 'Sister-repo lineage: `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`'
+      - 'Sister-repo lineage: `turtle-island-ca-mb-prairies-metis-master-litigation`'
     timeline_links:
       antecedents:
       - 1534 Cartier

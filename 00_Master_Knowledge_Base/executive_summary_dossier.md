@@ -4,7 +4,7 @@
 **Banner:** *Pre-filing evidentiary research corpus — NOT legal advice, NOT filed. Zero fabricated citations, docket numbers, quotes, hashes, or damages totals.*
 
 ## 1. Parties & Scope
-- **Claimant polity / people:** Inuit (*Inuit Nunangat*: Nunavut, Nunavik, Inuvialuit, Nunatsiavut). Secondary comparative cross-references to Métis / s. 91(24) parity vectors are retained strictly as cross-campaign links to `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` — keeping distinct Indigenous identities separated per *Constitution Act, 1982* s. 35(2).
+- **Claimant polity / people:** Inuit (*Inuit Nunangat*: Nunavut, Nunavik, Inuvialuit, Nunatsiavut). Secondary comparative cross-references to Métis / s. 91(24) parity vectors are retained strictly as cross-campaign links to `turtle-island-ca-mb-prairies-metis-master-litigation` — keeping distinct Indigenous identities separated per *Constitution Act, 1982* s. 35(2).
 - **Offending nation:** Canada (Crown in Right of Canada), alongside mapped corporate, financial, insolvency, military, and ecclesiastical actor lineages (1,597 distinct nodes — **+292 over Cuba `1,305`**). *(7 sister offending-nation Phase D–E repos built locally for `GB`, `FR`, `DK`, `ES`, `PT`, `VA`, `US` — 0 remotes, NOT pushed.)*
 
 ## 2. Core Strategic Thesis — The Unbroken Bill C-39 → 1500/1576 → 1452 Continuum
@@ -23,9 +23,9 @@ Bill C-39 (*Building Canada Strong Act*, **`S.C. 2026, c. 36`**, Royal Assent De
 | Dimension | Repository | Status |
 | :--- | :--- | :--- |
 | Primary offending nation (Inuit/Nunavut) | `turtle-island-ca-nu-nunavut-inuit-master-litigation` | `ACTIVE_RESEARCH_CORPUS_PENDING_COUNSEL_REVIEW` |
-| Sister Métis campaign | `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` | Phase D Scaffold (cross-linked) |
-| Neighboring Labrador/QC Innu | `turtle-island-ca-nl-qc-innu-master-litigation` | Cross-referenced |
-| Neighboring SK/MB Cree | `turtle-island-ca-sk-mb-cree-master-litigation` | Cross-referenced |
+| Sister Métis campaign | `turtle-island-ca-mb-prairies-metis-master-litigation` | Phase D Scaffold (cross-linked) |
+| Neighboring Labrador/QC Innu | `turtle-island-ca-nl-innu-master-litigation` | Cross-referenced |
+| Neighboring SK/MB Cree | `turtle-island-ca-sk-cree-master-litigation` | Cross-referenced |
 | Permanent Baseline Exemplar | `latam-us-cu-cuba-master-litigation` | Active Exemplar |
 
 ## 5. Mandatory Next Gates

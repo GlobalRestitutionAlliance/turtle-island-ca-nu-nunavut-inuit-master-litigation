@@ -178,7 +178,7 @@ def main():
             "Coordinated Framework Linking HBC 1670 Charter, 1869-70 Deed of Surrender, Manitoba Act s. 31-32, Scrip Fraud & s. 91(24) Parity",
             [
                 ("1. Cross-Repository Coordination Mandate", [
-                    "Prepared for joint counsel review alongside sister repository `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`. Preserves distinct legal identities of **Inuit** and **Métis** peoples under s. 35(2) of the *Constitution Act, 1982* — zero conflation of distinct Indigenous rights or overlapping territorial claims!"
+                    "Prepared for joint counsel review alongside sister repository `turtle-island-ca-mb-prairies-metis-master-litigation`. Preserves distinct legal identities of **Inuit** and **Métis** peoples under s. 35(2) of the *Constitution Act, 1982* — zero conflation of distinct Indigenous rights or overlapping territorial claims!"
                 ]),
                 ("2. Shared Constitutional & Corporate Spine", [
                     "- **1605-1610 → 1740s-1783 Métis Ethnogenesis & Contact Spine:** Port-Royal (1605), Québec (1608), Étienne Brûlé (1610, `INU-VEC-0189`), Great Lakes Métis (`INU-VEC-0194`, *Powley* 2003 SCC 43), NWC (1779/1783, `INU-VEC-0198`), Alexander Mackenzie Dehcho-Arctic link (1789, `INU-VEC-0199`).",

@@ -623,7 +623,7 @@ VECTORS_PART3 = [
         "Earliest European Colonization, First Inuit Contacts & Comparative Cross-Campaign Context (1000-1810)",
         "Cross-Campaign Comparative Anchor (Métis Sister Repo)",
         "CONTEXTUAL", "S7_FIRST_COLONIZATION",
-        "CROSS-CAMPAIGN CONTEXT (primary Métis lineage resides in sister repo `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`; NOT the primary Inuit origin anchor, which is anchored at `INU-VEC-0180`, `0185`, `0200`, `0201`, `0188`, `0202`, `0191`). Following Port-Royal in Acadia (1605) and Québec (1608), Samuel de Champlain sent Étienne Brûlé (1610) into the Algonquin/Wendat interior — launching the *coureurs de bois* / *mariage à la façon du pays* network underlying later Great Lakes/Red River Métis ethnogenesis and the parallel s. 91(24) legal trajectory (*Re Eskimos* 1939 ↔ *Daniels* 2016).",
+        "CROSS-CAMPAIGN CONTEXT (primary Métis lineage resides in sister repo `turtle-island-ca-mb-prairies-metis-master-litigation`; NOT the primary Inuit origin anchor, which is anchored at `INU-VEC-0180`, `0185`, `0200`, `0201`, `0188`, `0202`, `0191`). Following Port-Royal in Acadia (1605) and Québec (1608), Samuel de Champlain sent Étienne Brûlé (1610) into the Algonquin/Wendat interior — launching the *coureurs de bois* / *mariage à la façon du pays* network underlying later Great Lakes/Red River Métis ethnogenesis and the parallel s. 91(24) legal trajectory (*Re Eskimos* 1939 ↔ *Daniels* 2016).",
         [
             A("Samuel de Champlain (Lieutenant of New France)", "PERSON_EXPLORER", "Founded Québec (1608) & sent young interpreters into Indigenous nations", "Forge fur-trade alliances against rivals & England"),
             A("Étienne Brûlé (Archetype Coureur de Bois, 1610)", "PERSON_EXPLORER", "First recorded European embedded in Algonquin/Wendat interior", "Broker trade, language & Great Lakes mapping"),
@@ -633,7 +633,7 @@ VECTORS_PART3 = [
         "Retained strictly as comparative cross-campaign context showing parallel European chartered/kinship extraction across northern North America; distinct Inuit and Métis identities preserved under s. 35(2).",
         ["French fur-trade monopolies & alliance builders"],
         ["Subsequent European imperial wars, epidemics & erasure of Indigenous mothers' rights"],
-        ["Sister-repo lineage: `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation`"],
+        ["Sister-repo lineage: `turtle-island-ca-mb-prairies-metis-master-litigation`"],
         ["1534 Cartier", "Pre-contact Indigenous trade diplomacy"],
         ["1626 Charles de La Tour", "1627 Compagnie des Cent-Associés", "1740s Great Lakes Métis"],
         ["Cross-campaign parity note (primary Nunavut vein terminates at Inuit first contacts!)"],

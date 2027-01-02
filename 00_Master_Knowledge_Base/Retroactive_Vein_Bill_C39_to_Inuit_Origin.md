@@ -1,6 +1,6 @@
 # RETROACTIVE TIMELINE VEIN: BILL C-39 (2026) → FIRST EUROPEAN COLONIZATION INVOLVING INUIT
 
-**Generated:** 2026-12-30 | **Direction:** Reverse-chronological primary spine (2026 CE ← 1000 CE) with full horizontal branching *(secondary Métis cross-campaign vectors retained separately in `turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation` cross-refs)*
+**Generated:** 2026-12-30 | **Direction:** Reverse-chronological primary spine (2026 CE ← 1000 CE) with full horizontal branching *(secondary Métis cross-campaign vectors retained separately in `turtle-island-ca-mb-prairies-metis-master-litigation` cross-refs)*
 **Status:** `ACTIVE_RESEARCH_CORPUS` — every assertion linked to a vector ID in `.antigravity/knowledge/vector-index/`
 
 > **Strategic Thesis (For Counsel Review):** Bill C-39 (*Building Canada Strong Act*, Royal Assent Dec. 16, 2026) is NOT an isolated modern administrative reform. It is the latest link in an unbroken **574-year doctrinal chain (1452–2026)** — and **~500-year European–Inuit colonization continuum (1501/1530s/1576–2026)** — through which European and Canadian sovereigns have repeatedly asserted unilateral geographic zoning, compressed timelines, corporate charters, resource extraction, abduction, and executive override over inhabited Inuit territories without Free, Prior, and Informed Consent (FPIC).
